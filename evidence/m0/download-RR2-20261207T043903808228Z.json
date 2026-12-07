@@ -1,0 +1,18 @@
+{
+  "model": {
+    "role": "RR2",
+    "repo_id": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/BAAI/bge-reranker-v2-m3"
+  },
+  "files": [
+    {
+      "backend": "huggingface_hub",
+      "exit_code": 0,
+      "seconds": 1782.5800561649999
+    }
+  ],
+  "passed": true,
+  "path": "models/RR2/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+}

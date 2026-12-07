@@ -2,7 +2,7 @@
   "timestamp": "2026-12-07T03:43:52.071599+00:00",
   "kind": "pinned-top-level-subset-metadata",
   "python": "3.11.17",
-  "executable": "/tmp/rar-evaluation-uv-cache/builds-v0/.tmpYccQHd/bin/python",
+  "executable": "<TEMP_PATH>",
   "qualification": "Same runner arguments as pytest/inventory/P0P1. Top-level pins match uv.lock; transitive resolution is captured here, not asserted lock-synchronized.",
   "distributions": {
     "pydantic_core": "2.50.5",

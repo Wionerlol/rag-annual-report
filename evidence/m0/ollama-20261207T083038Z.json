@@ -1,0 +1,377 @@
+{
+  "timestamp": "20261207T083038Z",
+  "transport": "windows-curl",
+  "model": "qwen3.5:9b",
+  "synthetic": true,
+  "cases": [
+    {
+      "kind": "json_context",
+      "num_ctx": 8192,
+      "prompt_sha256": "b1881c097fdc01cfea505c48253e8564794ba7b6fcba451947ffa8ca961882d9",
+      "passed": true,
+      "resident_configuration": {
+        "name": "qwen3.5:9b",
+        "model": "qwen3.5:9b",
+        "size": 5862210928,
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "9.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-07T16:33:52.4482103+08:00",
+        "size_vram": 5862210928,
+        "context_length": 8192,
+        "runner": "llamacpp"
+      },
+      "unloaded_after": {
+        "models": []
+      },
+      "full_window_coverage_claimed": false,
+      "seconds": 69.5619450080012,
+      "response": {
+        "model": "qwen3.5:9b",
+        "created_at": "2026-12-07T08:31:52.4482103Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"marker\": \"M0_TOKEN_7913\"}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 73476729900,
+        "load_duration": 34072041200,
+        "prompt_eval_count": 2559,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 37978758000,
+        "eval_count": 14,
+        "eval_duration": 1408897000
+      }
+    },
+    {
+      "kind": "json_context",
+      "num_ctx": 16384,
+      "prompt_sha256": "0b9515f6e9617cff82a8ddb85a16633c3449a240b3c7fc986f03f0bc17e8123d",
+      "passed": true,
+      "resident_configuration": {
+        "name": "qwen3.5:9b",
+        "model": "qwen3.5:9b",
+        "size": 6147423600,
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "9.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-07T16:33:58.1908508+08:00",
+        "size_vram": 6147423600,
+        "context_length": 16384,
+        "runner": "llamacpp"
+      },
+      "unloaded_after": {
+        "models": []
+      },
+      "full_window_coverage_claimed": false,
+      "seconds": 5.3945887189984205,
+      "response": {
+        "model": "qwen3.5:9b",
+        "created_at": "2026-12-07T08:31:58.1908508Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"marker\": \"M0_TOKEN_7913\"}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 5467590200,
+        "load_duration": 3809291200,
+        "prompt_eval_count": 5079,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 1467521000,
+        "eval_count": 14,
+        "eval_duration": 179803000
+      }
+    },
+    {
+      "kind": "tool_parameter_generation",
+      "passed": true,
+      "response": {
+        "model": "qwen3.5:9b",
+        "created_at": "2026-12-07T08:32:02.7048361Z",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_toei46m9",
+              "function": {
+                "index": 0,
+                "name": "record_marker",
+                "arguments": {
+                  "marker": "M0_TOKEN_7913"
+                }
+              }
+            }
+          ]
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4205644200,
+        "load_duration": 3607262200,
+        "prompt_eval_count": 286,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 195316000,
+        "eval_count": 34,
+        "eval_duration": 399856000
+      },
+      "external_side_effects": false
+    },
+    {
+      "kind": "validated_tool_result_roundtrip",
+      "passed": true,
+      "response": {
+        "model": "qwen3.5:9b",
+        "created_at": "2026-12-07T08:32:06.7642414Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"marker\": \"M0_TOKEN_7913\"}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4015097100,
+        "load_duration": 3651339800,
+        "prompt_eval_count": 93,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 195229000,
+        "eval_count": 14,
+        "eval_duration": 166529000
+      }
+    }
+  ],
+  "status": "passed",
+  "script_sha256": "75a21c39bfd254b8c483bbee8202996574bdfe4459b1ac9d0b70e344cd007d08",
+  "version": {
+    "version": "0.40.21"
+  },
+  "tags": {
+    "models": [
+      {
+        "name": "qwen2.5-coder:7b",
+        "model": "qwen2.5-coder:7b",
+        "modified_at": "2026-11-20T01:20:09.036941+08:00",
+        "size": 4683087561,
+        "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "7.6B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 3584,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "insert"
+        ]
+      },
+      {
+        "name": "qwen3.8:27b",
+        "model": "qwen3.8:27b",
+        "modified_at": "2026-11-14T04:16:03.2873417+08:00",
+        "size": 17741872154,
+        "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+        "details": {
+          "parent_model": "qwen3.8:27b-q4_K_M",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "27.3B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 262144,
+          "embedding_length": 5120,
+          "runner": "llamacpp"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools",
+          "thinking"
+        ]
+      },
+      {
+        "name": "qwen3.5:9b",
+        "model": "qwen3.5:9b",
+        "modified_at": "2026-11-02T02:48:00.7872477+08:00",
+        "size": 6550825550,
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "details": {
+          "parent_model": "model.gguf",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "9.0B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 262144,
+          "embedding_length": 4096,
+          "runner": "llamacpp"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools",
+          "thinking"
+        ]
+      },
+      {
+        "name": "qwen3:4b",
+        "model": "qwen3:4b",
+        "modified_at": "2026-11-02T02:20:40.0639724+08:00",
+        "size": 2497293931,
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 262144,
+          "embedding_length": 2560,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "model_metadata": {
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.0B",
+      "quantization_level": "Q4_K_M",
+      "runner": "llamacpp"
+    },
+    "model_info": {
+      "general.architecture": "qwen35",
+      "general.base_model.0.name": "Qwen3.5 9B Base",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3.5-9B-Base",
+      "general.base_model.count": 1,
+      "general.file_type": 15,
+      "general.license": "apache-2.0",
+      "general.license.link": "https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE",
+      "general.parameter_count": 8953803264,
+      "general.quantization_version": 2,
+      "general.size_label": "9.0B",
+      "general.tags": [
+        "image-text-to-text"
+      ],
+      "general.type": "model",
+      "qwen35.attention.head_count": 16,
+      "qwen35.attention.head_count_kv": 4,
+      "qwen35.attention.key_length": 256,
+      "qwen35.attention.layer_norm_rms_epsilon": 1e-06,
+      "qwen35.attention.recurrent_layers": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "qwen35.attention.value_length": 256,
+      "qwen35.block_count": 32,
+      "qwen35.context_length": 262144,
+      "qwen35.embedding_length": 4096,
+      "qwen35.feed_forward_length": 12288,
+      "qwen35.full_attention_interval": 4,
+      "qwen35.rope.dimension_count": 64,
+      "qwen35.rope.dimension_sections": [
+        11,
+        11,
+        10,
+        0
+      ],
+      "qwen35.rope.freq_base": 10000000,
+      "qwen35.ssm.conv_kernel": 4,
+      "qwen35.ssm.group_count": 16,
+      "qwen35.ssm.inner_size": 4096,
+      "qwen35.ssm.state_size": 128,
+      "qwen35.ssm.time_step_rank": 32,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.ggml.eos_token_id": 248046,
+      "tokenizer.ggml.merges": [],
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.padding_token_id": 248044,
+      "tokenizer.ggml.pre": "qwen35",
+      "tokenizer.ggml.token_type": [],
+      "tokenizer.ggml.tokens": []
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "parameters": "top_k                          20\ntop_p                          0.95\npresence_penalty               1.5\ntemperature                    1"
+  },
+  "license_sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+  "loaded_after": {
+    "models": []
+  },
+  "scope": "synthetic local model smoke"
+}

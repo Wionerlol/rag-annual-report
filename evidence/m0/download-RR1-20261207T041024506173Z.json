@@ -1,0 +1,18 @@
+{
+  "model": {
+    "role": "RR1",
+    "repo_id": "BAAI/bge-reranker-base",
+    "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "license": "mit",
+    "source": "https://huggingface.co/BAAI/bge-reranker-base"
+  },
+  "files": [
+    {
+      "backend": "huggingface_hub",
+      "exit_code": 0,
+      "seconds": 1352.3334960569998
+    }
+  ],
+  "passed": true,
+  "path": "models/RR1/2cfc18c9415c912f9d8155881c133215df768a70"
+}

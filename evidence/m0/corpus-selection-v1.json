@@ -1,0 +1,126 @@
+{
+  "schema_version": "m0.primary-selection.v1",
+  "selected": [
+    {
+      "document_version_id": "sha256:959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "company_id": "002594.SZ",
+      "report_year": 2023,
+      "sha256": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "company_id": "002594.SZ",
+      "report_year": 2024,
+      "sha256": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:ff9db9796f8cc6e4620b53b62a003e0e26bca9b52ade95253c9ba3842223b304",
+      "company_id": "601633.SH",
+      "report_year": 2023,
+      "sha256": "ff9db9796f8cc6e4620b53b62a003e0e26bca9b52ade95253c9ba3842223b304",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:da4a2d594878268f77def8aee7e0e0ed1f9172a7fdd1414f0ff2f29d5df0f874",
+      "company_id": "601633.SH",
+      "report_year": 2024,
+      "sha256": "da4a2d594878268f77def8aee7e0e0ed1f9172a7fdd1414f0ff2f29d5df0f874",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:5f1ef188878af8d585bd6fb8151146a720fe1a943f04d2090a29905c15457cdb",
+      "company_id": "601633.SH",
+      "report_year": 2025,
+      "sha256": "5f1ef188878af8d585bd6fb8151146a720fe1a943f04d2090a29905c15457cdb",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:4a2339816a97dc00b9196ed9d82b91373f1c3fc1f200313996b0605d74219e45",
+      "company_id": "600104.SH",
+      "report_year": 2023,
+      "sha256": "4a2339816a97dc00b9196ed9d82b91373f1c3fc1f200313996b0605d74219e45",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:c980b2d827f372b5b90742e299d609345c83342584901c96ea95891c43f4ab3f",
+      "company_id": "600104.SH",
+      "report_year": 2024,
+      "sha256": "c980b2d827f372b5b90742e299d609345c83342584901c96ea95891c43f4ab3f",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:aca3b701a1d6c2d59c8063801c579c0b1a589fd7d183e13146e4790cce3d0874",
+      "company_id": "600104.SH",
+      "report_year": 2025,
+      "sha256": "aca3b701a1d6c2d59c8063801c579c0b1a589fd7d183e13146e4790cce3d0874",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:6325c64238c9932e569c5955c14660047bba04617cb4b51daa074e2d4f795479",
+      "company_id": "601238.SH",
+      "report_year": 2023,
+      "sha256": "6325c64238c9932e569c5955c14660047bba04617cb4b51daa074e2d4f795479",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:18ac53b1b5f430bfba34249bf26cfc5ed8025e84150c318447c8e03fa9be0c1f",
+      "company_id": "601238.SH",
+      "report_year": 2024,
+      "sha256": "18ac53b1b5f430bfba34249bf26cfc5ed8025e84150c318447c8e03fa9be0c1f",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:fb3ce0149e4307360f658dd703500acdc652296e1b9306a4f5f5623e4059f043",
+      "company_id": "601238.SH",
+      "report_year": 2025,
+      "sha256": "fb3ce0149e4307360f658dd703500acdc652296e1b9306a4f5f5623e4059f043",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:6904eb9a78a4983f19e1fe461631e6645bbf53d565f7beba197809904c6fab17",
+      "company_id": "000625.SZ",
+      "report_year": 2023,
+      "sha256": "6904eb9a78a4983f19e1fe461631e6645bbf53d565f7beba197809904c6fab17",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:56d524e8d25eb12a1b966450e45e3c475f9203aee4861217bae566a05b8a24cb",
+      "company_id": "000625.SZ",
+      "report_year": 2024,
+      "sha256": "56d524e8d25eb12a1b966450e45e3c475f9203aee4861217bae566a05b8a24cb",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:3418328515d20826ac5c72bc3b0d6337e0ef82caf396ddd915cc5c3f6e86287c",
+      "company_id": "000625.SZ",
+      "report_year": 2025,
+      "sha256": "3418328515d20826ac5c72bc3b0d6337e0ef82caf396ddd915cc5c3f6e86287c",
+      "default_index_included": true
+    },
+    {
+      "document_version_id": "sha256:710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "company_id": "002594.SZ",
+      "report_year": 2025,
+      "sha256": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "default_index_included": true
+    }
+  ],
+  "related_excluded": [
+    {
+      "document_version_id": "sha256:c3f3091b5b59f7450e1c0f4f6034f19c0dd390a5d9cd11c7a32612612bdc3931",
+      "related_primary": "sha256:710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "relationship": "overseas_regulatory_wrapper",
+      "page_index_offset": 1,
+      "default_index_included": false,
+      "raw_document_retained": true
+    }
+  ],
+  "limitations": [
+    "Text equivalence is not byte/visual equivalence or human financial verification.",
+    "No restatement or supersession is inferred; historic references remain version-bound.",
+    "M0 selects sources only; no index has been built."
+  ],
+  "created_at": "2026-12-07T08:31:22.971326+00:00"
+}

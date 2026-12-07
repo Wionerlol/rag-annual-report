@@ -1,0 +1,78 @@
+{
+  "observed_at": "2026-12-07T08:46:22.697924+00:00",
+  "wheel_bytes": 288216466,
+  "architecture": "x86_64",
+  "metadata_method": "64KiB HTTP range wheel central directory; no duplicate installation",
+  "entries": [
+    {
+      "name": "nvidia/__init__.py",
+      "compressed_bytes": 2,
+      "uncompressed_bytes": 0
+    },
+    {
+      "name": "nvidia/cusparse/__init__.py",
+      "compressed_bytes": 2,
+      "uncompressed_bytes": 0
+    },
+    {
+      "name": "nvidia/cusparse/include/__init__.py",
+      "compressed_bytes": 2,
+      "uncompressed_bytes": 0
+    },
+    {
+      "name": "nvidia/cusparse/include/cusparse.h",
+      "compressed_bytes": 16870,
+      "uncompressed_bytes": 296787
+    },
+    {
+      "name": "nvidia/cusparse/include/cusparse_v2.h",
+      "compressed_bytes": 1221,
+      "uncompressed_bytes": 2587
+    },
+    {
+      "name": "nvidia/cusparse/lib/__init__.py",
+      "compressed_bytes": 2,
+      "uncompressed_bytes": 0
+    },
+    {
+      "name": "nvidia/cusparse/lib/libcusparse.so.12",
+      "compressed_bytes": 288181152,
+      "uncompressed_bytes": 387990224
+    },
+    {
+      "name": "nvidia_cusparse_cu12-12.5.8.93.dist-info/License.txt",
+      "compressed_bytes": 14143,
+      "uncompressed_bytes": 59262
+    },
+    {
+      "name": "nvidia_cusparse_cu12-12.5.8.93.dist-info/METADATA",
+      "compressed_bytes": 599,
+      "uncompressed_bytes": 1750
+    },
+    {
+      "name": "nvidia_cusparse_cu12-12.5.8.93.dist-info/WHEEL",
+      "compressed_bytes": 115,
+      "uncompressed_bytes": 144
+    },
+    {
+      "name": "nvidia_cusparse_cu12-12.5.8.93.dist-info/top_level.txt",
+      "compressed_bytes": 9,
+      "uncompressed_bytes": 7
+    },
+    {
+      "name": "nvidia_cusparse_cu12-12.5.8.93.dist-info/RECORD",
+      "compressed_bytes": 481,
+      "uncompressed_bytes": 1089
+    }
+  ],
+  "installer_alive": true,
+  "stream_observation": {
+    "timestamp": "2026-12-07T08:46:44.669766+00:00",
+    "tcp_state": "ESTAB",
+    "tcp_bytes_received": 149641215,
+    "last_receive_ms": 12,
+    "uncompressed_file_bytes": 201878828,
+    "log_errors_or_retries_observed": false,
+    "conclusion": "active progressing slow transport; no duplicate install or torch version change"
+  }
+}

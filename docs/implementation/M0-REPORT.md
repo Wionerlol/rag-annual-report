@@ -1,121 +1,148 @@
 # M0 — Environment & Data 阶段记录
 
-日期：2026-12-07。正式设计 v1.0 未变更；仅执行 M0。
-**状态：进行中，尚未通过 M0 验收。** 人工核验未完成，不能将准备机制、成功下载或解析执行当成已核验 gold。
+2026-12-07；正式设计 v1.0；本轮仅 M0。
+**验收结论：IN_PROGRESS，尚未通过。PR #1 保持 Draft，不合并，不进入 M1。**
+35条Dev与26页解析专项的人审完成数为0；运行成功、候选填充和截图不等于质量正确。
 
 ## Implemented Features
 
-- 独立 Python 3.11 / uv 项目、分组依赖与锁文件；GPU、模型、Ollama、资源互斥及许可证清单的可重跑脚本。
-- 官方年报下载、不可变 SHA-256 文件、追加登记、真实传输失败记录、官方目录披露日期审计与幂等复跑。
-- 原文页特征盘点、开发/独立解析页分组、最小 P0/P1 与 Docling 资格验证入口；原始输出留本机。
-- 35条 Dev 草案、真实候选页审核队列、四类 Ground Truth 和原始 PDF 锚点契约；人工审核绑定内容哈希。
-- 约25页解析专项的统一标注导入；正式150条 test 的分布、分组、隔离与分批冻结协议。
+- 独立Python3.11/uv环境及锁文件、六模型固定revision下载、真实CUDA/模型/解析器资格验证入口。
+- 16份官方PDF版本覆盖5家公司2023–2025年15个组合；不可变哈希、披露版本及包装关联登记。
+- 35条Dev候选、26页/21组解析专项和150条正式test抽样隔离协议；本阶段未制作150条test。
+- 本地审核工具：逐题/逐组查看原始PDF页、编辑四类真值、保存草稿/不确定/人工确认，
+  追加历史、内容哈希绑定、导出既有evaluation契约；无远程模型调用。
+- 公开内容审计、原始运行记录私有备份与公开副本最小化；模型/依赖许可清单。
 
-未实施检索、生成问答、Web、实验优胜选择或M1–M6能力。
+未实施检索、在线金融事实服务、正式Web产品或M1–M6。金融研究与RAG实验两条主线保持不变。
 
 ## Architecture & Code Changes
 
-`scripts/` 是 M0 离线资格验证工具，尚不是生产 RAG Core。
-`evaluation/` 是独立的离线标注/验证域，不向在线系统提供 gold。
-`configs/models-m0.json` 固定6个候选权重 revision；`uv.lock` 固定包与下载哈希。
-`data/` 保存原始文档及追加目录，`artifacts/` 保存带原文的解析与标注材料，均不提交。
-`evidence/m0/` 仅保存不含原始报告内容的运行摘要、元数据、计数和错误。
+`scripts/` 是离线资格验证，不是生产Core。`evaluation/` 独立保存四类Ground Truth、
+源锚点、审核和隔离规则。`evaluation/review_server.py` 是仅绑定127.0.0.1的本地标注辅助工具，
+不是Vue产品；采用会话令牌、同源校验、哈希核对的文档ID读取、追加审核日志与失效检查。
 
-Git 原目录无仓库：建立 `main` 保存 Handoff 基线 `a68f7f3`，实施位于
-`codex/m0-environment-data`。初次交付时远端未配置；后续用户指定远端的同步状态见STATUS。
+`configs/models-m0.json` 固定模型revision；`uv.lock` 固定依赖。
+`data/`、`models/`、`artifacts/` 均忽略。含原文的候选、截图和解析输出仅留本机；
+`evidence/m0/` 保存可公开的计数、版本、哈希、耗时、退出码和失败。
+
+功能分支 `codex/m0-environment-data`，目标 `main`（设计基线a68f7f3）。
+远端为用户指定的公开仓库；现有 [Draft PR #1](https://github.com/Wionerlol/rag-annual-report/pull/1)。
 
 ## Technical Decisions
 
-1. 保持 Windows Ollama 原环境；未启动服务或修改配置，等待用户启动或明确许可。
-2. 项目验证构建选 PyTorch 2.9.1/cu128（官方稳定历史构建），不是声称最新版本。
-   现有系统 Python3.12/PyTorch2.12另作初步探测，结果明确区分，不能替代项目锁定环境。
-3. WSL实际约15GiB RAM，GPU16303MiB；不按整机32GB假设WSL可用内存。
-4. P1只是资格验证原型，尚无可靠多级表头语义或跨页重建；P2先CPU/native-text，OCR另记未验证。
-5. 同公司同年度、不同披露包装的解析样本归入同一依赖家族，防止近重复跨开发/测试分区。
-6. 官方目录日期、PDF目录路径日期、最早跨平台披露时间分别记录；未知更正链不推断。
-7. 大依赖下载发生重启后，降低uv并发至4并延长HTTP等待。另建临时只读复用系统PyTorch的诊断venv，不修改全局包；这与项目3.11/cu128环境分开记录。
-8. 本地研究不等于获得公开发布权；PyMuPDF、模型、语料及派生数据许可分别登记。
+1. 保留Windows Ollama，由用户启动服务；Windows curl访问其localhost，不改变安装、模型或绑定。
+   本轮服务API报告0.40.21；较早客户端检查为0.40.19，分别保留，不推断升级原因。
+2. 项目目标为Python3.11/PyTorch2.9.1+cu128；旧系统Python3.12/torch2.12+cu130只作初步证据，
+   不替代项目锁定环境验收。按实际WSL约15GiB RAM、GPU16303MiB验证，不按整机32GB假定。
+3. 比亚迪2025 A股268页文件为默认主来源；269页港股监管包装文件保留、不默认重复索引。
+   268/268页文本按偏移1相等，不证明视觉/字节等价或财务重述。见DECISIONS的M0-SOURCE-01。
+4. P2先CPU/native-text及准确表格模型；下载与解析计时分开。OCR、完整跨页重建与人工质量另记。
+5. 同公司年度的包装近重复属于同一依赖家族；独立解析组不用于解析器选型/调参。
+6. 用户本轮明确选择源码AGPL-3.0-or-later；依赖、模型、原始语料及派生内容权利分别核验。
+   未授权付费API，不fallback远程服务，不自行替换模型/精度。
 
 ## Tests & Acceptance Evidence
 
-| 验证 | 已有证据 / 状态 |
-|---|---|
-| 环境基础 | WSL2、RTX5080Laptop、CUDA驱动、实际RAM/磁盘/工具版本：`environment-*.json` |
-| IV-01初步CUDA | 系统Python3.12.3 / torch2.12.0+cu130：真实512×512矩阵乘法与CPU参考通过；sm_120存在；最大绝对差0.00018310546875。`model-cuda-cuda-20261207T033102Z.json`；不是项目锁定环境验收 |
-| IV-02资源锁 | 两个真实独立进程模拟CLI/Web，互斥区不重叠；没有GPU负载，不能证明外部应用协调完成。`cooperation-20261207T032250Z.json` |
-| IV-02Ollama | Windows客户端0.40.19、已安装qwen3.5:9b，但服务未运行；本机API连接失败如实保存。8K/16K、结构化输出/工具和卸载待实测 |
-| IV-03获取 | 16份官方PDF版本覆盖15个公司年度组合，总110,975,037字节；哈希/字节/PDF头尾检查通过；幂等复跑16项EXISTS、exit0 |
-| IV-03披露 | 15/16精确匹配巨潮公告ID和URL；教学链接属于港股包装版本，未匹配A股公司目录，原审计exit1保留 |
-| 文件内容初检 | 16份可打开；机器检查年度/报告标题与公司词，简称匹配不等于法律主体核验；未声称人工逐份完整审阅 |
-| IV-04盘点 | 系统PyMuPDF初步16版本4,284页；26页/21组草案，18开发组/3独立组；人工核验0 |
-| IV-04解析 | 顶层依赖固定的独立环境执行6开发页（含完整相邻页组）的P0/P1：12次执行成功、P1检测7表格；全部待人工质量核验。P2待实测。`parsers-pinned-subset-p0-p1.json` |
-| IV-05许可 | 上游软件/6模型许可已查；完整安装清单及实际Docling权重条款待补；公开发布许可未解决 |
-| IV-06/07 | 完整FAISS/BM25/SQLite/恢复验收属于M1，未提前宣称通过 |
+以下路径以 `evidence/m0/` 为基准；PASS仅指该行定义的检查，不等于M0或金融质量通过。
 
-标注侧已执行系统环境 CLI：35草案格式检查通过；`--require-gold`拒绝未审核草案；
-21组解析标注导入后源版本/哈希/页边界检查通过。Python3.11、锁文件同版本的顶层依赖在独立uv环境中执行：pytest最终30项及3个subtest通过，0跳过；全仓Ruff检查通过。完整项目环境同步仍待完成，独立环境不冒称完整lock同步。证据：`cpu-contract-suite-20261207T034855Z.log`与对应JSON；早期27项记录保留。
-获取脚本3项合成传输/不可覆盖单元测试通过，不是人工语料核验。
+| 项目 | 状态与真实范围 | 证据 |
+|---|---|---|
+| 旧长作业 | 已检查：旧continue/install/download进程均不在；旧progress停留waiting且无终态，退出原因未知。6模型下载已完成，未重复下载；只接续缺失环境安装 | `resume-observation.json`、`download-E0/E1/E2/RR1/RR2/RR3-*.json` |
+| IV-01 系统初步 | PASS，系统Python3.12.3/torch2.12.0+cu130矩阵乘法及E0 CPU/GPU；不是项目验收 | `model-cuda-cuda-20261207T033102Z.json`、`model-E0-*.json` |
+| IV-01 项目锁定环境 | PASS，Python3.11.17、torch2.9.1+cu128、transformers4.57.6导入；冻结同步退出0。模型前向另记 | `project-environment-sync.json`、`uv-sync-final.log` |
+| IV-01 六模型/算子 | PASS，项目环境CUDA矩阵CPU参考通过；六模型各单条/批量4/显式长度截断三例，18例输出有限。E0/RR1测试上限512，其余1024；不声称官方最大窗口已资格验证 | `models-project-summary-20261207T091127785627Z.json`、`model-*-cuda-20261207T091*.json`及对应GPU曲线 |
+| IV-02 Ollama | PASS，真实Windows API、qwen3.5:9b/Q4_K_M；8K/16K配置、JSON、工具参数与验证后结果回传、显式卸载 | `ollama-20261207T083038Z.json`、`ollama-windows-real-20261207T083038Z.json/.log` |
+| IV-02 上下文范围 | 实际prompt_eval_count为2559/5079，驻留配置8192/16384；不声称满窗口召回或金融正确率。测试后/api/ps为空 | 同上 |
+| IV-02 资源协调 | PASS，被测合作进程真实Ollama→卸载→Torch，互斥区不重叠；Torch排队7.63秒；真实驻留占用负例在进入CUDA前拒绝，退出3符合预期，最终模型卸载。不是任意外部程序排他保证 | `resource-coordination-real-20261207T091158839489Z.json`（18个整卡显存样本） |
+| IV-03 获取/身份 | 16版本/15组合、110975037字节；下载哈希/PDF检查及幂等复跑通过。人工完整性与适用口径仍需核验 | `acquisition-summary-v2.json`、`corpus-manifest-v2.jsonl`、`report-inspection-reproduced-v2.json` |
+| IV-03 主来源 | 15个默认来源均对应保留的官方目录公告ID与URL；包装关联保留且不默认重复索引。未建索引 | `corpus-selection-v1.json`、`primary-catalog-validation.json`、`byd2025-wrapper-comparison.json` |
+| IV-04 难点/解析 | 执行完成、质量未通过：4284页盘点；6真实开发页P0/P1/P2共18执行，P2 CPU69.207秒/7表格；发现续页首行误作表头、年龄/职务及日期/持股列拼接 | `parsers-project-real.json`、`parsers-agent-observations.json`；本机 `artifacts/m0/runtime/parsers-project/comparison.html` |
+| 审核工具 | PASS，13项聚焦测试及双进程/乱序响应回归；Node/Chromium合成编辑、精确小数、草稿/单项确认/不确定通过；真实56记录只读、PDF页图加载，无代填审核 | `review-tool-validation.json`、`review-service-upgrade.json`、`review-service-browser-final.json`；本机 `artifacts/m0/review-browser-check/` |
+| Dev准备/人工审核 | 35条待审核；19题含51数值候选，5现金流题10条件计算；13语义题部分证据、3行为题。gold=0 | `candidate-preparation-v3.json`；本机 `artifacts/annotation/m0-review-ready-v3/` |
+| Parsing人工审核 | 26页/21组待审核；预填P0文本必须人工纠错，不作为独立gold评分P0 | 同上 `parsing-groups.jsonl` |
+| 正式test协议 | 已建立150条分布、按组隔离、M1–M2分批核验与M2末冻结协议；本轮无正式test调优或成绩 | `docs/implementation/annotation-protocol.md` |
+| IV-05 许可/发布 | 源码AGPL-3.0-or-later已落实，lock检查通过；133实际分发包/通知文件及六模型卡、Docling9资产文件已登记。MPL/LGPL/GCC例外/NVIDIA二进制条款单列，语料/权重/二进制不随源码发布 | `docs/implementation/LICENSES.md`、`model-license-inventory-project-notices.json`、`model-license-inventory-docling-assets-complete.json`、`project-license-provenance.json` |
+| 公开内容审计 | 当前待发布树规则扫描0命中；模型/原文/截图/真实数值种子及审核结果留本机。旧历史17份元数据记录仍在，不声称历史清除 | `publication-audit-final.json`、`publication-history-audit.json`、两个minimization manifest |
+| IV-06/07 | NOT_STARTED：完整FAISS/BM25/SQLite/恢复验收在M1 | 既有ACCEPTANCE范围不变 |
+
+项目锁定环境执行 `.venv/bin/ruff check .`、`.venv/bin/ruff format --check .` 与
+`.venv/bin/python -m pytest -q`：72 passed、3 subtests passed、0 skipped，全部退出0。
+证据为 `project-code-validation-v3.json` 与 `project-{ruff,format,pytest}-validation-v3.log`。
+这些是CPU契约/单元/集成检查；不等同GPU或真实外部服务检查。旧30项与轻量环境60项结果仍保留，
+但不替代本轮完整锁定环境的验证。后续若有代码修复须另存新验证记录。
 
 ## Experiment Results
 
-本阶段没有RAG质量分数、模型排名、语义Judge或正式test成绩。
+没有RAG质量分数、模型排名、Judge评价或正式test成绩。
 
-- 系统CUDA探测是算子兼容性证据；E0另在既有运行时的隔离诊断venv完成GPU(float16)及CPU(float32)单条/批量4条/512token前向，输出有限512维归一化向量，长输入截断明确记录。其余5个模型待完成，不证明6个候选全部可用。
-- 两份比亚迪2025文件：A股版本268页；教学链接269页，首为海外监管公告。
-  268/268个原文页的PyMuPDF提取文本按偏移1逐页相等；不等于PDF字节/视觉完全相同，
-  也不是更正或财务重述。见 `byd2025-wrapper-comparison.json` 和 `report-inspection-reproduced-v2.json`。
-- Dev最新候选队列35题，34题带177个候选页引用；越界投资预测题无财务证据候选。
-  这些是关键词辅助定位，不是标准证据。Gold=0，不计算准确率。
-- 页特征只是启发式：疑似扫描候选可能是封面/图页；当前尚不能证明OCR测试覆盖充分。
+- 项目Python3.11/torch2.9.1+cu128算子及六模型全部通过；sm_120编译支持存在且实际算子可执行，
+  CPU参考最大绝对误差0.00018310546875。18条合成模型前向不是检索/重排质量评价。
+- Ollama本轮合成检查4项通过，总监测83.48秒，真实退出0；显存曲线在对应monitor JSON。
+  8K/16K驻留模型显存约5.46/5.73GiB，数值来自/api/ps，整卡曲线另计。
+- 三版标注材料均保留。v3提供明确期间/原单位/原PDF锚点与截图；计算为Decimal条件计算，
+  未通过口径核验前不进入生产确定性计算，不替代人工。
+- 长城比较期存在原报告与后续调整列差异，明确待仲裁，不静默认定最新数字。
+  dev030广汽风险证据候选仍有缺口；候选检索未命中不等于报告未披露。
+- 解析候选标准文本来自P0，属于待纠错输入；人审之前不得据此宣称P0准确率。
+- 核心库9个扫描启发式候选主要为封面、章节照片/分隔页，未确立真实OCR财务页；
+  另登记官方中央财经大学教育基金会2024财务报告第7页扫描表，原生文本为0且图像横置，
+  仅作外部解析专项，不加入15份语料或35/26标注集。见 `ocr-gap-observation.json`。
+  三个native模式实际均返回0字符，P2仍检测出1表格，构成明确负例；见
+  `external-native-negative.json`。OCR模式仍未实测，不能因存在候选就声称OCR资格通过。
 
 ## Representative Failure Cases
 
-- 原目录不是Git仓库，第一次`git status`退出128；完成基线初始化后建立功能分支。
-- Windows与WSL本机11434连接失败，服务不在运行；未自行迁移或修改绑定配置。
-- 巨潮A股目录未返回教学链接的公告ID：保留失败记录后查明港股包装和页码偏移，
-  不静默以另一PDF覆盖历史版本。
-- 首次依赖下载较慢；独立验证曾等待共享Ruff缓存锁300秒超时。这是环境/下载竞争，
-  不是代码断言失败。改用独立缓存后再验证。
-- 权重串行curl下载慢，主动中断并保留partial与记录，改用官方HF下载库、相同revision。
+- 旧自动接续作业留下waiting状态但进程已不在；不能把progress文件当作存活证明。
+  本轮检查真实PID/导入/文件，并只补未完成工作，保留未知退出原因。
+- 早期Ollama服务未启动导致连接失败；用户启动后本轮成功，历史失败仍保留。
+- 港股包装公告不在对应A股公告目录精确匹配中；查明包装关系后保留两份身份，不覆盖历史源。
+- 依赖下载、缓存锁等待与HF传输中断属于环境问题，不能混写为模型不兼容。
+  本轮单流安装退出143，终止原因未知（`uv-sync-resume-terminated.json`）；确认原进程退出后，
+  以同一官方URL的非重叠8MiB分段恢复缺失wheel，整体SHA与锁文件一致后才安装，
+  冻结同步退出0。没有换版本/精度，失败与成功分别保留。
+- 内部代码自查发现审核目录多进程写入缺少互斥、异步切页可能显示过期原图；
+  已加生命周期文件锁与记录/页图请求序号，真实双进程与合成浏览器逆序响应回归通过。
+  实际审核服务已备份后升级，原地址/口令与已保存文件内容保持不变；没有代填真人确认。
+- 初版语义候选将境外股东人数当作海外经营信息；v3移除并按管理层披露重新选取，
+  展示了“关键词命中/字符串存在”不足以证明答案相关或财务正确。
+- 发布自查发现新准备脚本内嵌真实财务数值表；提交前已移入私有种子文件，
+  公共测试改用合成值。种子哈希与本地复现计数保留，不将抽取数据夹带为源码公开。
+- 公开历史中17个文件含本机路径/主机名/过宽系统包清单。当前副本已最小化，
+  完整原始字节保留私有备份，manifest记录双哈希。既有Git历史仍保留，未重写/force-push。
+  本轮另外9份运行公开副本已最小化，双哈希见 `publication-minimization-applied-v2.json`；
+  当前公开文件哈希汇总见 `runtime-acceptance-public-summary.json`，原始运行SHA仍保留。
+  当时规则未检出凭据/PDF/权重/报告正文负载；这不是未知秘密绝对不存在的证明。
 
-## Known Limitations / 待用户与后续执行
+## Known Limitations / 人工操作与未决项
 
-- 35条Dev、26页解析专项均未人工核验；必须逐项对照PDF确认数值、期间、单位、
-  口径、锚点、公式与行为，记录审核人和用时。自动填满字段不构成完成。
-- E0在既有运行时CPU/GPU前向通过；项目锁定环境、其余5模型、Docling真实输出、Ollama长上下文及资源争用尚不能标记通过。
-- 尚未测试统一WSL Ollama拓扑；既有Windows环境保持不变。
-- 更正链未穷尽、最早跨平台披露时间未全面核实；包装等价也不能抹去文档版本身份。
-- PDF/派生标注再分发、PyMuPDF发布方式与仓库许可证未确定；无付费API授权。
-- 初次交付时未提供远端；后续用户已指定公开GitHub仓库并授权同步，见STATUS。M0验收状态不因此改变。
+1. 使用 [审核工具说明](review-tool.md) 的v3入口，逐题核对原PDF、期间/单位/合并口径、重述、
+   必要答案、AND/OR证据及计算。完整检查后由用户填写姓名、备注与勾选确认；有疑问选“不确定”。
+   审核导出文件可直接用 `python -m evaluation validate` 检验；不得由代理代填真人审核。
+2. 解析专项逐页/跨页组核对文本、表头、数值行列、单位、页码与结构。
+   先打开本机 `artifacts/m0/runtime/parsers-project/comparison.html` 对照6开发页；
+   P2目前只通过可执行性检查，已发现结构错误，未经人工质量核验不能用于可信金融结构。
+   原解析器候选保留，不擅自切换MinerU/PaddleOCR，也不提前做M2实验。
+3. 许可未知项必须记录；未取得年报/派生内容再分发授权前仅在本机保留，不上传截图或原文。
+4. 全部WSL Ollama拓扑未测，本轮不迁移；共享锁不控制任意外部程序，外部占用检测仍有竞争窗口。
+5. 语义候选并非完整归纳；更正链与最早跨平台披露尚未穷尽核实，不把机器初检变成人工认证。
+6. 公开历史中的非凭据本机元数据仍存在；当前脱敏不撤销旧公开，未获历史重写授权。
 
 ## Learning Walkthrough
 
-1. **获取与身份**：`scripts/acquire_reports.py`下载到临时文件，检查PDF头尾及长度，
-   计算SHA-256，再以不可覆盖方式发布原文件并追加登记。公司+年度不是版本唯一键。
-   先运行`--help`查看获取与目录审计入口；重复获取必须复核已有哈希。
-2. **定位与版本**：`scripts/inspect_reports.py`对原文件做机器初检。
-   比亚迪包装案例说明“PDF实际页索引”和“印刷页码”必须分开，也说明哈希不同
-   不自动代表财务数据重述。历史引用仍需绑定各自确切文件。
-3. **解析不是事实验证**：`scripts/inventory_pages.py`用字符、数值、图像面积与线条
-   提议困难页；`qualify_parsers.py`保存真实P0文本/P1表格/P2结果。检测到表格不代表
-   数字与行列、年度、单位正确，不能直接升级为ValidatedFinancialFact。
-4. **模型探测**：`qualify_models.py`用固定合成输入，记录模型revision、dtype、实际
-   tokenizer长度、显式截断、有限输出、耗时与峰值显存。CUDA矩阵乘法比较CPU参考：
-   数值误差允许有限浮点容差，不把“有GPU设备”当作算子成功。Embedding归一化为
-   `v / ||v||₂`；BGE使用CLS，Qwen Embedding使用最后有效token；Qwen Reranker
-   比较yes/no logits。它们只是正确调用路径，检索收益留到M2真实对照。
-5. **标注与隔离**：`evaluation/contracts.py`保存Answer/Evidence/Reasoning/Behavior，
-   Evidence的外层候选路径是OR、每条路径内锚点是AND。审核绑定规范化内容SHA-256，
-   改动内容会使旧审核失效。`prepare_annotations.py`连接官方目录与实际PDF页数；
-   CLI拒绝未审核gold、越界页码和跨分区依赖。人工本身仍是流程信任，不是程序能证明。
-6. **复现**：从README安装锁定环境，然后按标注协议和解析记录的命令运行；
-   原文/大产物在本机，Git仅保存元数据与可重跑代码。失败结果也保留，之后成功
-   不抹去先前失败。当前不使用正式test调优，不产生API费用。
-
-## 本轮长作业状态
-
-已启动 `continue_m0_validation.py` 接续独立安装和权重下载后的自动验证（仅M0）。
-当前以实时 `artifacts/m0/continuation-*/progress.json` 为准；完成前不能把预排命令列为已执行。
-下载使用固定revision；等待预算7200秒，不代表模型/解析器质量门槛。结束摘要写入
-`evidence/m0/continuation-*.json`，成功也不自动通过人工标注、Ollama、许可和M0里程碑验收。
-本地提交保存当前可审查代码及已有证据；后续生成的结果需继续审阅并另行提交。
+1. **数据身份**：`acquire_reports.py`临时下载→PDF/长度检查→SHA-256不可覆盖保存→追加登记。
+   `select_corpus.py`选择默认15来源但保留包装身份。公司+年份不是文档版本唯一键。
+2. **解析与事实**：`inventory_pages.py`启发式选困难页，`qualify_parsers.py`固定开发样本输出
+   P0/P1/P2及原页对照。表格检测不能证明年度列、单位、合并口径正确；跨页续表须核对组内全部页。
+3. **模型资格**：`qualify_models.py`验证资产哈希、真实前向/批量/截断与有限输出，记录版本、
+   dtype、耗时、显存。BGE用CLS，Qwen embedding用最后有效token，再作 `v/||v||₂`；
+   Qwen reranker比较yes/no logits。算子兼容与金融检索质量分开，后者留到授权阶段。
+4. **资源协调**：`qualify_ollama.py`通过Windows本机API验证配置，`resource_coordination_real.py`
+   用独立子进程flock串行GPU工作并在Torch入口检查Ollama驻留，卸载后再进入；
+   外部占用负例应拒绝执行而非偷偷降精度。此探针不是M1生产调度器。
+5. **真值与审核**：`prepare_candidates.py`只准备建议；`contracts.py`表示Answer/Evidence/
+   Reasoning/Behavior，证据外层OR、每条路径内AND。`review_server.py`在明确人工操作后
+   将规范化内容哈希与审核版本绑定，内容变更使旧审核失效；追加日志保留历史。
+   Decimal条件同比为 `(本期-基期)/基期*100`，必须先人工确认可比性与零/负基期处理。
+6. **证据与许可**：公开运行摘要与私有原始日志分离，脱敏manifest保存前后哈希；
+   下载完成、执行成功、质量正确、人工核验、再分发许可是五种不同结论。
+   按README锁定环境复现，按review-tool逐项审核，不使用正式test调参，不调用付费API。

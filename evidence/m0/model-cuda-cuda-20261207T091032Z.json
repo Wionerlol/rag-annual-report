@@ -1,0 +1,33 @@
+{
+  "role": "cuda",
+  "device": "cuda",
+  "timestamp": "20261207T091032Z",
+  "synthetic": true,
+  "status": "passed",
+  "cases": [],
+  "script_sha256": "d4d8ec261373482825a20857eec94046650db0c308501b62bc69ce9e7b0d3492",
+  "lock_sha256": "8657aecd5580467fff2432f4a32a955ed847cb9fa91676fc85b2d5d43559c294",
+  "torch": "2.9.1+cu128",
+  "cuda_runtime": "12.8",
+  "python": "3.11.17",
+  "interpreter": "<USER_HOME>/projects/rag-annual-report/.venv/bin/python",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "compiled_arches": [
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "max_abs_error": 0.00018310546875,
+  "elapsed_seconds": 2.5862745010017534,
+  "max_rss_kib": 821448,
+  "peak_allocated_bytes": 11665408,
+  "peak_reserved_bytes": 25165824
+}

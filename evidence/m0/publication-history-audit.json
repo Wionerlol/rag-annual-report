@@ -1,0 +1,140 @@
+{
+  "scope": "reachable Git history blobs from --all refs at observation time",
+  "history_blobs_scanned": 92,
+  "findings": [
+    {
+      "path": "evidence/m0/E0-cpu-existing-runtime-20261207T034513Z.json",
+      "git_blob_oid": "e24ab94b71e3accf30e694e08ed11f1e363cff31",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/E0-existing-runtime-20261207T034458Z.json",
+      "git_blob_oid": "bf17443c98041f72b5a4325b52c766f96cb3f59e",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/E0-verified-assets-20261207T035120Z.json",
+      "git_blob_oid": "fa53f4c74c4b78474c989661f527ac0738da211c",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/annotation-validation-summary.json",
+      "git_blob_oid": "2c85b8145f26367fd8cfafdfcabe045121f80a14",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/cpu-contract-suite-20261207T034855Z.json",
+      "git_blob_oid": "e8c54a07d4f94046b1918ad58852162892138576",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/docling-alternate-dry-run.json",
+      "git_blob_oid": "79e23bdf2860c46306d83685ff97c89f27315ff1",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/environment-20261207T032123Z.json",
+      "git_blob_oid": "6cd09692977b3e678b36507f116e9e2071856b7e",
+      "rules": [
+        "broad_system_package_inventory",
+        "host_identifier_command_output"
+      ]
+    },
+    {
+      "path": "evidence/m0/environment-20261207T033312Z.json",
+      "git_blob_oid": "a4f202849ba2e053b9db52a0629381c3b460e8a8",
+      "rules": [
+        "broad_system_package_inventory",
+        "host_identifier_command_output"
+      ]
+    },
+    {
+      "path": "evidence/m0/existing-runtime-shared-cache-interrupted.log",
+      "git_blob_oid": "73bb4e3bc26b4e40dfcf9541c7d1492817341fb8",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/inventory-pinned-subset-v2.json",
+      "git_blob_oid": "021c24d62eadf9a650c890b35c5370932c657d3f",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/model-E0-cpu-20261207T034514Z.json",
+      "git_blob_oid": "7bac7e28b9349bf55c7a5009f9da6dd16bc5ca7f",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/model-E0-cuda-20261207T034458Z.json",
+      "git_blob_oid": "1c1670e8a6dbbf7b97a52eb5d09c09cf108ae62f",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/model-E0-cuda-20261207T035120Z.json",
+      "git_blob_oid": "af707840b850c79e551a95fb2dd9e6560bba4c02",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/ollama-installed-20261207T035248058147Z.json",
+      "git_blob_oid": "dc96bb1d026c41d3d923a40313e0b6d4817cb0dd",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/parsers-pinned-subset-p0-p1.json",
+      "git_blob_oid": "83d7c2850c94509e8bb9423c862c7d6565b6a046",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/pinned-subset-distributions.json",
+      "git_blob_oid": "ff9cad61037c819aa3f3fa19a000e3c6823e935a",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/pytest-pinned-subset.json",
+      "git_blob_oid": "10ee35ab7479baca34de72f31487f7cc66fdd9b4",
+      "rules": [
+        "local_absolute_path"
+      ]
+    }
+  ],
+  "finding_counts": {
+    "local_absolute_path": 15,
+    "broad_system_package_inventory": 2,
+    "host_identifier_command_output": 2
+  },
+  "secrets_found": false,
+  "history_rewritten": false,
+  "limitations": [
+    "Pattern scan does not prove absence of unknown secrets.",
+    "Current-tree redaction does not remove previously published historical blobs.",
+    "Remote dangling objects, forks, caches, downloads and inaccessible refs are outside this scope."
+  ],
+  "timestamp": "2026-12-07T08:31:20.852219+00:00"
+}

@@ -6,7 +6,7 @@
     "pydantic": "2.14.4",
     "pytest": "9.2.0",
     "ruff": "0.17.6",
-    "uv_cache": "/tmp/rar-evaluation-uv-cache",
+    "uv_cache": "<TEMP_PATH>",
     "mode": "isolated uv run; shared project venv not mutated"
   },
   "checks": {

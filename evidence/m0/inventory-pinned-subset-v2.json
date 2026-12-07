@@ -3,7 +3,7 @@
   "timestamp": "2026-12-07T03:43:15.372812+00:00",
   "pymupdf_version": "1.28.2",
   "python": "3.11.17",
-  "interpreter": "/tmp/rar-evaluation-uv-cache/builds-v0/.tmpAGLnEx/bin/python",
+  "interpreter": "<TEMP_PATH>",
   "source_registry": "data/registry.jsonl",
   "pages": 4284,
   "documents": 16,

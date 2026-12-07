@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-07T09:18:08.034413+00:00",
+  "service": "http://127.0.0.1:8765",
+  "runtime": "project .venv",
+  "source": {
+    "runtime": "project .venv",
+    "backend_sha256": "e768e6a3ae58fbcc283e86950fea7770af47414ef482a6c87c9539401176b7ff"
+  },
+  "records": 56,
+  "gold": 0,
+  "real_annotation_posts": 0,
+  "second_writer_rejected": true,
+  "exports_unchanged_by_refused_writer": true,
+  "token_preserved": true,
+  "original_inputs_preserved": true,
+  "private_upgrade_backup": "artifacts/annotation/review-upgrade-backups/20261207T091724Z",
+  "scope": "real service read-only and exclusive-writer verification; no human approval"
+}

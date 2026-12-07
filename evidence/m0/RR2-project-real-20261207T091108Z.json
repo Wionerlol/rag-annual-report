@@ -1,0 +1,102 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "scripts/qualify_models.py",
+    "RR2"
+  ],
+  "exit_code": 0,
+  "seconds": 9.399317212999449,
+  "samples": [
+    {
+      "seconds": 0.056121486999472836,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 0.6160139579988027,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.151431963997311,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.682892577999155,
+      "gpu_csv": "148, 16303, 2, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.2149932899992564,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.7450078739966557,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 3.291333011999086,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 3.830089641996892,
+      "gpu_csv": "148, 16303, 1, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 4.382595267998113,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 4.92148177999843,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 5.480399600997771,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 6.102706847999798,
+      "gpu_csv": "148, 16303, 0, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 6.653207569997903,
+      "gpu_csv": "831, 16303, 6, 68",
+      "exit_code": 0
+    },
+    {
+      "seconds": 7.1890507389980485,
+      "gpu_csv": "1151, 16303, 8, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 7.74081058399679,
+      "gpu_csv": "1531, 16303, 11, 72",
+      "exit_code": 0
+    },
+    {
+      "seconds": 8.32597758099655,
+      "gpu_csv": "1531, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 8.898742229997879,
+      "gpu_csv": "1531, 16303, 0, 69",
+      "exit_code": 0
+    }
+  ],
+  "gpu_columns": [
+    "memory.used MiB",
+    "memory.total MiB",
+    "utilization %",
+    "temperature C"
+  ]
+}

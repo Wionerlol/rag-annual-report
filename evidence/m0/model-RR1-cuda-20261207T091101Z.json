@@ -1,0 +1,89 @@
+{
+  "role": "RR1",
+  "device": "cuda",
+  "timestamp": "20261207T091101Z",
+  "synthetic": true,
+  "status": "passed",
+  "cases": [
+    {
+      "batch": 1,
+      "input_tokens_before": 25,
+      "input_tokens_after": 25,
+      "truncated": false,
+      "seconds": 0.23606134700094117,
+      "output_shape": [
+        1
+      ],
+      "finite": true,
+      "scores": [
+        5.0390625
+      ]
+    },
+    {
+      "batch": 4,
+      "input_tokens_before": 25,
+      "input_tokens_after": 25,
+      "truncated": false,
+      "seconds": 0.006223361000593286,
+      "output_shape": [
+        4
+      ],
+      "finite": true,
+      "scores": [
+        5.0390625,
+        5.0390625,
+        5.0390625,
+        5.0390625
+      ]
+    },
+    {
+      "batch": 1,
+      "input_tokens_before": 2413,
+      "input_tokens_after": 512,
+      "truncated": true,
+      "seconds": 0.01168585699997493,
+      "output_shape": [
+        1
+      ],
+      "finite": true,
+      "scores": [
+        3.509765625
+      ]
+    }
+  ],
+  "script_sha256": "d4d8ec261373482825a20857eec94046650db0c308501b62bc69ce9e7b0d3492",
+  "lock_sha256": "8657aecd5580467fff2432f4a32a955ed847cb9fa91676fc85b2d5d43559c294",
+  "torch": "2.9.1+cu128",
+  "cuda_runtime": "12.8",
+  "python": "3.11.17",
+  "interpreter": "<USER_HOME>/projects/rag-annual-report/.venv/bin/python",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "compiled_arches": [
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "transformers": "4.57.6",
+  "model": {
+    "role": "RR1",
+    "repo_id": "BAAI/bge-reranker-base",
+    "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "license": "mit",
+    "source": "https://huggingface.co/BAAI/bge-reranker-base"
+  },
+  "dtype": "torch.float16",
+  "tested_length_ceiling": 512,
+  "maximum_model_context_qualified": false,
+  "elapsed_seconds": 5.655271873001766,
+  "max_rss_kib": 2737132,
+  "peak_allocated_bytes": 582360064,
+  "peak_reserved_bytes": 606076928
+}

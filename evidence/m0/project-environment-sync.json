@@ -1,0 +1,35 @@
+{
+  "package": "nvidia-cusparse-cu12",
+  "version": "12.5.8.93",
+  "wheel": {
+    "url": "https://files.pythonhosted.org/packages/c2/f5/e1854cb2f2bcd4280c44736c93550cc300ff4b8c95ebe370d0aa7d2b473d/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "hash": "sha256:1ec05d76bbbd8b61b06a80e1eaf8cf4959c3d4ce8e711b65ebd0443bb0ebb13b",
+    "size": 288216466,
+    "upload-time": "2025-03-07T01:48:13.779Z"
+  },
+  "locked_sha256_verified": true,
+  "uv_lock_sha256": "8657aecd5580467fff2432f4a32a955ed847cb9fa91676fc85b2d5d43559c294",
+  "workers": 6,
+  "seconds": 450.1981928280002,
+  "local_wheel": "artifacts/m0/locked-wheel/1ec05d76bbbd8b61b06a80e1eaf8cf4959c3d4ce8e711b65ebd0443bb0ebb13b/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "scope": "same locked URL and bytes; range transport only",
+  "observed_at": "2026-12-07T09:08:20.961171+00:00",
+  "recovery_exit_code": 0,
+  "installations": [
+    {
+      "command": "uv pip install --python .venv/bin/python --no-index --find-links artifacts/m0/locked-wheel/1ec05d76bbbd8b61b06a80e1eaf8cf4959c3d4ce8e711b65ebd0443bb0ebb13b --no-deps nvidia-cusparse-cu12==12.5.8.93",
+      "exit_code": 0,
+      "log": "artifacts/m0/resume/cusparse-local-install.log"
+    },
+    {
+      "command": "uv sync --frozen --group models --group parsing",
+      "exit_code": 0,
+      "log": "artifacts/m0/resume/uv-sync-final.log"
+    }
+  ],
+  "log_sha256": {
+    "artifacts/m0/resume/locked-wheel-recovery.log": "274df9177197af024cc87288ccf006228e9fb3710e0b9e1905ed8f3a6be44df0",
+    "artifacts/m0/resume/cusparse-local-install.log": "638da056b79b9bed6f497857df48cb3a39bd653b7f7f763e63ffdf028a9f258b",
+    "artifacts/m0/resume/uv-sync-final.log": "90c3aa9fddd13747146034e53f34729ee0335d7d67079791d2ca819a0fb546a7"
+  }
+}

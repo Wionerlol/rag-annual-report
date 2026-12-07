@@ -1,6 +1,6 @@
 {
   "model": "qwen3.5:9b",
-  "manifest_path": "/mnt/e/Ollama/models/manifests/registry.ollama.ai/library/qwen3.5/9b",
+  "manifest_path": "<WINDOWS_PATH>",
   "manifest_sha256": "85879493124988ce76ff36a6ac583504cc8d893727db6a0c4f9992a079e6ca49",
   "manifest": {
     "schemaVersion": 2,

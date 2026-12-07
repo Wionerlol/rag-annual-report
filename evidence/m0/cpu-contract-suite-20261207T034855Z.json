@@ -3,7 +3,7 @@
     "uv",
     "run",
     "--cache-dir",
-    "/tmp/rar-evaluation-uv-cache",
+    "<TEMP_PATH>",
     "--isolated",
     "--no-project",
     "--python",

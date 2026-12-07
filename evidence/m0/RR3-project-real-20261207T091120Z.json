@@ -1,0 +1,82 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "scripts/qualify_models.py",
+    "RR3"
+  ],
+  "exit_code": 0,
+  "seconds": 7.178350430000137,
+  "samples": [
+    {
+      "seconds": 0.040293392001331085,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 0.5790242570001283,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.1120938200001547,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.642507797001599,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.189492579000216,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.718736725000781,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 3.2697967770000105,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 3.8260126130007848,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 4.44288606900227,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 5.024522971001716,
+      "gpu_csv": "134, 16303, 0, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 5.606823059999442,
+      "gpu_csv": "1543, 16303, 18, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 6.141500003999681,
+      "gpu_csv": "2131, 16303, 28, 69",
+      "exit_code": 0
+    },
+    {
+      "seconds": 6.678181727002084,
+      "gpu_csv": "2131, 16303, 0, 70",
+      "exit_code": 0
+    }
+  ],
+  "gpu_columns": [
+    "memory.used MiB",
+    "memory.total MiB",
+    "utilization %",
+    "temperature C"
+  ]
+}

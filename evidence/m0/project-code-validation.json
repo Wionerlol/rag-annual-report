@@ -1,0 +1,33 @@
+{
+  "observed_at": "2026-12-07T09:09:39.381989+00:00",
+  "environment": "project .venv Python3.11.17 after frozen models+parsing sync",
+  "checks": {
+    "ruff": {
+      "exit_code": 0,
+      "log": "evidence/m0/project-ruff-validation.log",
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "format": {
+      "exit_code": 0,
+      "log": "evidence/m0/project-format-validation.log",
+      "sha256": "d6618aac860f8215745a8e56a5cc32d7f88af148570217bf95dcb18d3ed520d1"
+    },
+    "pytest": {
+      "exit_code": 0,
+      "log": "evidence/m0/project-pytest-validation.log",
+      "sha256": "57e3f6d5eda6567a379b79826652e098f9845dda659bdc4f9d658474386eed8a"
+    }
+  },
+  "tests": {
+    "passed": 67,
+    "subtests_passed": 3,
+    "skipped": 0
+  },
+  "commands": [
+    ".venv/bin/ruff check .",
+    ".venv/bin/ruff format --check .",
+    ".venv/bin/python -m pytest -q"
+  ],
+  "scope": "CPU deterministic contracts/unit/integration; GPU and real parsing are separate",
+  "source_tree_sha256": "259d194f684889b43a88f92060b8838c3d8a891e4ca538739a53904f92b6ee10"
+}

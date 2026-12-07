@@ -41,6 +41,16 @@ def request(route, body, windows, timeout=300):
         return json.loads(run.stdout)
 
 
+def unload(model, windows):
+    request("/api/generate", {"model": model, "keep_alive": 0}, windows, 30)
+    for _ in range(20):
+        state = request("/api/ps", None, windows, 10)
+        if not any(m["name"] == model for m in state["models"]):
+            return state
+        time.sleep(0.5)
+    raise RuntimeError("test model still resident after explicit unload")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--windows", action="store_true")
@@ -67,6 +77,11 @@ def main():
         }
         record["license_sha256"] = hashlib.sha256(show.get("license", "").encode()).hexdigest()
         if not args.metadata_only:
+            initial = request("/api/ps", None, args.windows, 10)
+            if initial["models"]:
+                raise RuntimeError(
+                    "existing loaded model detected; refusing to disturb its session"
+                )
             schema = {
                 "type": "object",
                 "properties": {"marker": {"type": "string"}},
@@ -83,7 +98,7 @@ def main():
                     "model": args.model,
                     "stream": False,
                     "think": False,
-                    "keep_alive": 0,
+                    "keep_alive": "2m",
                     "format": schema,
                     "options": {"num_ctx": context, "temperature": 0, "num_predict": 128},
                     "messages": [{"role": "user", "content": prompt}],
@@ -91,12 +106,20 @@ def main():
                 tick = time.perf_counter()
                 response = request("/api/chat", body, args.windows)
                 parsed = json.loads(response["message"]["content"])
+                resident = request("/api/ps", None, args.windows, 10)
+                active = next((m for m in resident["models"] if m["name"] == args.model), {})
+                after = unload(args.model, args.windows)
                 record["cases"].append(
                     {
                         "kind": "json_context",
                         "num_ctx": context,
                         "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),
-                        "passed": parsed == {"marker": "M0_TOKEN_7913"},
+                        "passed": parsed == {"marker": "M0_TOKEN_7913"}
+                        and active.get("context_length") == context
+                        and active.get("size_vram", 0) > 0,
+                        "resident_configuration": active,
+                        "unloaded_after": after,
+                        "full_window_coverage_claimed": False,
                         "seconds": time.perf_counter() - tick,
                         "response": response,
                     }
@@ -144,6 +167,40 @@ def main():
                     "external_side_effects": False,
                 }
             )
+            if valid:
+                # A fixed, validated test operation; no generated code or external effect.
+                followup = request(
+                    "/api/chat",
+                    {
+                        "model": args.model,
+                        "stream": False,
+                        "think": False,
+                        "keep_alive": 0,
+                        "format": schema,
+                        "options": {"num_ctx": 8192, "num_predict": 128},
+                        "messages": [
+                            {
+                                "role": "user",
+                                "content": "Call record_marker with marker M0_TOKEN_7913, then return its marker as JSON.",
+                            },
+                            response["message"],
+                            {
+                                "role": "tool",
+                                "tool_name": "record_marker",
+                                "content": json.dumps({"marker": "M0_TOKEN_7913"}),
+                            },
+                        ],
+                    },
+                    args.windows,
+                )
+                record["cases"].append(
+                    {
+                        "kind": "validated_tool_result_roundtrip",
+                        "passed": json.loads(followup["message"]["content"])
+                        == {"marker": "M0_TOKEN_7913"},
+                        "response": followup,
+                    }
+                )
             record["loaded_after"] = request("/api/ps", None, args.windows, 10)
         record["status"] = "passed" if all(c["passed"] for c in record["cases"]) else "failed"
         record["scope"] = "metadata_only" if args.metadata_only else "synthetic local model smoke"

@@ -1,0 +1,123 @@
+{
+  "scope": "tracked_current_tree_only",
+  "tracked_files": 89,
+  "tree_content_digest": "f250eea328d341cdb2b7c5909b7fa91832a4eac00025a04ffedf73af9fcd96bf",
+  "findings": [
+    {
+      "path": "evidence/m0/E0-cpu-existing-runtime-20261207T034513Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/E0-existing-runtime-20261207T034458Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/E0-verified-assets-20261207T035120Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/annotation-validation-summary.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/cpu-contract-suite-20261207T034855Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/docling-alternate-dry-run.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/environment-20261207T032123Z.json",
+      "rules": [
+        "broad_system_package_inventory",
+        "host_identifier_command_output"
+      ]
+    },
+    {
+      "path": "evidence/m0/environment-20261207T033312Z.json",
+      "rules": [
+        "broad_system_package_inventory",
+        "host_identifier_command_output"
+      ]
+    },
+    {
+      "path": "evidence/m0/existing-runtime-shared-cache-interrupted.log",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/inventory-pinned-subset-v2.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/model-E0-cpu-20261207T034514Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/model-E0-cuda-20261207T034458Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/model-E0-cuda-20261207T035120Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/ollama-installed-20261207T035248058147Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/parsers-pinned-subset-p0-p1.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/pinned-subset-distributions.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    },
+    {
+      "path": "evidence/m0/pytest-pinned-subset.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    }
+  ],
+  "finding_counts": {
+    "local_absolute_path": 15,
+    "broad_system_package_inventory": 2,
+    "host_identifier_command_output": 2
+  },
+  "secrets_found": false,
+  "limitations": [
+    "Pattern scanning does not prove absence of secrets or copyrighted content.",
+    "Git history is not removed or certified by this current-tree scan.",
+    "Paths/hostnames are machine metadata findings, not credential findings."
+  ],
+  "timestamp": "2026-12-07T08:30:57.396211+00:00"
+}

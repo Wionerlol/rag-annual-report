@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-07T09:13:53.114347+00:00",
+  "kind": "agent qualitative original-PDF inspection of six dev pages",
+  "human_verified_pages": 0,
+  "accuracy_metrics": null,
+  "observations": [
+    {
+      "group_id": "parsing-017",
+      "page_index": 274,
+      "observations": [
+        "Original shows a 12-column financial table with two-level headers and an explicit CNY yuan unit above it.",
+        "P2 retains separate unit text, header flags and a spanning top-level header; P1 keeps a grid with null placeholders, without semantic header paths or unit attachment.",
+        "Agent visually checked one signed-loss row and neighboring numeric columns: signed numeric strings are present in P0/P1/P2, but this is a limited spot check, not a gold score."
+      ],
+      "status": "structure_candidate_requires_human_review",
+      "source_render_sha256": "0b5f4145e4377c9329f93813cf017b387ad384fdc09cc2028701eff542b8ad83",
+      "parser_artifact_sha256": {
+        "P0": "dde18befbc45de1989845a69bb51bb0018205fbb3ea473f78e15f383ed2962b7",
+        "P1-minimal": "fae0b4a4c40d5ab30caabc31966b2fe4f25516ca5dc081cbd3d203a30327d771",
+        "P2-docling": "1461d03e9da0a604b935d89ef265cae9e8286b49f5aee7795b59666b9b8a38c9"
+      },
+      "observer_type": "agent_not_human_reviewer",
+      "human_gold": false
+    },
+    {
+      "group_id": "parsing-017",
+      "page_index": 275,
+      "observations": [
+        "Original continues the preceding table without repeating column labels or units.",
+        "P2 marks all 12 cells of its first data row as column_header=true; the original image shows a data row.",
+        "No parser output records a verified cross-page relation or inherited unit/header path; page-level success cannot establish usable financial evidence."
+      ],
+      "status": "observed_header_misclassification",
+      "source_render_sha256": "0ae667bd6a1424d1877f25d0f8803e8fc2b39c9b0d52a31f97c842a5e27f1175",
+      "parser_artifact_sha256": {
+        "P0": "f47ad68d68f722a51c3a4bb2821bfa1d521cc3c8b4d5f74c9fc1f86af7211656",
+        "P1-minimal": "c8c3127c203da43351ba304ea599c15121eec4310bd3e3152db9997e6f9fabd4",
+        "P2-docling": "81c0ce1c823e0e518558579db9bcfd2c3445155e2951d40850651bf16c17375f"
+      },
+      "observer_type": "agent_not_human_reviewer",
+      "human_gold": false
+    },
+    {
+      "group_id": "parsing-001",
+      "page_index": 273,
+      "observations": [
+        "Original is another table continuation with no column header row on the selected page.",
+        "P2 marks first-row numeric cells as column headers although the original shows data; parent header and unit would require the preceding page."
+      ],
+      "status": "observed_header_misclassification",
+      "source_render_sha256": "65313f45fd036214577462f24d01baa2bd1083439528f4bcea99c9a4840f23da",
+      "parser_artifact_sha256": {
+        "P0": "e30dfc69c4835c6586b256e7367d08f603dfd20e62c1039f75b3226fe898dc6e",
+        "P1-minimal": "01b3371f233febef89881d623838046a76e5d337225a0cce442e4129b23ebc3d",
+        "P2-docling": "c3b2448baaf84051c76b07caa66aca8b462533e49e6a1b544e6b77cec46151e6"
+      },
+      "observer_type": "agent_not_human_reviewer",
+      "human_gold": false
+    },
+    {
+      "group_id": "parsing-002",
+      "page_index": 34,
+      "observations": [
+        "Original has a 13-column management shareholding table with explicit share units and separate start/end date columns.",
+        "P2 retains the header labels and several date/holding cells, but the first data row joins age and job-title text into the age-column cell (col_span=1) while the distinct original job-title column is not separately represented there."
+      ],
+      "status": "observed_cell_association_error",
+      "source_render_sha256": "bbfbd742e40943f9da1f1da06b2b9526acaa4e4fafa2bfb94a73d5b7c93b65ba",
+      "parser_artifact_sha256": {
+        "P0": "0909389622131873b2180cf31e1f9025f892edffa799006b799bc464bdb6c0d0",
+        "P1-minimal": "c0cab91daa3a667426bc9bee854829e1fda02e258861ade1687671b191fa2118",
+        "P2-docling": "6047f8df6af011812eb699b708a52e859270ac2463d568c1eb2fbdb88f6fb513"
+      },
+      "observer_type": "agent_not_human_reviewer",
+      "human_gold": false
+    },
+    {
+      "group_id": "parsing-003",
+      "page_index": 139,
+      "observations": [
+        "Original contains two asset tables with yuan/CNY units, multi-section row groups and decimal values.",
+        "P2 detects two tables and keeps unit text, year header and the initial asset-value row in corresponding columns in the inspected example.",
+        "There is no exhaustive cell-by-cell adjudication or human-verified numerical accuracy metric."
+      ],
+      "status": "structure_candidate_requires_human_review",
+      "source_render_sha256": "1dc9ea5b25de2c8494c9170eae43a20c43a00328bf7b096318eb8fcd827212fa",
+      "parser_artifact_sha256": {
+        "P0": "2d2102b469e5b493f0f5d4750734f2d97f29368dda75c81de5ed4c22ebfe93c7",
+        "P1-minimal": "a064c63be6ef489bfdb977c52873b4666a3b7093deb872376619c4697888ac69",
+        "P2-docling": "615e152b14c3bcb0a92cbba1ed8ebf747b503666fd22b2bb5a4ccf6c3613c628"
+      },
+      "observer_type": "agent_not_human_reviewer",
+      "human_gold": false
+    },
+    {
+      "group_id": "parsing-004",
+      "page_index": 37,
+      "observations": [
+        "Original is a continued management table with distinct start/end date, shareholding and blank movement columns.",
+        "P2 exports only eight columns and joins date/shareholding fragments across adjacent original columns in inspected rows; the first partial continuation row is also flagged as a column header."
+      ],
+      "status": "observed_cell_association_error",
+      "source_render_sha256": "69f2bebc3b05305de7e16b9daa6a1ab4827a4d0f021735559b21d3f35d98ea93",
+      "parser_artifact_sha256": {
+        "P0": "7a9288cf22670ed34889c40edf0ded66e7fcca998865fefc9ce19ab6c70f77fd",
+        "P1-minimal": "7d9d832bd27f9ad725446c06f7c842c79ea4d63b046db4d5f22a2585220d41b9",
+        "P2-docling": "b1b8e3c11f5bcf5b76726d9430253c14fa28e492d63c6141203dd4ca190ae947"
+      },
+      "observer_type": "agent_not_human_reviewer",
+      "human_gold": false
+    }
+  ],
+  "private_comparison_index": "artifacts/m0/runtime/parsers-project/comparison.html",
+  "limits": [
+    "Not an independent gold annotation or full cell census.",
+    "Native text only, OCR disabled.",
+    "No automatic promotion or candidate removal based on these observations."
+  ]
+}

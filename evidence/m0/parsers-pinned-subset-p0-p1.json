@@ -4,7 +4,7 @@
   "selection": "artifacts/m0/inventory-pinned-subset-v2/parsing-groups.draft.jsonl",
   "selected_pages": 6,
   "python": "3.11.17",
-  "interpreter": "/tmp/rar-evaluation-uv-cache/builds-v0/.tmpG8QGBk/bin/python",
+  "interpreter": "<TEMP_PATH>",
   "split": "dev",
   "human_verified_pages": 0,
   "packages": {

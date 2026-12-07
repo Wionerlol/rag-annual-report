@@ -1,6 +1,6 @@
 {
   "command": [
-    "/tmp/rar-m0-existing-runtime/bin/python",
+    "<TEMP_PATH>",
     "scripts/qualify_models.py",
     "E0",
     "--device",

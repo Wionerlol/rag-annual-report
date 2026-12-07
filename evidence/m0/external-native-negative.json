@@ -1,0 +1,48 @@
+{
+  "scope": "external separate native-text negative coverage; not core/dev/heldout",
+  "source_sha256": "21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+  "page_index": 6,
+  "ocr": false,
+  "human_verified_pages": 0,
+  "records": [
+    {
+      "group_id": "external-native-negative",
+      "document_version_id": "sha256:21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+      "sha256": "21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+      "page_index": 6,
+      "parser": "P0",
+      "artifact": "artifacts/m0/runtime/external-native-negative/external-native-negative-p6-P0.json",
+      "status": "executed_needs_human_review",
+      "text_characters": 0,
+      "table_count": 0,
+      "elapsed_seconds": 0.0022150910008349456
+    },
+    {
+      "group_id": "external-native-negative",
+      "document_version_id": "sha256:21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+      "sha256": "21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+      "page_index": 6,
+      "parser": "P1-minimal",
+      "artifact": "artifacts/m0/runtime/external-native-negative/external-native-negative-p6-P1-minimal.json",
+      "status": "executed_needs_human_review",
+      "text_characters": 0,
+      "table_count": 0,
+      "elapsed_seconds": 0.06680916100231116
+    },
+    {
+      "group_id": "external-native-negative",
+      "document_version_id": "sha256:21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+      "sha256": "21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+      "page_index": 6,
+      "parser": "P2-docling",
+      "artifact": "artifacts/m0/runtime/external-native-negative/external-native-negative-p6-P2-docling.json",
+      "status": "executed_needs_human_review",
+      "text_characters": 0,
+      "table_count": 1,
+      "elapsed_seconds": 5.405346311003086
+    }
+  ],
+  "comparison_index": "artifacts/m0/runtime/external-native-negative/comparison.html",
+  "conclusion": "All native modes returned zero text. P2 detected one table, which is not OCR success or usable financial evidence.",
+  "quality_pass": false
+}

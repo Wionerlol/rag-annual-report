@@ -1,0 +1,41 @@
+{
+  "runtime": "project .venv Python3.11 torch2.9.1+cu128",
+  "checks": [
+    {
+      "role": "cuda",
+      "exit_code": 0,
+      "seconds": 4.034432877000654
+    },
+    {
+      "role": "E0",
+      "exit_code": 0,
+      "seconds": 7.610042579999572
+    },
+    {
+      "role": "E1",
+      "exit_code": 0,
+      "seconds": 8.627616173998831
+    },
+    {
+      "role": "E2",
+      "exit_code": 0,
+      "seconds": 6.561769110001478
+    },
+    {
+      "role": "RR1",
+      "exit_code": 0,
+      "seconds": 7.055934686999535
+    },
+    {
+      "role": "RR2",
+      "exit_code": 0,
+      "seconds": 9.462180992999492
+    },
+    {
+      "role": "RR3",
+      "exit_code": 0,
+      "seconds": 7.242557653000404
+    }
+  ],
+  "all_passed": true
+}

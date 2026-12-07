@@ -1,0 +1,52 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "scripts/qualify_models.py",
+    "cuda"
+  ],
+  "exit_code": 0,
+  "seconds": 3.974134233998484,
+  "samples": [
+    {
+      "seconds": 0.061828203997720266,
+      "gpu_csv": "148, 16303, 0, 63",
+      "exit_code": 0
+    },
+    {
+      "seconds": 0.6197922499995911,
+      "gpu_csv": "148, 16303, 0, 63",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.2791153079997457,
+      "gpu_csv": "148, 16303, 5, 63",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.8616536619992985,
+      "gpu_csv": "148, 16303, 5, 64",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.4026716299995314,
+      "gpu_csv": "341, 16303, 2, 64",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.9403173030004837,
+      "gpu_csv": "377, 16303, 0, 64",
+      "exit_code": 0
+    },
+    {
+      "seconds": 3.4739785639976617,
+      "gpu_csv": "377, 16303, 0, 64",
+      "exit_code": 0
+    }
+  ],
+  "gpu_columns": [
+    "memory.used MiB",
+    "memory.total MiB",
+    "utilization %",
+    "temperature C"
+  ]
+}

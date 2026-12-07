@@ -5,8 +5,10 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import html
 import importlib.metadata
 import json
+import os
 import platform
 import resource
 import subprocess
@@ -112,8 +114,101 @@ def p1(path: str, index: int) -> dict:
         }
 
 
-def docling_worker(path: str, index: int, output: Path) -> None:
+def prefetch_docling_assets(output: Path) -> None:
+    """Download only default native-text layout/table assets before timing pages."""
+    from huggingface_hub import snapshot_download
+
+    output.mkdir(parents=True, exist_ok=True)
+    marker = output / "assets-manifest.json"
+    if marker.exists():
+        manifest = json.loads(marker.read_text())
+        for model in manifest["models"]:
+            folder = output / model["repo_id"].replace("/", "--")
+            for name, expected in model["sha256"].items():
+                with (folder / name).open("rb") as stream:
+                    if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
+                        raise ValueError(f"Existing Docling asset changed: {name}")
+        print(json.dumps({"assets": str(output), "reused_verified_manifest": True}), flush=True)
+        return
+    records = []
+    for repo, requested, patterns in (
+        (
+            "docling-project/docling-layout-heron",
+            "main",
+            ["*.json", "*.safetensors", "README.md", "LICENSE*", "NOTICE*"],
+        ),
+        (
+            "docling-project/docling-models",
+            "v2.3.0",
+            [
+                "*.json",
+                "README.md",
+                "LICENSE*",
+                "NOTICE*",
+                "model_artifacts/tableformer/accurate/*",
+            ],
+        ),
+    ):
+        tick = time.perf_counter()
+        # curl has a bounded request deadline in this WSL environment; plain
+        # requests-based repository lookup previously stalled without progress.
+        metadata = subprocess.run(
+            [
+                "curl",
+                "--fail",
+                "--silent",
+                "--show-error",
+                "--max-time",
+                "60",
+                f"https://huggingface.co/api/models/{repo}/revision/{requested}",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        info = json.loads(metadata.stdout)
+        target = output / repo.replace("/", "--")
+        snapshot_download(
+            repo,
+            revision=info["sha"],
+            local_dir=target,
+            allow_patterns=patterns,
+            token=False,
+            max_workers=3,
+        )
+        hashes = {}
+        for asset in sorted(target.rglob("*")):
+            if asset.is_file() and ".cache" not in asset.relative_to(target).parts:
+                with asset.open("rb") as stream:
+                    hashes[str(asset.relative_to(target))] = hashlib.file_digest(
+                        stream, "sha256"
+                    ).hexdigest()
+        records.append(
+            {
+                "repo_id": repo,
+                "requested_revision": requested,
+                "resolved_revision": info["sha"],
+                "license": info.get("cardData", {}).get("license"),
+                "download_seconds": time.perf_counter() - tick,
+                "sha256": hashes,
+            }
+        )
+    manifest = {
+        "models": records,
+        "download_scope": "native text; layout + accurate TableFormer only",
+        "ocr_downloaded": False,
+    }
+    (output / "assets-manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    print(json.dumps({"assets": str(output), "models": len(records)}), flush=True)
+
+
+def docling_worker(path: str, index: int, output: Path, assets: Path | None = None) -> None:
     """Each child handles one original page; CPU, native PDF text, no paid service."""
+    if assets is not None:
+        # Prefetched qualification is offline: an incomplete asset set must fail
+        # explicitly instead of including unrecorded downloads in page timing.
+        os.environ["HF_HUB_OFFLINE"] = "1"
+        os.environ["TRANSFORMERS_OFFLINE"] = "1"
     import pymupdf
     from docling.datamodel.accelerator_options import AcceleratorDevice, AcceleratorOptions
     from docling.datamodel.base_models import InputFormat
@@ -128,6 +223,17 @@ def docling_worker(path: str, index: int, output: Path) -> None:
     options = PdfPipelineOptions()
     options.do_ocr = False
     options.do_table_structure = True
+    if assets is not None:
+        manifest = json.loads((assets / "assets-manifest.json").read_text())
+        for item in manifest["models"]:
+            root = assets / item["repo_id"].replace("/", "--")
+            for name, digest in item["sha256"].items():
+                with (root / name).open("rb") as stream:
+                    if hashlib.file_digest(stream, "sha256").hexdigest() != digest:
+                        raise ValueError(f"Docling model asset changed: {name}")
+            if item["repo_id"].endswith("docling-layout-heron"):
+                options.layout_options.model_spec.revision = item["resolved_revision"]
+        options.artifacts_path = assets
     options.accelerator_options = AcceleratorOptions(num_threads=4, device=AcceleratorDevice.CPU)
     converter = DocumentConverter(
         format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=options)}
@@ -140,6 +246,7 @@ def docling_worker(path: str, index: int, output: Path) -> None:
                 "subset_page_number_1_based": 1,
                 "ocr": False,
                 "device": "cpu",
+                "offline_prefetched_assets": assets is not None,
                 "status": result.status.value,
                 "peak_rss_kib": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
                 "document": result.document.export_to_dict(),
@@ -150,8 +257,124 @@ def docling_worker(path: str, index: int, output: Path) -> None:
     )
 
 
+def comparison_material(pages: list[dict], records: list[dict], output: Path) -> Path:
+    """Local original renders and escaped parser output; contains report content."""
+    import pymupdf
+
+    blocks = []
+    for item in pages:
+        stem = f"{item['group_id']}-p{item['page_index']}"
+        image = output / f"{stem}-original.png"
+        with pymupdf.open(item["path"]) as pdf:
+            pdf[item["page_index"]].get_pixmap(matrix=pymupdf.Matrix(1.5, 1.5)).save(image)
+        outputs = []
+        for record in records:
+            if record["group_id"] != item["group_id"] or record["page_index"] != item["page_index"]:
+                continue
+            artifact = Path(record.get("artifact", ""))
+            payload = (
+                artifact.read_text()
+                if artifact.is_file()
+                else record.get("error", record.get("reason", "未执行"))
+            )
+            outputs.append(
+                f"<section><h3>{html.escape(record['parser'])}</h3>"
+                f"<p>{html.escape(record['status'])} — 待人工核验</p>"
+                f"<pre>{html.escape(payload)}</pre></section>"
+            )
+        blocks.append(
+            f"<article><h2>{html.escape(stem)} · PDF页 {item['page_index'] + 1} "
+            f"(内部索引 {item['page_index']})</h2><p>"
+            f"文档版本 {html.escape(item['document_version_id'])}</p>"
+            f'<a href="{image.name}">打开原文截图</a>'
+            f'<img alt="原始PDF页面" src="{image.name}">'
+            f'<div class="outputs">{"".join(outputs)}</div></article>'
+        )
+    index = output / "comparison.html"
+    index.write_text(
+        '<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
+        "<title>M0 解析原文对照</title><style>body{font:16px sans-serif;margin:24px;}"
+        "article{border-top:2px solid #789;margin:24px 0;padding-top:16px}"
+        "img{max-width:100%;max-height:900px;display:block;margin:16px 0}"
+        ".outputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}"
+        "pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:700px;overflow:auto;"
+        "background:#f1f4f7;padding:12px}h3{margin-bottom:4px}</style>"
+        "<h1>M0 解析资格验证：原始PDF与P0/P1/P2</h1>"
+        "<p>本页只保存在本机，包含年报原文。解析执行成功不代表内容正确。"
+        "请核对数字、负号、表头、单位、行列、页码及跨页上下文；本页不产生人工审核记录。</p>"
+        + "".join(blocks)
+        + "</html>",
+        encoding="utf-8",
+    )
+    return index
+
+
+def external_native_page(path: Path, index: int, output: Path, assets: Path) -> None:
+    """Separate negative coverage observation; never enters core benchmark splits."""
+    import pymupdf
+
+    output.mkdir(parents=True, exist_ok=False)
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    with pymupdf.open(path) as pdf:
+        if not 0 <= index < len(pdf):
+            raise ValueError("External PDF page out of bounds")
+    item = {
+        "group_id": "external-native-negative",
+        "document_version_id": f"sha256:{digest}",
+        "sha256": digest,
+        "path": str(path),
+        "page_index": index,
+    }
+    records = []
+    for name, extract in (("P0", p0), ("P1-minimal", p1), ("P2-docling", None)):
+        destination = output / f"external-native-negative-p{index}-{name}.json"
+        started = time.perf_counter()
+        if extract is None:
+            docling_worker(str(path), index, destination, assets)
+            result = json.loads(destination.read_text())
+            if not conversion_succeeded(result["status"]):
+                raise RuntimeError("External Docling conversion status was not success")
+            document = result["document"]
+            text_count = sum(len(v.get("text", "")) for v in document.get("texts", []))
+            table_count = len(document.get("tables", []))
+        else:
+            result = extract(str(path), index)
+            destination.write_text(json.dumps(result, ensure_ascii=False, indent=2))
+            text_count = len(result.get("text") or "")
+            table_count = len(result.get("tables", []))
+        records.append(
+            {
+                **item,
+                "parser": name,
+                "artifact": str(destination),
+                "status": "executed_needs_human_review",
+                "text_characters": text_count,
+                "table_count": table_count,
+                "elapsed_seconds": time.perf_counter() - started,
+            }
+        )
+    index_path = comparison_material([item], records, output)
+    summary = {
+        "scope": "external separate native-text negative coverage; not core/dev/heldout",
+        "source_sha256": digest,
+        "page_index": index,
+        "ocr": False,
+        "human_verified_pages": 0,
+        "records": records,
+        "comparison_index": str(index_path),
+    }
+    (output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    print(json.dumps(summary), flush=True)
+
+
 def run(
-    groups_path: Path, output: Path, evidence: Path, limit: int, include_docling: bool, timeout: int
+    groups_path: Path,
+    output: Path,
+    evidence: Path,
+    limit: int,
+    include_docling: bool,
+    timeout: int,
+    assets: Path | None = None,
 ) -> None:
     groups = [json.loads(line) for line in groups_path.read_text().splitlines() if line.strip()]
     pages = qualification_pages(groups, limit)
@@ -194,15 +417,18 @@ def run(
                         detected_tables=len(result.get("tables", [])),
                     )
                 else:
+                    command = [
+                        sys.executable,
+                        __file__,
+                        "--docling-worker",
+                        item["path"],
+                        str(item["page_index"]),
+                        str(destination),
+                    ]
+                    if assets is not None:
+                        command.append(str(assets))
                     proc = subprocess.run(
-                        [
-                            sys.executable,
-                            __file__,
-                            "--docling-worker",
-                            item["path"],
-                            str(item["page_index"]),
-                            str(destination),
-                        ],
+                        command,
                         capture_output=True,
                         text=True,
                         timeout=timeout,
@@ -214,6 +440,11 @@ def run(
                     worker_result = json.loads(destination.read_text())
                     record["docling_status"] = worker_result["status"]
                     record["worker_peak_rss_kib"] = worker_result["peak_rss_kib"]
+                    document = worker_result["document"]
+                    record["text_characters"] = sum(
+                        len(text.get("text", "")) for text in document.get("texts", [])
+                    )
+                    record["detected_tables"] = len(document.get("tables", []))
                     if not conversion_succeeded(record["docling_status"]):
                         raise RuntimeError("Docling conversion status was not success")
                 record["status"] = "executed_needs_human_review"
@@ -248,6 +479,8 @@ def run(
     summary = {
         "schema_version": "m0-parser-qualification-v1",
         "timestamp": dt.datetime.now(dt.UTC).isoformat(),
+        "script_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        "lock_sha256": hashlib.sha256(Path("uv.lock").read_bytes()).hexdigest(),
         "selection": str(groups_path),
         "selected_pages": len(pages),
         "python": platform.python_version(),
@@ -266,7 +499,14 @@ def run(
             "docling_device": "cpu",
             "docling_ocr": False,
             "docling_timeout_seconds_per_page": timeout,
+            "docling_prefetched_assets": str(assets) if assets else None,
+            "docling_assets_manifest_sha256": (
+                hashlib.sha256((assets / "assets-manifest.json").read_bytes()).hexdigest()
+                if assets
+                else None
+            ),
         },
+        "local_comparison_index": str(comparison_material(pages, records, output)),
         "records": records,
         "limitations": [
             "Execution is not quality qualification without original-PDF human review.",
@@ -283,8 +523,19 @@ def run(
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] == "--docling-worker":
-        docling_worker(sys.argv[2], int(sys.argv[3]), Path(sys.argv[4]))
+    if len(sys.argv) == 3 and sys.argv[1] == "--prefetch-docling":
+        prefetch_docling_assets(Path(sys.argv[2]))
+    elif len(sys.argv) > 1 and sys.argv[1] == "--docling-worker":
+        docling_worker(
+            sys.argv[2],
+            int(sys.argv[3]),
+            Path(sys.argv[4]),
+            Path(sys.argv[5]) if len(sys.argv) > 5 else None,
+        )
+    elif len(sys.argv) == 6 and sys.argv[1] == "--external-native-page":
+        external_native_page(
+            Path(sys.argv[2]), int(sys.argv[3]), Path(sys.argv[4]), Path(sys.argv[5])
+        )
     else:
         parser = argparse.ArgumentParser(description=__doc__)
         parser.add_argument("--groups", type=Path, required=True)
@@ -293,5 +544,14 @@ if __name__ == "__main__":
         parser.add_argument("--limit", type=int, default=6)
         parser.add_argument("--docling", action="store_true")
         parser.add_argument("--timeout", type=int, default=180)
+        parser.add_argument("--docling-assets", type=Path)
         args = parser.parse_args()
-        run(args.groups, args.output, args.evidence, args.limit, args.docling, args.timeout)
+        run(
+            args.groups,
+            args.output,
+            args.evidence,
+            args.limit,
+            args.docling,
+            args.timeout,
+            args.docling_assets,
+        )

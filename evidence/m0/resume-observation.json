@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-12-07T08:27:56.826830+00:00",
+  "old_continuation": "20261207T035530037251Z",
+  "observed_status": "stale_waiting_progress_no_live_process",
+  "cause": "unknown; no terminal summary present",
+  "project_torch_import": "ModuleNotFoundError",
+  "model_downloads": {
+    "RR2": true,
+    "E2": true,
+    "RR3": true,
+    "E1": true,
+    "RR1": true,
+    "E0": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "observed_at": "2026-12-07T09:22:15.003767+00:00",
+  "environment": "project .venv Python3.11.17; uv frozen models+parsing groups",
+  "checks": [
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "log": "evidence/m0/project-ruff-validation-v3.log",
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "log": "evidence/m0/project-format-validation-v3.log",
+      "sha256": "b642d2f0cc49caff9e609808fb9c82854fc174b2f54b459a0d09dbe4c0f837ab"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "log": "evidence/m0/project-pytest-validation-v3.log",
+      "sha256": "8a233e4351befe9f5bac98052e8e4ec31e834debe5d3259494d87875a7326736"
+    }
+  ],
+  "scope": "CPU deterministic checks, separate from real GPU and browser qualification",
+  "pytest_summary": "..................................................................... [ 95%]\n...                                                                      [100%]\n72 passed, 3 subtests passed in 0.93s",
+  "source_tree_sha256": "a6a2b342df1d8df0db22de91700f5158c6542776e29703bce5a4fee7dcc8bd92",
+  "supersedes_for_final_code": [
+    "evidence/m0/project-code-validation.json",
+    "evidence/m0/project-code-validation-v2.json"
+  ]
+}

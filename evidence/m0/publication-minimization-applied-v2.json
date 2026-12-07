@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-12-07T09:19:56.201321+00:00",
+  "applied": true,
+  "files": [
+    {
+      "public_path": "evidence/m0/model-E0-cuda-20261207T091036Z.json",
+      "original_sha256": "0284e26eae189185c2626540b3b54703cebbf66f6f89dade4f03f2418e5ff1a8",
+      "sanitized_sha256": "2952f54496f3b0dc89abdd42ffa1164e73dd5cab9e53adbdd84f5ecba8fbe60d",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/0284e26eae189185c2626540b3b54703cebbf66f6f89dade4f03f2418e5ff1a8/model-E0-cuda-20261207T091036Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-E1-cuda-20261207T091046Z.json",
+      "original_sha256": "4b0060b3282d507ab53e93cf0e4f5cdf0f7aa119a0e314cb72130655423774bf",
+      "sanitized_sha256": "4f1f032f0d2eb02f2bc1728316b090f4ca9167f5be8b93169c7d99163dd8d11c",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/4b0060b3282d507ab53e93cf0e4f5cdf0f7aa119a0e314cb72130655423774bf/model-E1-cuda-20261207T091046Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-E2-cuda-20261207T091055Z.json",
+      "original_sha256": "b72070de78605d340101b04330b0c116602c6719dea02edd1f81ed13f13b0d80",
+      "sanitized_sha256": "c45a66173a70efa33164c85a496fefe39c19aed0e8dec425b185f180e0fc0c42",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/b72070de78605d340101b04330b0c116602c6719dea02edd1f81ed13f13b0d80/model-E2-cuda-20261207T091055Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-RR1-cuda-20261207T091101Z.json",
+      "original_sha256": "1a472fe00db4a731d3e52c71629a929f7eb22be7236a8a74b158eb074a08ec31",
+      "sanitized_sha256": "577d6e2b2fe659dd93a0bc3608041021c32a6525f5674923144ef0a6204387ae",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/1a472fe00db4a731d3e52c71629a929f7eb22be7236a8a74b158eb074a08ec31/model-RR1-cuda-20261207T091101Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-RR2-cuda-20261207T091108Z.json",
+      "original_sha256": "0a4922f57bbeb897e443ac8edb298ada17798e0b025ab56b189f58d4446be132",
+      "sanitized_sha256": "6954a33713da686bad57b780b8549a95e5da47afcbdc88ef835e0f4e402874f4",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/0a4922f57bbeb897e443ac8edb298ada17798e0b025ab56b189f58d4446be132/model-RR2-cuda-20261207T091108Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-RR3-cuda-20261207T091120Z.json",
+      "original_sha256": "3be0a337bf3dc4f096920f97ae658a68a01d52fd8bc35147bae2d1a4d8f8b184",
+      "sanitized_sha256": "221867cd7b019df949962960e622e1ae878645160fcd7eb70a5748a9b7772f61",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/3be0a337bf3dc4f096920f97ae658a68a01d52fd8bc35147bae2d1a4d8f8b184/model-RR3-cuda-20261207T091120Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-cuda-cuda-20261207T091032Z.json",
+      "original_sha256": "66ab1b4b0083145ead865d89e106ebdb5d712f344d37d841db3c03465f8bfe24",
+      "sanitized_sha256": "b95606c2eeeb8fa737b3a009b2204be64ad358b07b104003511f7e4f4ab8137b",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/66ab1b4b0083145ead865d89e106ebdb5d712f344d37d841db3c03465f8bfe24/model-cuda-cuda-20261207T091032Z.json"
+    },
+    {
+      "public_path": "evidence/m0/parsers-project-real.json",
+      "original_sha256": "7301329a5ed5a7db3029fe48cc002c70c203d78da3350b0152425477714d113b",
+      "sanitized_sha256": "1afb3b87f2cd269e76dc5fc31bb1bcbc26131972015572933d5ad877289553c8",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/7301329a5ed5a7db3029fe48cc002c70c203d78da3350b0152425477714d113b/parsers-project-real.json"
+    },
+    {
+      "public_path": "evidence/m0/review-tool-validation.json",
+      "original_sha256": "b10140089d3b2073dea05949a052b6f7cfe93d346b33fbd0fcdf0fc2e9992c42",
+      "sanitized_sha256": "d924e677c6bc73caf811f2cb533cae736529892a33e28457e9177dfa4da102e5",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/b10140089d3b2073dea05949a052b6f7cfe93d346b33fbd0fcdf0fc2e9992c42/review-tool-validation.json"
+    }
+  ],
+  "history_rewritten": false,
+  "scope": "current evidence machine metadata minimization, original bytes retained privately"
+}
