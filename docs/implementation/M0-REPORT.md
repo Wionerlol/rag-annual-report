@@ -22,7 +22,7 @@
 `evidence/m0/` 仅保存不含原始报告内容的运行摘要、元数据、计数和错误。
 
 Git 原目录无仓库：建立 `main` 保存 Handoff 基线 `a68f7f3`，实施位于
-`codex/m0-environment-data`。远端未配置，不自动创建公开仓库。
+`codex/m0-environment-data`。初次交付时远端未配置；后续用户指定远端的同步状态见STATUS。
 
 ## Technical Decisions
 
@@ -86,7 +86,7 @@ Git 原目录无仓库：建立 `main` 保存 Handoff 基线 `a68f7f3`，实施�
 - 尚未测试统一WSL Ollama拓扑；既有Windows环境保持不变。
 - 更正链未穷尽、最早跨平台披露时间未全面核实；包装等价也不能抹去文档版本身份。
 - PDF/派生标注再分发、PyMuPDF发布方式与仓库许可证未确定；无付费API授权。
-- 私有GitHub仓库地址未提供，暂不能push/PR；本地提交与分支保留可审查。
+- 初次交付时未提供远端；后续用户已指定公开GitHub仓库并授权同步，见STATUS。M0验收状态不因此改变。
 
 ## Learning Walkthrough
 

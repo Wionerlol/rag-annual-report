@@ -8,7 +8,10 @@
 | M1–M6 | NOT_STARTED — 未获当前阶段推进授权 |
 
 基线：新目录没有 Git。建立 `main` 保存用户提供的 v1.0（`a68f7f3`），
-开发分支 `codex/m0-environment-data`。尚无远端，等待用户指定私有仓库；不自动公开。
+开发分支 `codex/m0-environment-data`。用户于2026-12-07指定并授权同步
+`https://github.com/Wionerlol/rag-annual-report.git`，已关联为 `origin`。
+该远端为公开仓库；同步设计、代码和已检查的运行元数据，原始PDF、模型、解析产物与密钥不入库。
+`main`保留设计基线，M0实现通过功能分支PR审查，不自动合并。
 
 主要待决项：
 
