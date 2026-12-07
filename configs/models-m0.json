@@ -1,0 +1,44 @@
+[
+  {
+    "role": "E0",
+    "repo_id": "BAAI/bge-small-zh-v1.5",
+    "revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "license": "mit",
+    "source": "https://huggingface.co/BAAI/bge-small-zh-v1.5"
+  },
+  {
+    "role": "E1",
+    "repo_id": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "license": "mit",
+    "source": "https://huggingface.co/BAAI/bge-m3"
+  },
+  {
+    "role": "E2",
+    "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
+  },
+  {
+    "role": "RR1",
+    "repo_id": "BAAI/bge-reranker-base",
+    "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "license": "mit",
+    "source": "https://huggingface.co/BAAI/bge-reranker-base"
+  },
+  {
+    "role": "RR2",
+    "repo_id": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/BAAI/bge-reranker-v2-m3"
+  },
+  {
+    "role": "RR3",
+    "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+    "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B"
+  }
+]

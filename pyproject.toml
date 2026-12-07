@@ -1,0 +1,33 @@
+[project]
+name = "rag-annual-report"
+version = "0.0.1"
+description = "M0 reproducible environment and data qualification"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "pydantic>=2.10,<3",
+  "httpx>=0.28,<1",
+  "pymupdf>=1.26,<2",
+  "pdfplumber>=0.11,<1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1"]
+models = ["torch==2.9.1", "transformers>=4.51,<5", "sentence-transformers>=5,<6"]
+parsing = ["docling>=2.60,<3"]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

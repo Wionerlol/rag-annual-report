@@ -1,0 +1,9 @@
+{
+  "timestamp": "20261207T032744Z",
+  "transport": "windows-curl",
+  "model": "qwen3.5:9b",
+  "synthetic": true,
+  "cases": [],
+  "status": "failed",
+  "error": "RuntimeError('curl exit 7: curl: (7) Failed to connect to 127.0.0.1:11434 after 0 ms: Could not connect to server\\n ')"
+}

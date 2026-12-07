@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-07T03:32:40.909297+00:00",
+  "wrapper_document_version_id": "sha256:c3f3091b5b59f7450e1c0f4f6034f19c0dd390a5d9cd11c7a32612612bdc3931",
+  "underlying_document_version_id": "sha256:710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+  "wrapper_pages": 269,
+  "a_share_pages": 268,
+  "comparison": "PyMuPDF get_text default exact equality; wrapper page index i+1 vs A-share i",
+  "equal_text_pages": 268,
+  "compared_pages": 268,
+  "nonmatching_a_share_page_indices": [],
+  "classification": "official overseas regulatory announcement wrapper containing A-share full report; not evidence of correction",
+  "visual_byte_equivalence_verified": false,
+  "human_reviewed": false
+}

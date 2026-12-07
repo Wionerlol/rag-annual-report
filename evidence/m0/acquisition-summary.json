@@ -1,0 +1,10 @@
+{
+  "documents": 15,
+  "company_year_combinations": 15,
+  "total_bytes": 103441065,
+  "all_sha256_recomputed": true,
+  "all_pdf_magic_eof_and_size_checked": true,
+  "correction_chains_verified": false,
+  "first_disclosure_dates_verified": false,
+  "redistribution_authorized": false
+}

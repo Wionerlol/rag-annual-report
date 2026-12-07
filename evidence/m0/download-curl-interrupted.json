@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-12-07T03:29:11.277385+00:00",
+  "status": "interrupted",
+  "reason": "Observed slow serial curl weight download; switch to installed official huggingface_hub snapshot/Xet transport, same pinned revisions; partial preserved",
+  "partial_bytes": 73785344
+}

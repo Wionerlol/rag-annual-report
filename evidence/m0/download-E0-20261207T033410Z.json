@@ -1,0 +1,18 @@
+{
+  "model": {
+    "role": "E0",
+    "repo_id": "BAAI/bge-small-zh-v1.5",
+    "revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "license": "mit",
+    "source": "https://huggingface.co/BAAI/bge-small-zh-v1.5"
+  },
+  "files": [
+    {
+      "backend": "huggingface_hub",
+      "exit_code": 0,
+      "seconds": 283.0599403599999
+    }
+  ],
+  "passed": true,
+  "path": "models/E0/7999e1d3359715c523056ef9478215996d62a620"
+}

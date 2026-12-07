@@ -1,0 +1,162 @@
+[
+  {
+    "version": "sha256:959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+    "company": "比亚迪",
+    "report_year": 2023,
+    "pages": 266,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+    "company": "比亚迪",
+    "report_year": 2024,
+    "pages": 290,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:c3f3091b5b59f7450e1c0f4f6034f19c0dd390a5d9cd11c7a32612612bdc3931",
+    "company": "比亚迪",
+    "report_year": 2025,
+    "pages": 269,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:ff9db9796f8cc6e4620b53b62a003e0e26bca9b52ade95253c9ba3842223b304",
+    "company": "长城汽车",
+    "report_year": 2023,
+    "pages": 326,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:da4a2d594878268f77def8aee7e0e0ed1f9172a7fdd1414f0ff2f29d5df0f874",
+    "company": "长城汽车",
+    "report_year": 2024,
+    "pages": 330,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:5f1ef188878af8d585bd6fb8151146a720fe1a943f04d2090a29905c15457cdb",
+    "company": "长城汽车",
+    "report_year": 2025,
+    "pages": 309,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:4a2339816a97dc00b9196ed9d82b91373f1c3fc1f200313996b0605d74219e45",
+    "company": "上汽集团",
+    "report_year": 2023,
+    "pages": 214,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:c980b2d827f372b5b90742e299d609345c83342584901c96ea95891c43f4ab3f",
+    "company": "上汽集团",
+    "report_year": 2024,
+    "pages": 219,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:aca3b701a1d6c2d59c8063801c579c0b1a589fd7d183e13146e4790cce3d0874",
+    "company": "上汽集团",
+    "report_year": 2025,
+    "pages": 205,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:6325c64238c9932e569c5955c14660047bba04617cb4b51daa074e2d4f795479",
+    "company": "广汽集团",
+    "report_year": 2023,
+    "pages": 334,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": false,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:18ac53b1b5f430bfba34249bf26cfc5ed8025e84150c318447c8e03fa9be0c1f",
+    "company": "广汽集团",
+    "report_year": 2024,
+    "pages": 280,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": false,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:fb3ce0149e4307360f658dd703500acdc652296e1b9306a4f5f5623e4059f043",
+    "company": "广汽集团",
+    "report_year": 2025,
+    "pages": 271,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": false,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:6904eb9a78a4983f19e1fe461631e6645bbf53d565f7beba197809904c6fab17",
+    "company": "长安汽车",
+    "report_year": 2023,
+    "pages": 229,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:56d524e8d25eb12a1b966450e45e3c475f9203aee4861217bae566a05b8a24cb",
+    "company": "长安汽车",
+    "report_year": 2024,
+    "pages": 252,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:3418328515d20826ac5c72bc3b0d6337e0ef82caf396ddd915cc5c3f6e86287c",
+    "company": "长安汽车",
+    "report_year": 2025,
+    "pages": 222,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  },
+  {
+    "version": "sha256:710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+    "company": "比亚迪",
+    "report_year": 2025,
+    "pages": 268,
+    "opening_text_has_year": true,
+    "opening_text_has_annual_report": true,
+    "opening_text_has_company": true,
+    "status": "machine_check_not_human_complete_report_verification"
+  }
+]

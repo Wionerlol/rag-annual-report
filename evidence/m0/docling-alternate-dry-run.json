@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-12-07T03:49:24.189867+00:00",
+  "mode": "dry-run only; no environment mutation",
+  "command": "uv pip install --cache-dir /tmp/rar-evaluation-uv-cache --python /tmp/rar-m0-existing-runtime/bin/python --dry-run --constraint /tmp/rar-docling-preflight-constraints.txt docling==2.156.0 torchvision==0.27.0",
+  "constraints": {
+    "torch": "2.12.0",
+    "transformers": "4.57.6",
+    "torchvision": "0.27.0"
+  },
+  "resolver_exit_code": 0,
+  "resolved_packages": 122,
+  "would_download_packages": 98,
+  "would_install_packages": 104,
+  "duplicate_torch_and_cuda_stack_planned": true,
+  "install_performed": false,
+  "decision": "defer P2 to full project environment; do not use no-deps or install a duplicate CUDA stack",
+  "total_download_bytes": null,
+  "size_estimate_status": "Optional full wheel metadata survey stopped after over two minutes; total unknown. No model asset size estimated.",
+  "individual_pypi_wheels": {
+    "torchvision-0.27.0-cp312-cp312-manylinux_2_28_x86_64.whl_MiB": 7.23,
+    "docling-2.156.0-py3-none-any.whl_MiB": 0.01
+  },
+  "sources": [
+    "https://pytorch.org/get-started/previous-versions/",
+    "https://pypi.org/pypi/torchvision/0.27.0/json",
+    "https://pypi.org/pypi/docling/2.156.0/json"
+  ],
+  "raw_plan_local_path": "/tmp/rar-docling-dry-run.log"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "m0.annotation-validation.v1",
+  "executed_at_utc": "2026-12-07T03:35:42.961358+00:00",
+  "environment": {
+    "python": "3.11.17",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "uv_cache": "/tmp/rar-evaluation-uv-cache",
+    "mode": "isolated uv run; shared project venv not mutated"
+  },
+  "checks": {
+    "ruff_check": "passed",
+    "ruff_format_check": "passed",
+    "pytest": {
+      "command": "pytest -q tests/test_evaluation.py",
+      "passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 0.14
+    },
+    "dev_schema": {
+      "records": 35,
+      "draft": 35,
+      "gold": 0
+    },
+    "parsing_import_system_python": {
+      "documents": 16,
+      "groups": 21,
+      "page_references": 26,
+      "gold": 0,
+      "source_bounds_checked": true
+    }
+  },
+  "initial_environment_failure": "First isolated validation using shared uv cache failed after300s waiting for Ruff wheel cache lock. Task-specific cache resolved contention.",
+  "limitations": [
+    "Human review remains0; synthetic test fixtures do not establish financial accuracy.",
+    "Actual PDF import/queue generation used systemPython3.12 PyMuPDF1.27.2.3, not locked full environment."
+  ]
+}

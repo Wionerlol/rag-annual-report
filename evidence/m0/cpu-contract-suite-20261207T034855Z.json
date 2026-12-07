@@ -1,0 +1,41 @@
+{
+  "command": [
+    "uv",
+    "run",
+    "--cache-dir",
+    "/tmp/rar-evaluation-uv-cache",
+    "--isolated",
+    "--no-project",
+    "--python",
+    ".venv/bin/python",
+    "--with",
+    "pydantic==2.14.4",
+    "--with",
+    "pytest==9.2.0",
+    "--with",
+    "ruff==0.17.6",
+    "--with",
+    "pymupdf==1.28.2",
+    "--with",
+    "pdfplumber==0.11.11",
+    "python",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "exit_code": 0,
+  "seconds": 0.5625623930000074,
+  "samples": [
+    {
+      "seconds": 0.06243802900007722,
+      "gpu_csv": "15, 16303, 0, 61",
+      "exit_code": 0
+    }
+  ],
+  "gpu_columns": [
+    "memory.used MiB",
+    "memory.total MiB",
+    "utilization %",
+    "temperature C"
+  ]
+}

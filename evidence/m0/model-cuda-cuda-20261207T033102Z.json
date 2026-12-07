@@ -1,0 +1,30 @@
+{
+  "role": "cuda",
+  "device": "cuda",
+  "timestamp": "20261207T033102Z",
+  "synthetic": true,
+  "status": "passed",
+  "cases": [],
+  "torch": "2.12.0+cu130",
+  "cuda_runtime": "13.0",
+  "python": "3.12.3",
+  "interpreter": "/usr/bin/python3",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "compiled_arches": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "max_abs_error": 0.00018310546875,
+  "elapsed_seconds": 2.670926598000051,
+  "max_rss_kib": 803404,
+  "peak_allocated_bytes": 36700160,
+  "peak_reserved_bytes": 37748736
+}
