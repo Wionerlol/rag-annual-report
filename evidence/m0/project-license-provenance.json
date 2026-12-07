@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-07T08:46:13.921510+00:00",
+  "source_url": "https://www.gnu.org/licenses/agpl-3.0.txt",
+  "file": "LICENSE",
+  "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+  "bytes": 34523,
+  "project_license_expression": "AGPL-3.0-or-later",
+  "full_license_text_unmodified": true,
+  "scope": "project-owned source code only; upstream dependencies, models and corpus retain separate terms",
+  "copyright_holder_added": false
+}

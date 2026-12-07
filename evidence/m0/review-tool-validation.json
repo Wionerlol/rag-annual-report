@@ -1,0 +1,116 @@
+{
+  "schema_version": "m0.review-tool-validation.v1",
+  "timestamp": "2026-12-07T08:53:21.921842+00:00",
+  "cpu_contract_tests": {
+    "command": "uv run --cache-dir <TEMP_PATH> --isolated --no-project --python .venv/bin/python --with pydantic==2.14.4 --with pytest==9.2.0 python -m pytest -q tests/test_review_server.py",
+    "python": "3.11.17",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 0.82,
+    "environment_scope": "top-level pinned isolated uv environment, not full project lock synchronization"
+  },
+  "static_checks": {
+    "ruff_version": "0.17.6",
+    "ruff_check": "passed",
+    "ruff_format_check": "passed",
+    "node_syntax_check": "passed",
+    "node_version": "22.23.1"
+  },
+  "browser": {
+    "runtime": "existing cached Node Playwright with Chromium",
+    "chromium_version": "148.0.7778.96",
+    "playwright_version": "1.60.0",
+    "synthetic_flow": {
+      "syntheticOnly": true,
+      "browserVersion": "148.0.7778.96",
+      "decimalExact": "0.123456789012345678901234567890",
+      "draftNoHumanAudit": true,
+      "explicitQuestionApproval": true,
+      "uncertainParsingNoApproval": true,
+      "pageImageLoaded": true,
+      "javascriptErrors": [],
+      "realCorpusWrites": false
+    },
+    "real_readonly": {
+      "records": 56,
+      "question_records": 35,
+      "parsing_groups": 21,
+      "rendered_form_fieldsets": 22,
+      "original_pdf_image_width": 834,
+      "javascript_errors": 0,
+      "posts_performed": 0,
+      "gold_observed": 0
+    },
+    "race_regression": {
+      "syntheticOnly": true,
+      "browserVersion": "148.0.7778.96",
+      "lateRecordResponseDiscarded": true,
+      "latePageResponseDiscarded": true,
+      "failedPageClearsImageAndIdentity": true,
+      "failedRecordClearsImageAndDisablesApproval": true,
+      "confirmDisabledWhileLoading": true,
+      "javascriptErrors": [],
+      "realCorpusWrites": false
+    }
+  },
+  "private_artifacts": [
+    {
+      "path": "artifacts/m0/review-browser-check/result.json",
+      "sha256": "3ced20bf5dc27610198dcb836f4619869b6964e473b964c5bfff72bb8f616dc5"
+    },
+    {
+      "path": "artifacts/m0/review-browser-check/synthetic-review.png",
+      "sha256": "8c1bb4479259d10024e22c235fc0e32fdb6d28e1a2670d146fca0ef6095302a9"
+    },
+    {
+      "path": "artifacts/m0/review-browser-check/race-result.json",
+      "sha256": "2175b6f4f2a048e555f2036017ed96998fa83192bba9018bf3a48b293ac212b0"
+    }
+  ],
+  "source_sha256": "e768e6a3ae58fbcc283e86950fea7770af47414ef482a6c87c9539401176b7ff",
+  "active_service": {
+    "loopback": "127.0.0.1",
+    "port": 8765,
+    "work_dir": "artifacts/annotation/m0-human-review-v1",
+    "secret_url_file": "artifacts/annotation/m0-review-session/url.txt",
+    "full_url_or_token_in_public_evidence": false,
+    "input": "artifacts/annotation/m0-review-ready-v3",
+    "loaded_backend_note": "Current disk source includes lifetime writer flock and malformed-request validation fixes; the preexisting user service has not been restarted by this subtask. Main agent must coordinate backup, stop old writer, restart with same private token and work directory, and ask user to reload to obtain a fresh confirmation ticket. Synthetic browser and current unit tests exercised final disk source."
+  },
+  "limitations": [
+    "Browser synthetic approvals are fixtures only and never approve real corpus records.",
+    "Human attestation remains a user action; server cannot prove the PDF was read.",
+    "Elapsed wall time includes pause and edit time, not active annotation effort.",
+    "Initial MCP browser route failed because default Chrome was absent; an unnecessary isolated browser download was interrupted after finding an existing cached Chromium. No new browser/system installation was needed."
+  ],
+  "updated_at": "2026-12-07T09:15:48.560140+00:00",
+  "writer_exclusion": {
+    "method": "nonblocking POSIX flock held for ReviewStore lifetime before replay/export",
+    "cross_process_second_writer_refused": true,
+    "exports_and_journal_bytes_and_mtime_unchanged": true,
+    "init_failure_releases_lock": true,
+    "server_close_releases_lock": true,
+    "bind_failure_releases_lock": true
+  },
+  "regression_sources": [
+    {
+      "path": "tests/review_browser_fixture.py",
+      "sha256": "b7c2e75fd4e45ab47828a70bb5d39169792b352e1cf254a6b6bf2c67b7d842cf"
+    },
+    {
+      "path": "tests/review_browser_races.cjs",
+      "sha256": "4edd8f8ec3a105f00d97b35161a5f4bc54449484288eda0e52c9fae6aecee95d"
+    },
+    {
+      "path": "evaluation/review_server.py",
+      "sha256": "e768e6a3ae58fbcc283e86950fea7770af47414ef482a6c87c9539401176b7ff"
+    },
+    {
+      "path": "evaluation/review_ui/app.js",
+      "sha256": "647652002317f3daa20d83c1c0d9e6522c4558ee9988723514be923577735eb3"
+    }
+  ]
+}

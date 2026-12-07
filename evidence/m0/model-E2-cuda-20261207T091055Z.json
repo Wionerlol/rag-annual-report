@@ -1,0 +1,83 @@
+{
+  "role": "E2",
+  "device": "cuda",
+  "timestamp": "20261207T091055Z",
+  "synthetic": true,
+  "status": "passed",
+  "cases": [
+    {
+      "batch": 1,
+      "input_tokens_before": 24,
+      "input_tokens_after": 24,
+      "truncated": false,
+      "seconds": 0.6307083899991994,
+      "output_shape": [
+        1,
+        1024
+      ],
+      "finite": true,
+      "scores": null
+    },
+    {
+      "batch": 4,
+      "input_tokens_before": 24,
+      "input_tokens_after": 24,
+      "truncated": false,
+      "seconds": 0.022492303000035463,
+      "output_shape": [
+        4,
+        1024
+      ],
+      "finite": true,
+      "scores": null
+    },
+    {
+      "batch": 1,
+      "input_tokens_before": 2014,
+      "input_tokens_after": 1024,
+      "truncated": true,
+      "seconds": 0.03261122799813165,
+      "output_shape": [
+        1,
+        1024
+      ],
+      "finite": true,
+      "scores": null
+    }
+  ],
+  "script_sha256": "d4d8ec261373482825a20857eec94046650db0c308501b62bc69ce9e7b0d3492",
+  "lock_sha256": "8657aecd5580467fff2432f4a32a955ed847cb9fa91676fc85b2d5d43559c294",
+  "torch": "2.9.1+cu128",
+  "cuda_runtime": "12.8",
+  "python": "3.11.17",
+  "interpreter": "<USER_HOME>/projects/rag-annual-report/.venv/bin/python",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "compiled_arches": [
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "transformers": "4.57.6",
+  "model": {
+    "role": "E2",
+    "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
+  },
+  "dtype": "torch.float16",
+  "tested_length_ceiling": 1024,
+  "maximum_model_context_qualified": false,
+  "elapsed_seconds": 5.606197812001483,
+  "max_rss_kib": 3204940,
+  "peak_allocated_bytes": 1356579328,
+  "peak_reserved_bytes": 1379926016
+}

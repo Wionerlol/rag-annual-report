@@ -1,0 +1,39 @@
+{
+  "scope": "tracked_current_tree_only",
+  "tracked_files": 89,
+  "tree_content_digest": "8512884305b8b7da1e569e60bd5cc9bb05ff5cd1749e70f2d9c001654b658de7",
+  "findings": [
+    {
+      "path": "evidence/m0/environment-20261207T032123Z.json",
+      "rules": [
+        "broad_system_package_inventory",
+        "host_identifier_command_output"
+      ]
+    },
+    {
+      "path": "evidence/m0/environment-20261207T033312Z.json",
+      "rules": [
+        "broad_system_package_inventory",
+        "host_identifier_command_output"
+      ]
+    },
+    {
+      "path": "evidence/m0/ollama-installed-20261207T035248058147Z.json",
+      "rules": [
+        "local_absolute_path"
+      ]
+    }
+  ],
+  "finding_counts": {
+    "broad_system_package_inventory": 2,
+    "host_identifier_command_output": 2,
+    "local_absolute_path": 1
+  },
+  "secrets_found": false,
+  "limitations": [
+    "Pattern scanning does not prove absence of secrets or copyrighted content.",
+    "Git history is not removed or certified by this current-tree scan.",
+    "Paths/hostnames are machine metadata findings, not credential findings."
+  ],
+  "timestamp": "2026-12-07T08:29:16.978584+00:00"
+}

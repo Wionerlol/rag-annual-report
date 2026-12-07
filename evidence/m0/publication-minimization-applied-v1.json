@@ -1,0 +1,163 @@
+{
+  "timestamp": "2026-12-07T08:37:07.640281+00:00",
+  "applied": true,
+  "files": [
+    {
+      "public_path": "evidence/m0/E0-cpu-existing-runtime-20261207T034513Z.json",
+      "original_sha256": "8f331b18e82ca7e711966eb4f2d8dce7f770bf602e1876182d5b75d951bbef0b",
+      "sanitized_sha256": "bb05db266f43158a1f42b006c1cf2758b5a54d4f4b6f4d86a15a06a699a80668",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/8f331b18e82ca7e711966eb4f2d8dce7f770bf602e1876182d5b75d951bbef0b/E0-cpu-existing-runtime-20261207T034513Z.json"
+    },
+    {
+      "public_path": "evidence/m0/E0-existing-runtime-20261207T034458Z.json",
+      "original_sha256": "bd972ba144b0bc2ad6ac198b0ae168a8e9d18fee797b9dd9d4fb090cc4593e36",
+      "sanitized_sha256": "a544869695fb59573320cd1e92e6823bfbff97d49cd8417fb94650ff3e1a5f85",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/bd972ba144b0bc2ad6ac198b0ae168a8e9d18fee797b9dd9d4fb090cc4593e36/E0-existing-runtime-20261207T034458Z.json"
+    },
+    {
+      "public_path": "evidence/m0/E0-verified-assets-20261207T035120Z.json",
+      "original_sha256": "147d815a4ec8690952d9be1d99ca4f7ae52cbc7528c8d6a832b41d3340a12d06",
+      "sanitized_sha256": "d421e7cff13c9762eb2918d18fa33fb47d2023e556224f434fe21eab85dbf52f",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/147d815a4ec8690952d9be1d99ca4f7ae52cbc7528c8d6a832b41d3340a12d06/E0-verified-assets-20261207T035120Z.json"
+    },
+    {
+      "public_path": "evidence/m0/annotation-validation-summary.json",
+      "original_sha256": "1b89526b1d0598c22403af324a88e06093acb67e1d2dc4e142a687852b5c1d3d",
+      "sanitized_sha256": "b8287b6d98b6a35ba333e52708bcfb6be35e69d528ef338f5e9f78bff34cfecf",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/1b89526b1d0598c22403af324a88e06093acb67e1d2dc4e142a687852b5c1d3d/annotation-validation-summary.json"
+    },
+    {
+      "public_path": "evidence/m0/cpu-contract-suite-20261207T034855Z.json",
+      "original_sha256": "7e29b0eb1acb7baaff3f457740f754981b9ae8b2582ba71a8f5fccbfd746a94f",
+      "sanitized_sha256": "37af5ecaf910572e9c267fdd0bc42953f18325cdc416d8b8635503d1af51879c",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/7e29b0eb1acb7baaff3f457740f754981b9ae8b2582ba71a8f5fccbfd746a94f/cpu-contract-suite-20261207T034855Z.json"
+    },
+    {
+      "public_path": "evidence/m0/docling-alternate-dry-run.json",
+      "original_sha256": "e3f9be2a5aaf1f5c64b47217e941791ec54b2f2ac76e7b66f05dd6b881e6a092",
+      "sanitized_sha256": "0bfd30c359bc7d680b04fad5c2e8f51bfaa42dd60c4e3dc750f0b81a0a39ad1b",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/e3f9be2a5aaf1f5c64b47217e941791ec54b2f2ac76e7b66f05dd6b881e6a092/docling-alternate-dry-run.json"
+    },
+    {
+      "public_path": "evidence/m0/environment-20261207T032123Z.json",
+      "original_sha256": "1248a659f37b6a965bfbb85c49c6f67db5175f1e66e41fa7f41e58b4c16c4d31",
+      "sanitized_sha256": "f295285dedb76e31bdb21e5613dcc91aff8727448cfff4475efe1d2b60c521fe",
+      "actions": [
+        "host_identifier_redacted",
+        "system_package_inventory_restricted_to_project_relevant_packages"
+      ],
+      "original_backup": "artifacts/publication-originals/1248a659f37b6a965bfbb85c49c6f67db5175f1e66e41fa7f41e58b4c16c4d31/environment-20261207T032123Z.json"
+    },
+    {
+      "public_path": "evidence/m0/environment-20261207T033312Z.json",
+      "original_sha256": "6200dd0861c8d62adea62d84384bb2f8229c58ac88acd941216c19f32e49a92d",
+      "sanitized_sha256": "270d84022d843a8f8e55db3842f475cb9a4ed026a96431756fa5697dd460f103",
+      "actions": [
+        "host_identifier_redacted",
+        "system_package_inventory_restricted_to_project_relevant_packages"
+      ],
+      "original_backup": "artifacts/publication-originals/6200dd0861c8d62adea62d84384bb2f8229c58ac88acd941216c19f32e49a92d/environment-20261207T033312Z.json"
+    },
+    {
+      "public_path": "evidence/m0/existing-runtime-shared-cache-interrupted.log",
+      "original_sha256": "ec59048c941baa502acf947beaf8cc760ae1580f144d10ffed23ced12b29a889",
+      "sanitized_sha256": "8e7bdcd9ec4e088d700c1020152f7c2373856e240a36d5edf50174e097b2df31",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/ec59048c941baa502acf947beaf8cc760ae1580f144d10ffed23ced12b29a889/existing-runtime-shared-cache-interrupted.log"
+    },
+    {
+      "public_path": "evidence/m0/inventory-pinned-subset-v2.json",
+      "original_sha256": "697f3130044d0799a89c1eff225045d0881da83d3ab170e0af62193a45245993",
+      "sanitized_sha256": "ab5367d5c91ae9c0859209eb360422cb12a3a37ee465c3b99c52052a2087c2b7",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/697f3130044d0799a89c1eff225045d0881da83d3ab170e0af62193a45245993/inventory-pinned-subset-v2.json"
+    },
+    {
+      "public_path": "evidence/m0/model-E0-cpu-20261207T034514Z.json",
+      "original_sha256": "32877ba4d35620ab39aac9d55f44ad0aef3ccb63277c802baff22b6af702fdc9",
+      "sanitized_sha256": "86bc54e088276107d2636d7b1785b9b9945f8146572532287f8f7539958014c5",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/32877ba4d35620ab39aac9d55f44ad0aef3ccb63277c802baff22b6af702fdc9/model-E0-cpu-20261207T034514Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-E0-cuda-20261207T034458Z.json",
+      "original_sha256": "82a60005e61b2472f6c339bb0ca98e06a3b35681b53ffde9f8641c0882397058",
+      "sanitized_sha256": "d90d96abb0707b5d907cf9522e4d17abb0f45331c21e263171a0f95897d2a0f2",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/82a60005e61b2472f6c339bb0ca98e06a3b35681b53ffde9f8641c0882397058/model-E0-cuda-20261207T034458Z.json"
+    },
+    {
+      "public_path": "evidence/m0/model-E0-cuda-20261207T035120Z.json",
+      "original_sha256": "0249d3b8c2423a7a4f92c83d149e9fbd8deab720c9c58fd8e5f7aef47196e2e1",
+      "sanitized_sha256": "7c2f74b0ef62aea3480900c3944a10058491f3c757d8e911a15965b11e8b095e",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/0249d3b8c2423a7a4f92c83d149e9fbd8deab720c9c58fd8e5f7aef47196e2e1/model-E0-cuda-20261207T035120Z.json"
+    },
+    {
+      "public_path": "evidence/m0/ollama-installed-20261207T035248058147Z.json",
+      "original_sha256": "c4656db8ffabe0d9a46b0762a86e68731a41ef5f24fe4f4b7ec33be8eefab975",
+      "sanitized_sha256": "687b548e656702bdf5a8f122e42e1141975a315ea5e4110872bc1100bd8e3959",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/c4656db8ffabe0d9a46b0762a86e68731a41ef5f24fe4f4b7ec33be8eefab975/ollama-installed-20261207T035248058147Z.json"
+    },
+    {
+      "public_path": "evidence/m0/parsers-pinned-subset-p0-p1.json",
+      "original_sha256": "0ee0e64aea15569959d402413f0629c00297093e21ba6f1c665efe82e7215269",
+      "sanitized_sha256": "1048f1c610a1d2779fe53fa326f92b9ef3564b0454276348514a9507ab1c59a5",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/0ee0e64aea15569959d402413f0629c00297093e21ba6f1c665efe82e7215269/parsers-pinned-subset-p0-p1.json"
+    },
+    {
+      "public_path": "evidence/m0/pinned-subset-distributions.json",
+      "original_sha256": "6fe9b0d7178408015c9a7811d5331c3bbb6c18fef391ca00a05772bf8903c5c3",
+      "sanitized_sha256": "ed10e3deea09cd25b1995c273c69a0493e3e8ae44b7e04fedb802f7724cc3c21",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/6fe9b0d7178408015c9a7811d5331c3bbb6c18fef391ca00a05772bf8903c5c3/pinned-subset-distributions.json"
+    },
+    {
+      "public_path": "evidence/m0/pytest-pinned-subset.json",
+      "original_sha256": "c78aa573f7fa73e88c4153a6af8286adf97bf984d911801a8626fcc46c876238",
+      "sanitized_sha256": "740b8d54e66c4e95504bc218ce5bc20467d70b12850de0afedf169e3017eeba7",
+      "actions": [
+        "local_path_redacted"
+      ],
+      "original_backup": "artifacts/publication-originals/c78aa573f7fa73e88c4153a6af8286adf97bf984d911801a8626fcc46c876238/pytest-pinned-subset.json"
+    }
+  ],
+  "history_rewritten": false,
+  "scope": "current evidence machine metadata minimization, original bytes retained privately"
+}

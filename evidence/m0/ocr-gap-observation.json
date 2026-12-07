@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-07T08:54:02.915095+00:00",
+  "scope": "read-only OCR gap assessment; not OCR quality validation; no review dataset modified",
+  "core_corpus": {
+    "versions": 16,
+    "pages": 4284,
+    "heuristic_possible_scan_pages": 9,
+    "selected_26_pages_with_possible_scan_flag": 0,
+    "agent_visual_inspection": [
+      {
+        "company_id": "601238.SH",
+        "report_year": 2023,
+        "page_index": 7,
+        "observation": "chairman-message section divider, car photo"
+      },
+      {
+        "company_id": "601238.SH",
+        "report_year": 2023,
+        "page_index": 22,
+        "observation": "management-discussion section divider, car photo"
+      },
+      {
+        "company_id": "601238.SH",
+        "report_year": 2023,
+        "page_index": 139,
+        "observation": "preferred-share section with not-applicable checkbox; no financial statement"
+      },
+      {
+        "company_id": "601238.SH",
+        "report_year": 2023,
+        "page_index": 145,
+        "observation": "financial-report section divider, car photo"
+      }
+    ],
+    "remaining_flagged_pages": "Agent also visually inspected GAC2023p0/p333,GAC2024p0,GAC2025p0/p270: three report front covers and two logo-only back covers; no financial statement values.",
+    "conclusion": "No real OCR-required financial data page established in the nine flagged core candidates; this does not prove absence anywhere in 4284 pages"
+  },
+  "external_candidate": {
+    "title": "中央财经大学教育基金会2024年度财务报表审计报告",
+    "landing_url": "https://ef.cufe.edu.cn/info/1137/4116.htm",
+    "publisher_date": "2025-03-28",
+    "pdf_url": "https://ef.cufe.edu.cn/__local/5/05/2C/C2D07883AB929115F2EB0A08F6B_A418C814_160F98B.pdf",
+    "local_path": "artifacts/m0/ocr-gap-check/cufe-foundation-2024.pdf",
+    "sha256": "21ea01ac4bad58aa2477bafd5e81287f4d0c8b3dd2c172c50fdc9900120f8279",
+    "bytes": 23132555,
+    "page_count": 48,
+    "selected_page_index": 6,
+    "pdf_viewer_page": 7,
+    "extracted_text_characters": 0,
+    "embedded_images": 1,
+    "page_rotation_metadata": 0,
+    "agent_visual_observation": "Image-only balance-sheet page with row/column grid, financial values, stamps and handwritten signatures; table visually sideways despite rotation metadata0. Suitable real OCR+rotation+table candidate.",
+    "use": "optional external parser/OCR qualification only, excluded from core corpus and review datasets",
+    "ocr_executed": false,
+    "human_verified": false,
+    "redistribution_permission": "unverified; PDF and render remain local only"
+  }
+}

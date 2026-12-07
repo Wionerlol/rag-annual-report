@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-12-07T03:51:21.509963+00:00",
+  "observations": [
+    {
+      "action": "interrupted serial curl",
+      "reason": "slow large weight transfer; preserve partial and use official HF snapshot transfer",
+      "evidence": "download-curl-interrupted.json"
+    },
+    {
+      "action": "interrupted serial HF E1 download; resume with three independent model downloads",
+      "reason": "network-only preparation can overlap by role; no concurrent GPU inference",
+      "roles": [
+        "E1",
+        "E2",
+        "RR1",
+        "RR2",
+        "RR3"
+      ],
+      "model_revisions_changed": false,
+      "partial_assets_preserved": true
+    }
+  ]
+}

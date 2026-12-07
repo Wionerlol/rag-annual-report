@@ -1,0 +1,18 @@
+{
+  "model": {
+    "role": "RR3",
+    "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+    "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B"
+  },
+  "files": [
+    {
+      "backend": "huggingface_hub",
+      "exit_code": 0,
+      "seconds": 1223.237009414
+    }
+  ],
+  "passed": true,
+  "path": "models/RR3/e61197ed45024b0ed8a2d74b80b4d909f1255473"
+}

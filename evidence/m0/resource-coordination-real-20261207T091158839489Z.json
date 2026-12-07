@@ -1,0 +1,248 @@
+{
+  "synthetic": true,
+  "scope": "real Ollama inference and Torch CUDA subprocesses",
+  "model": "qwen3.5:9b",
+  "gpu_columns": [
+    "memory.used MiB",
+    "memory.total MiB",
+    "utilization %"
+  ],
+  "service_started": false,
+  "status": "passed",
+  "samples": [
+    {
+      "monotonic": 20315.192416128,
+      "exit_code": 0,
+      "csv": "134, 16303, 0"
+    },
+    {
+      "monotonic": 20315.746773675,
+      "exit_code": 0,
+      "csv": "134, 16303, 0"
+    },
+    {
+      "monotonic": 20316.300554274,
+      "exit_code": 0,
+      "csv": "134, 16303, 4"
+    },
+    {
+      "monotonic": 20316.850380777,
+      "exit_code": 0,
+      "csv": "305, 16303, 0"
+    },
+    {
+      "monotonic": 20317.402614226,
+      "exit_code": 0,
+      "csv": "305, 16303, 0"
+    },
+    {
+      "monotonic": 20317.950553114,
+      "exit_code": 0,
+      "csv": "5119, 16303, 8"
+    },
+    {
+      "monotonic": 20318.54497799,
+      "exit_code": 0,
+      "csv": "5119, 16303, 9"
+    },
+    {
+      "monotonic": 20319.123067014,
+      "exit_code": 0,
+      "csv": "5119, 16303, 9"
+    },
+    {
+      "monotonic": 20319.697070819,
+      "exit_code": 0,
+      "csv": "5119, 16303, 6"
+    },
+    {
+      "monotonic": 20320.300394062,
+      "exit_code": 0,
+      "csv": "5119, 16303, 0"
+    },
+    {
+      "monotonic": 20320.901901992,
+      "exit_code": 0,
+      "csv": "6557, 16303, 2"
+    },
+    {
+      "monotonic": 20321.46528273,
+      "exit_code": 0,
+      "csv": "6557, 16303, 5"
+    },
+    {
+      "monotonic": 20322.031184421,
+      "exit_code": 0,
+      "csv": "6809, 16303, 9"
+    },
+    {
+      "monotonic": 20322.599642761,
+      "exit_code": 0,
+      "csv": "6813, 16303, 31"
+    },
+    {
+      "monotonic": 20323.130329441,
+      "exit_code": 0,
+      "csv": "134, 16303, 0"
+    },
+    {
+      "monotonic": 20323.692126078,
+      "exit_code": 0,
+      "csv": "145, 16303, 0"
+    },
+    {
+      "monotonic": 20324.270030787,
+      "exit_code": 0,
+      "csv": "359, 16303, 2"
+    },
+    {
+      "monotonic": 20331.461331067,
+      "exit_code": 0,
+      "csv": "6813, 16303, 19"
+    }
+  ],
+  "limitations": [
+    "flock constrains cooperating probe processes only.",
+    "Ollama residency checks cannot atomically reserve Windows GPU against unrelated apps."
+  ],
+  "initial_ollama_empty": true,
+  "initial_gpu": {
+    "exit_code": 0,
+    "csv": "134, 16303, 0"
+  },
+  "ollama_exit": 0,
+  "torch_exit": 0,
+  "cooperating": {
+    "ollama": {
+      "kind": "ollama",
+      "requested": 20315.058038924,
+      "status": "passed",
+      "owns_model_request": true,
+      "exit_code": 0,
+      "entered": 20315.058638077,
+      "wait_seconds": 0.0005991530015307944,
+      "gpu_before": {
+        "exit_code": 0,
+        "csv": "134, 16303, 0"
+      },
+      "inference": {
+        "resident": {
+          "name": "qwen3.5:9b",
+          "model": "qwen3.5:9b",
+          "size": 5862210928,
+          "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen35",
+            "families": [
+              "qwen35"
+            ],
+            "parameter_size": "9.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-07T17:14:05.8921011+08:00",
+          "size_vram": 5862210928,
+          "context_length": 8192,
+          "runner": "llamacpp"
+        },
+        "prompt_eval_count": 30,
+        "eval_count": 19,
+        "total_duration_ns": 7826125500
+      },
+      "gpu_resident": {
+        "exit_code": 0,
+        "csv": "6813, 16303, 31"
+      },
+      "unloaded": {
+        "models": []
+      },
+      "owned_model_unloaded": true,
+      "gpu_after": {
+        "exit_code": 0,
+        "csv": "134, 16303, 1"
+      },
+      "left": 20322.841043426
+    },
+    "torch": {
+      "kind": "torch",
+      "requested": 20315.210078792,
+      "status": "passed",
+      "owns_model_request": false,
+      "exit_code": 0,
+      "entered": 20322.841099897,
+      "wait_seconds": 7.6310211050004,
+      "gpu_before": {
+        "exit_code": 0,
+        "csv": "134, 16303, 1"
+      },
+      "ollama_empty_at_gpu_entry": true,
+      "workload": {
+        "torch": "2.9.1+cu128",
+        "cuda_runtime": "12.8",
+        "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+        "finite": true,
+        "max_absolute_error": 0.00048828125,
+        "peak_allocated_bytes": 24248320,
+        "peak_reserved_bytes": 46137344
+      },
+      "gpu_after": {
+        "exit_code": 0,
+        "csv": "427, 16303, 2"
+      },
+      "left": 20324.45530089
+    }
+  },
+  "lock_nonoverlap": true,
+  "external_busy_setup": {
+    "resident": {
+      "name": "qwen3.5:9b",
+      "model": "qwen3.5:9b",
+      "size": 5862210928,
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "9.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-07T17:14:15.4474058+08:00",
+      "size_vram": 5862210928,
+      "context_length": 8192,
+      "runner": "llamacpp"
+    },
+    "prompt_eval_count": 30,
+    "eval_count": 19,
+    "total_duration_ns": 6828484900
+  },
+  "negative_exit": 3,
+  "external_busy_result": {
+    "kind": "torch-negative",
+    "requested": 20331.481441016,
+    "status": "refused_busy",
+    "owns_model_request": false,
+    "exit_code": 3,
+    "entered": 20331.481578285,
+    "wait_seconds": 0.00013726899851462804,
+    "gpu_before": {
+      "exit_code": 0,
+      "csv": "6813, 16303, 19"
+    },
+    "error": "resident Ollama model detected; refusing Torch GPU work",
+    "left": 20331.569183457
+  },
+  "final_ollama": {
+    "models": []
+  },
+  "child_exit_codes": [
+    0,
+    0,
+    3
+  ],
+  "timestamp": "20261207T091158839489Z",
+  "script_sha256": "501382d02c096ed0b43ff2e4ab743384c0f97fb9477692b33b3eedd93f26a1f3"
+}

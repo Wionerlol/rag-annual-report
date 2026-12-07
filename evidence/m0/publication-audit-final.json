@@ -1,0 +1,14 @@
+{
+  "scope": "tracked_current_tree_only",
+  "tracked_files": 185,
+  "tree_content_digest": "b574b3661f3fc5d82603751c4b0d5cf7c2d5c84aa719c95f1d6cf818864a79ab",
+  "findings": [],
+  "finding_counts": {},
+  "secrets_found": false,
+  "limitations": [
+    "Pattern scanning does not prove absence of secrets or copyrighted content.",
+    "Git history is not removed or certified by this current-tree scan.",
+    "Paths/hostnames are machine metadata findings, not credential findings."
+  ],
+  "timestamp": "2026-12-07T09:23:16.850035+00:00"
+}

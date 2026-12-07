@@ -1,0 +1,18 @@
+{
+  "model": {
+    "role": "E2",
+    "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
+  },
+  "files": [
+    {
+      "backend": "huggingface_hub",
+      "exit_code": 0,
+      "seconds": 1500.8704589849997
+    }
+  ],
+  "passed": true,
+  "path": "models/E2/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+}

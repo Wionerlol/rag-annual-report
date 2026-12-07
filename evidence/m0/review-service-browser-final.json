@@ -1,0 +1,16 @@
+{
+  "schema_version": "m0.review-service-browser.v1",
+  "observed_at": "2026-12-07T09:19:08.271Z",
+  "service": "http://127.0.0.1:8765",
+  "runtime": "project .venv backend; cached Node Playwright Chromium 148.0.7778.96",
+  "upgrade_evidence": "evidence/m0/review-service-upgrade.json",
+  "records": 56,
+  "gold_observed": 0,
+  "original_page_image_width": 834,
+  "displayed_document_and_page_match_selection": true,
+  "confirm_enabled_after_source_loaded": true,
+  "javascript_errors": [],
+  "real_annotation_posts": 0,
+  "full_url_or_token_recorded": false,
+  "backend_sha256": "e768e6a3ae58fbcc283e86950fea7770af47414ef482a6c87c9539401176b7ff"
+}

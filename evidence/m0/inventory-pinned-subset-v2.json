@@ -1,0 +1,25 @@
+{
+  "schema_version": "m0-inventory-v2",
+  "timestamp": "2026-12-07T03:43:15.372812+00:00",
+  "pymupdf_version": "1.28.2",
+  "python": "3.11.17",
+  "interpreter": "<TEMP_PATH>",
+  "source_registry": "data/registry.jsonl",
+  "pages": 4284,
+  "documents": 16,
+  "candidate_flag_counts": {
+    "numeric_dense": 2793,
+    "possible_ruled_table": 2853,
+    "possible_borderless_table": 254,
+    "possible_scan": 9
+  },
+  "parsing_groups": 21,
+  "selected_pages": 26,
+  "split_groups": {
+    "dev": 18,
+    "heldout": 3
+  },
+  "human_verified_pages": 0,
+  "failures": [],
+  "warning": "Heuristic inventory; scan/table/cross-page candidates are not ground truth."
+}

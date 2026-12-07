@@ -1,0 +1,11 @@
+{
+  "documents": 16,
+  "company_year_combinations": 15,
+  "total_bytes": 110975037,
+  "all_sha256_recomputed": true,
+  "all_pdf_magic_eof_and_size_checked": true,
+  "catalog_exact_ids_matched": 15,
+  "correction_chains_verified": false,
+  "earliest_cross_platform_disclosure_dates_verified": false,
+  "redistribution_authorized": false
+}

@@ -1,0 +1,97 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "scripts/qualify_models.py",
+    "E1"
+  ],
+  "exit_code": 0,
+  "seconds": 8.571985824000876,
+  "samples": [
+    {
+      "seconds": 0.040342521999264136,
+      "gpu_csv": "148, 16303, 0, 65",
+      "exit_code": 0
+    },
+    {
+      "seconds": 0.5808871539993561,
+      "gpu_csv": "148, 16303, 0, 65",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.1149366639983782,
+      "gpu_csv": "148, 16303, 0, 65",
+      "exit_code": 0
+    },
+    {
+      "seconds": 1.6511614800001553,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.1883202559984056,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 2.7173313540006347,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 3.2527344439986337,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 3.7927071880003496,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 4.329911675999028,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 4.859186695000972,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 5.39415678899968,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 5.936120137997932,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 6.4659477380009776,
+      "gpu_csv": "148, 16303, 0, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 7.003834871000436,
+      "gpu_csv": "173, 16303, 2, 66",
+      "exit_code": 0
+    },
+    {
+      "seconds": 7.539768385999196,
+      "gpu_csv": "1529, 16303, 10, 67",
+      "exit_code": 0
+    },
+    {
+      "seconds": 8.071831729001133,
+      "gpu_csv": "1529, 16303, 0, 67",
+      "exit_code": 0
+    }
+  ],
+  "gpu_columns": [
+    "memory.used MiB",
+    "memory.total MiB",
+    "utilization %",
+    "temperature C"
+  ]
+}

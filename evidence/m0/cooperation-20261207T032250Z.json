@@ -1,0 +1,24 @@
+{
+  "timestamp": "20261207T032250Z",
+  "cooperative_lock_passed": true,
+  "processes": [
+    {
+      "label": "simulated-cli",
+      "requested": 412.429224075,
+      "entered": 412.429354437,
+      "left": 412.929422056,
+      "wait_seconds": 0.0001303619999930561
+    },
+    {
+      "label": "simulated-web",
+      "requested": 412.429624277,
+      "entered": 412.929468681,
+      "left": 413.429560131,
+      "wait_seconds": 0.49984440399998675
+    }
+  ],
+  "gpu_observation": "15 MiB, 16303 MiB, 0 %\n",
+  "gpu_observation_exit": 0,
+  "scope": "real cross-process flock; simulated clients, no GPU workload",
+  "external_exclusion_verified": false
+}

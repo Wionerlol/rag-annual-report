@@ -1,0 +1,142 @@
+{
+  "models": [
+    {
+      "role": "E0",
+      "repo_id": "BAAI/bge-small-zh-v1.5",
+      "revision": "7999e1d3359715c523056ef9478215996d62a620",
+      "configured_license": "mit",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-small-zh-v1.5/blob/7999e1d3359715c523056ef9478215996d62a620/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "mit",
+      "card_sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "E1",
+      "repo_id": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "configured_license": "mit",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-m3/blob/5617a9f61b028005a4858fdac845db406aefb181/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "mit",
+      "card_sha256": "0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "E2",
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "configured_license": "apache-2.0",
+      "official_revision_card": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "apache-2.0",
+      "card_sha256": "c34d9b7e5a267ad3fdd13227a253686bc90844ff4744a2a6a86c7c905e3d06f3",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "RR1",
+      "repo_id": "BAAI/bge-reranker-base",
+      "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+      "configured_license": "mit",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-reranker-base/blob/2cfc18c9415c912f9d8155881c133215df768a70/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "mit",
+      "card_sha256": "b4223c8c1e95538f8c79168afc501f8b2da06c63221f013b79b28af78b59366d",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "RR2",
+      "repo_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "configured_license": "apache-2.0",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-reranker-v2-m3/blob/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "apache-2.0",
+      "card_sha256": "c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "RR3",
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+      "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "configured_license": "apache-2.0",
+      "official_revision_card": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/blob/e61197ed45024b0ed8a2d74b80b4d909f1255473/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "apache-2.0",
+      "card_sha256": "5bba8c734f6dd3ae48317b4139317e45a7fce48fc55e15670b23a0dd15492ab6",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    }
+  ],
+  "scope": "downloaded six M0 model cards and locally present notices; no weight redistribution",
+  "limitations": [
+    "Card license declarations do not replace preserving full applicable license/NOTICE.",
+    "No full weight hash recheck here; model qualification validates download manifests.",
+    "Docling downloaded layout/table/OCR assets need separate inventory when available."
+  ],
+  "docling_assets": {
+    "assets": [
+      {
+        "role": "layout",
+        "repo_id": "docling-project/docling-layout-heron",
+        "revision": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+        "metadata_license_tags": [
+          "license:apache-2.0"
+        ],
+        "official_revision_card": "https://huggingface.co/docling-project/docling-layout-heron/blob/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md",
+        "downloaded_card_present": true,
+        "upstream_separate_notice_filenames": [],
+        "downloaded_card_license": "apache-2.0",
+        "card_sha256": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6"
+      },
+      {
+        "role": "table",
+        "repo_id": "docling-project/docling-models",
+        "revision": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+        "metadata_license_tags": [
+          "license:cdla-permissive-2.0"
+        ],
+        "official_revision_card": "https://huggingface.co/docling-project/docling-models/blob/fc0f2d45e2218ea24bce5045f58a389aed16dc23/README.md",
+        "downloaded_card_present": true,
+        "upstream_separate_notice_filenames": [],
+        "downloaded_card_license": "cdla-permissive-2.0",
+        "card_sha256": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a"
+      }
+    ],
+    "download_manifest_present": false,
+    "download_manifests": [],
+    "scope": "actual downloaded Docling asset cards plus exact repository metadata; weight completion requires manifest",
+    "legal_clearance": false
+  },
+  "installed_dependencies": {
+    "distributions": [],
+    "count": 0,
+    "scope": "project site-packages metadata only; no system package inventory",
+    "status": "project_environment_not_installed",
+    "legal_clearance": false
+  },
+  "timestamp": "2026-12-07T08:49:06.763335+00:00"
+}

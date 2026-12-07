@@ -1,0 +1,4250 @@
+{
+  "models": [
+    {
+      "role": "E0",
+      "repo_id": "BAAI/bge-small-zh-v1.5",
+      "revision": "7999e1d3359715c523056ef9478215996d62a620",
+      "configured_license": "mit",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-small-zh-v1.5/blob/7999e1d3359715c523056ef9478215996d62a620/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "mit",
+      "card_sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "E1",
+      "repo_id": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "configured_license": "mit",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-m3/blob/5617a9f61b028005a4858fdac845db406aefb181/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "mit",
+      "card_sha256": "0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "E2",
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "configured_license": "apache-2.0",
+      "official_revision_card": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "apache-2.0",
+      "card_sha256": "c34d9b7e5a267ad3fdd13227a253686bc90844ff4744a2a6a86c7c905e3d06f3",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "RR1",
+      "repo_id": "BAAI/bge-reranker-base",
+      "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+      "configured_license": "mit",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-reranker-base/blob/2cfc18c9415c912f9d8155881c133215df768a70/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "mit",
+      "card_sha256": "b4223c8c1e95538f8c79168afc501f8b2da06c63221f013b79b28af78b59366d",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "RR2",
+      "repo_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "configured_license": "apache-2.0",
+      "official_revision_card": "https://huggingface.co/BAAI/bge-reranker-v2-m3/blob/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "apache-2.0",
+      "card_sha256": "c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    },
+    {
+      "role": "RR3",
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+      "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "configured_license": "apache-2.0",
+      "official_revision_card": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/blob/e61197ed45024b0ed8a2d74b80b4d909f1255473/README.md",
+      "download_complete_marker": true,
+      "notices": [],
+      "marker_identity_matches_config": true,
+      "downloaded_card_license": "apache-2.0",
+      "card_sha256": "5bba8c734f6dd3ae48317b4139317e45a7fce48fc55e15670b23a0dd15492ab6",
+      "card_hash_matches_download_manifest": true,
+      "license_text_locally_present": false,
+      "release_clearance": "not_granted_by_this_inventory"
+    }
+  ],
+  "scope": "downloaded six M0 model cards and locally present notices; no weight redistribution",
+  "limitations": [
+    "Card license declarations do not replace preserving full applicable license/NOTICE.",
+    "No full weight hash recheck here; model qualification validates download manifests.",
+    "Docling downloaded layout/table/OCR assets need separate inventory when available."
+  ],
+  "docling_assets": {
+    "assets": [
+      {
+        "role": "layout",
+        "repo_id": "docling-project/docling-layout-heron",
+        "revision": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+        "metadata_license_tags": [
+          "license:apache-2.0"
+        ],
+        "official_revision_card": "https://huggingface.co/docling-project/docling-layout-heron/blob/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md",
+        "downloaded_card_present": true,
+        "upstream_separate_notice_filenames": [],
+        "downloaded_card_license": "apache-2.0",
+        "card_sha256": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6"
+      },
+      {
+        "role": "table",
+        "repo_id": "docling-project/docling-models",
+        "revision": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+        "metadata_license_tags": [
+          "license:cdla-permissive-2.0"
+        ],
+        "official_revision_card": "https://huggingface.co/docling-project/docling-models/blob/fc0f2d45e2218ea24bce5045f58a389aed16dc23/README.md",
+        "downloaded_card_present": true,
+        "upstream_separate_notice_filenames": [],
+        "downloaded_card_license": "cdla-permissive-2.0",
+        "card_sha256": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a"
+      }
+    ],
+    "download_manifest_present": true,
+    "verified_assets": [
+      {
+        "repo_id": "docling-project/docling-layout-heron",
+        "revision": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+        "declared_license": "apache-2.0",
+        "revision_matches_repository_metadata": true,
+        "files": [
+          {
+            "filename": "README.md",
+            "expected_sha256": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6",
+            "actual_sha256": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6",
+            "matches": true
+          },
+          {
+            "filename": "config.json",
+            "expected_sha256": "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d",
+            "actual_sha256": "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d",
+            "matches": true
+          },
+          {
+            "filename": "model.safetensors",
+            "expected_sha256": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c",
+            "actual_sha256": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c",
+            "matches": true
+          },
+          {
+            "filename": "preprocessor_config.json",
+            "expected_sha256": "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1",
+            "actual_sha256": "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1",
+            "matches": true
+          }
+        ],
+        "all_files_match": true
+      },
+      {
+        "repo_id": "docling-project/docling-models",
+        "revision": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+        "declared_license": "cdla-permissive-2.0",
+        "revision_matches_repository_metadata": true,
+        "files": [
+          {
+            "filename": "README.md",
+            "expected_sha256": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a",
+            "actual_sha256": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a",
+            "matches": true
+          },
+          {
+            "filename": "config.json",
+            "expected_sha256": "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9",
+            "actual_sha256": "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9",
+            "matches": true
+          },
+          {
+            "filename": "model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+            "expected_sha256": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9",
+            "actual_sha256": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9",
+            "matches": true
+          },
+          {
+            "filename": "model_artifacts/tableformer/accurate/tm_config.json",
+            "expected_sha256": "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd",
+            "actual_sha256": "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd",
+            "matches": true
+          },
+          {
+            "filename": "model_artifacts/tableformer/fast/tm_config.json",
+            "expected_sha256": "dca6762508dddfae6d57d6cb4ef822c6000119dff0f3b6489db7413118c2622a",
+            "actual_sha256": "dca6762508dddfae6d57d6cb4ef822c6000119dff0f3b6489db7413118c2622a",
+            "matches": true
+          }
+        ],
+        "all_files_match": true
+      }
+    ],
+    "download_manifests": [
+      {
+        "relative_path": "models/docling-native/assets-manifest.json",
+        "sha256": "e829e86ce25da8707d98d52ce8c2db4db6290b5baae932ea38ba4d844a16161b"
+      }
+    ],
+    "scope": "actual downloaded Docling asset cards plus exact repository metadata; weight completion requires manifest",
+    "legal_clearance": false
+  },
+  "installed_dependencies": {
+    "distributions": [
+      {
+        "name": "accelerate",
+        "version": "1.16.0",
+        "license_expression": null,
+        "license_declared": "Apache",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [
+          "accelerate-1.16.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "accelerate-1.16.0.dist-info/licenses/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "bytes": 11357,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "annotated-doc",
+        "version": "0.0.7",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "annotated_doc-0.0.7.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "annotated_doc-0.0.7.dist-info/licenses/LICENSE",
+            "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf",
+            "bytes": 1086,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "annotated_types-0.8.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "annotated_types-0.8.0.dist-info/licenses/LICENSE",
+            "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d",
+            "bytes": 1083,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "anyio-4.16.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "anyio-4.16.0.dist-info/licenses/LICENSE",
+            "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+            "bytes": 1081,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "attrs-26.1.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "attrs-26.1.0.dist-info/licenses/LICENSE",
+            "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f",
+            "bytes": 1109,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "beautifulsoup4",
+        "version": "4.15.0",
+        "license_expression": null,
+        "license_declared": "MIT License",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "beautifulsoup4-4.15.0.dist-info/licenses/AUTHORS",
+          "beautifulsoup4-4.15.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "beautifulsoup4-4.15.0.dist-info/licenses/AUTHORS",
+            "sha256": "b989238918e1fdac1e46717cb405b63e92497a272413af0d989c1df6c8abcb6f",
+            "bytes": 2201,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "beautifulsoup4-4.15.0.dist-info/licenses/LICENSE",
+            "sha256": "55b4d8d4b1e5bc86d10efac91b74c87bcb77526b0f5b9edaf8b9cd2adc7397b2",
+            "bytes": 1441,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20",
+        "license_expression": null,
+        "license_declared": "MPL-2.0",
+        "license_classifiers": [
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        ],
+        "notice_files": [
+          "certifi-2026.11.20.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "certifi-2026.11.20.dist-info/licenses/LICENSE",
+            "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+            "bytes": 989,
+            "notice_marker_flags": [
+              "MPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cffi",
+        "version": "2.1.1",
+        "license_expression": "MIT-0",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "cffi-2.1.1.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "cffi-2.1.1.dist-info/licenses/LICENSE",
+            "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+            "bytes": 1123,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [],
+        "notice_files": [
+          "charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+            "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887",
+            "bytes": 1071,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "click",
+        "version": "8.5.1",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "click-8.5.1.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "click-8.5.1.dist-info/licenses/LICENSE.txt",
+            "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+            "bytes": 1475,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "cloudpickle",
+        "version": "3.1.3",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "cloudpickle-3.1.3.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "cloudpickle-3.1.3.dist-info/licenses/LICENSE",
+            "sha256": "3029ea34173e9fdc233ad315dc6b100bd1ea71f529b1c1af97664a272fdc55f5",
+            "bytes": 1754,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "colorlog",
+        "version": "6.12.0",
+        "license_expression": null,
+        "license_declared": "MIT License",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "colorlog-6.12.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "colorlog-6.12.0.dist-info/licenses/LICENSE",
+            "sha256": "b1d9082bc483623fd59fc7279b457f0e40d942a76426cde257239e04dfe4125a",
+            "bytes": 1107,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "cryptography",
+        "version": "51.0.1",
+        "license_expression": "Apache-2.0 OR BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "cryptography-51.0.1.dist-info/licenses/LICENSE",
+          "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE",
+          "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "cryptography-51.0.1.dist-info/licenses/LICENSE",
+            "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+            "bytes": 197,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE",
+            "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+            "bytes": 11360,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD",
+            "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+            "bytes": 1532,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "defusedxml",
+        "version": "0.7.1",
+        "license_expression": null,
+        "license_declared": "PSFL",
+        "license_classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ],
+        "notice_files": [
+          "defusedxml-0.7.1.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "defusedxml-0.7.1.dist-info/LICENSE",
+            "sha256": "b80ce9da8c42a1f91079627fbbe2bf27210ae108a0ffe5f077d5b08e076c24c8",
+            "bytes": 2409,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "dill",
+        "version": "0.4.1",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "dill-0.4.1.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "dill-0.4.1.dist-info/LICENSE",
+            "sha256": "f669d63bebf765baaa0b20d8b0c1193296a7e0ea0c22c50a308b74d76ab3939c",
+            "bytes": 1790,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "doclang",
+        "version": "0.10.1",
+        "license_expression": "Apache-2.0",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "doclang-0.10.1.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "doclang-0.10.1.dist-info/licenses/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "bytes": 11357,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "docling",
+        "version": "2.156.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [],
+        "notice_fingerprints": []
+      },
+      {
+        "name": "docling-core",
+        "version": "2.109.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "docling_core-2.109.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "docling_core-2.109.0.dist-info/licenses/LICENSE",
+            "sha256": "d8cf7ee84a10d6cc45ced4ce917180b7050326f9d66801dd07d058595c06908c",
+            "bytes": 1087,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "docling-ibm-models",
+        "version": "4.0.5",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "docling_ibm_models-4.0.5.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "docling_ibm_models-4.0.5.dist-info/licenses/LICENSE",
+            "sha256": "9816fb12b11c33c552f4e8621879d0da493be47c0f86be785b53a2cf7f7ae4c6",
+            "bytes": 1088,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "docling-parse",
+        "version": "7.28.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "docling_parse-7.28.0.dist-info/licenses/LICENSE",
+          "docling_parse/pdf_resources/cmap-resources/LICENSE.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "docling_parse-7.28.0.dist-info/licenses/LICENSE",
+            "sha256": "002c2696d92b5c8cf956c11072baa58eaf9f6ade995c031ea635c6a1ee342ad1",
+            "bytes": 1069,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "docling_parse/pdf_resources/cmap-resources/LICENSE.md",
+            "sha256": "feb8b068a417681821823ef2e8995072aa111121fa11f8664038f78717f4497c",
+            "bytes": 1453,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "docling-slim",
+        "version": "2.156.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "docling_slim-2.156.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "docling_slim-2.156.0.dist-info/licenses/LICENSE",
+            "sha256": "edb765d1e3e60d0c7a7d5fba5f2bb2c3c29f7465cecb5c22cf1185c884954e4c",
+            "bytes": 1072,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "et_xmlfile",
+        "version": "2.0.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [],
+        "notice_fingerprints": []
+      },
+      {
+        "name": "Faker",
+        "version": "40.69.0",
+        "license_expression": null,
+        "license_declared": "MIT License",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "faker-40.69.0.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "faker-40.69.0.dist-info/licenses/LICENSE.txt",
+            "sha256": "cd5a5fbc8bacca52b88158ca562ac5f7c2e9adb27371cead51aaf4e61a657928",
+            "bytes": 1060,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "filelock",
+        "version": "4.3.3",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "filelock-4.3.3.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "filelock-4.3.3.dist-info/licenses/LICENSE",
+            "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48",
+            "bytes": 1088,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "filetype",
+        "version": "1.2.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "filetype-1.2.0.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "filetype-1.2.0.dist-info/LICENSE",
+            "sha256": "8e44e2aa35b371bdcc856bcf0d2442a410dd55fde66b0dfc2fcdf076d97946ac",
+            "bytes": 1082,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "fsspec",
+        "version": "2026.9.0",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "fsspec-2026.9.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "fsspec-2026.9.0.dist-info/licenses/LICENSE",
+            "sha256": "2dc35496ce53a7307915c008a844aad53e772b49b34cdd00445067691407ec94",
+            "bytes": 1513,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "h11-0.16.0.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "h11-0.16.0.dist-info/licenses/LICENSE.txt",
+            "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+            "bytes": 1124,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "hf-xet",
+        "version": "1.8.0",
+        "license_expression": "Apache-2.0",
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [
+          "hf_xet-1.8.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "hf_xet-1.8.0.dist-info/licenses/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "bytes": 11357,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "httpcore",
+        "version": "1.0.9",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "httpcore-1.0.9.dist-info/licenses/LICENSE.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+            "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5",
+            "bytes": 1518,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "httpx",
+        "version": "0.29.0",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "httpx-0.29.0.dist-info/licenses/LICENSE.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "httpx-0.29.0.dist-info/licenses/LICENSE.md",
+            "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d",
+            "bytes": 1508,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "huggingface_hub",
+        "version": "0.36.2",
+        "license_expression": null,
+        "license_declared": "Apache",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [
+          "huggingface_hub-0.36.2.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "huggingface_hub-0.36.2.dist-info/licenses/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "bytes": 11357,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "idna",
+        "version": "3.21",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "idna-3.21.dist-info/licenses/LICENSE.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "idna-3.21.dist-info/licenses/LICENSE.md",
+            "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+            "bytes": 1541,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "iniconfig-2.3.1.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "iniconfig-2.3.1.dist-info/licenses/LICENSE",
+            "sha256": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4",
+            "bytes": 1098,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "Jinja2",
+        "version": "3.1.6",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "jinja2-3.1.6.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "jinja2-3.1.6.dist-info/licenses/LICENSE.txt",
+            "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b",
+            "bytes": 1475,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "joblib",
+        "version": "1.6.0",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "joblib-1.6.0.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "joblib-1.6.0.dist-info/licenses/LICENSE.txt",
+            "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a",
+            "bytes": 1527,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "jsonref",
+        "version": "1.1.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [],
+        "notice_files": [
+          "jsonref-1.1.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "jsonref-1.1.0.dist-info/licenses/LICENSE",
+            "sha256": "c93d594f97a1bc45d04908cd47c707cd7ff078f038a011443e0049ed28da3f31",
+            "bytes": 1074,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "jsonschema",
+        "version": "4.26.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "jsonschema-4.26.0.dist-info/licenses/COPYING"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "jsonschema-4.26.0.dist-info/licenses/COPYING",
+            "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439",
+            "bytes": 1057,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "jsonschema-specifications",
+        "version": "2025.9.1",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING",
+            "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c",
+            "bytes": 1057,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "langcodes",
+        "version": "3.5.1",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "langcodes-3.5.1.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "langcodes-3.5.1.dist-info/licenses/LICENSE.txt",
+            "sha256": "a0cceca169e5eed22f00f4c001c3851026e56cb60632904548889eb79a3c226d",
+            "bytes": 1090,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "latex2mathml",
+        "version": "3.81.1",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [],
+        "notice_files": [],
+        "notice_fingerprints": []
+      },
+      {
+        "name": "lxml",
+        "version": "6.2.1",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [],
+        "notice_files": [
+          "lxml-6.2.1.dist-info/licenses/LICENSE.txt",
+          "lxml-6.2.1.dist-info/licenses/LICENSES.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "lxml-6.2.1.dist-info/licenses/LICENSE.txt",
+            "sha256": "8fc2b568133516e46845d2147917adeee1648e70ae9ab5ed6c5417afef4ce855",
+            "bytes": 1507,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "lxml-6.2.1.dist-info/licenses/LICENSES.txt",
+            "sha256": "388fa99f3bde4447cd5a4cbb114037be026854db6cfe89e112691c1d8abdcf3c",
+            "bytes": 6221,
+            "notice_marker_flags": [
+              "LGPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mail-parser",
+        "version": "4.14.0",
+        "license_expression": "Apache-2.0",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "mail_parser-4.14.0.dist-info/licenses/LICENSE.txt",
+          "mail_parser-4.14.0.dist-info/licenses/NOTICE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "mail_parser-4.14.0.dist-info/licenses/LICENSE.txt",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "bytes": 11358,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "mail_parser-4.14.0.dist-info/licenses/NOTICE.txt",
+            "sha256": "60fa93b2ebffb599093388aa9fd81c989d42446368944ed07df7ea033bf9a79f",
+            "bytes": 593,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "markdown-it-py",
+        "version": "4.3.0",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "markdown_it_py-4.3.0.dist-info/licenses/LICENSE",
+          "markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "markdown_it_py-4.3.0.dist-info/licenses/LICENSE",
+            "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484",
+            "bytes": 1078,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it",
+            "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473",
+            "bytes": 1073,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "marko",
+        "version": "2.2.5",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [],
+        "notice_files": [
+          "marko-2.2.5.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "marko-2.2.5.dist-info/licenses/LICENSE",
+            "sha256": "1da058ed0440fea5df1765b19a1418800439b18fd6f1c13c7d429cb81e9c6d47",
+            "bytes": 1067,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "MarkupSafe",
+        "version": "3.0.4",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt",
+            "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+            "bytes": 1475,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "mdurl",
+        "version": "0.1.2",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "mdurl-0.1.2.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "mdurl-0.1.2.dist-info/LICENSE",
+            "sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955",
+            "bytes": 2338,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "mpire",
+        "version": "2.10.2",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "mpire-2.10.2.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "mpire-2.10.2.dist-info/LICENSE",
+            "sha256": "7234781681ef4f84b27f5d9da017bca154d597249d63e7706cd06d7cbdc94cce",
+            "bytes": 1070,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "mpmath",
+        "version": "1.3.0",
+        "license_expression": null,
+        "license_declared": "BSD",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "mpmath-1.3.0.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "mpmath-1.3.0.dist-info/LICENSE",
+            "sha256": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7",
+            "bytes": 1537,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "multiprocess",
+        "version": "0.70.19",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "multiprocess-0.70.19.dist-info/licenses/COPYING",
+          "multiprocess-0.70.19.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "multiprocess-0.70.19.dist-info/licenses/COPYING",
+            "sha256": "9f7ff27cb930d2c3202ee07e3d2d6146f4de676d069a33da3166c98cdba83a95",
+            "bytes": 1493,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "multiprocess-0.70.19.dist-info/licenses/LICENSE",
+            "sha256": "4e693e45d442befb87c1f9d27e8d6b1566ee8ddac083d6f5c7c6829ba40878c9",
+            "bytes": 1930,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "narwhals",
+        "version": "2.30.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "narwhals-2.30.0.dist-info/licenses/LICENSE.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "narwhals-2.30.0.dist-info/licenses/LICENSE.md",
+            "sha256": "811445f30147b8f0c9d444c9025fd528f9532c54b7b83f6e2368473dc91cfdf0",
+            "bytes": 1082,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "networkx",
+        "version": "3.6.1",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "networkx-3.6.1.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "networkx-3.6.1.dist-info/licenses/LICENSE.txt",
+            "sha256": "3cf7c3a179d817b23b8b8568211769fefdf93797d207d984b8b2fa24d0220b33",
+            "bytes": 1763,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "numpy",
+        "version": "2.4.6",
+        "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "numpy-2.4.6.dist-info/licenses/LICENSE.txt",
+          "numpy-2.4.6.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "numpy-2.4.6.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "numpy-2.4.6.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+          "numpy-2.4.6.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "numpy-2.4.6.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+          "numpy-2.4.6.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+          "numpy-2.4.6.dist-info/licenses/numpy/ma/LICENSE",
+          "numpy-2.4.6.dist-info/licenses/numpy/random/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+          "numpy-2.4.6.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+          "numpy/_core/include/numpy/random/LICENSE.txt",
+          "numpy/ma/LICENSE",
+          "numpy/random/LICENSE.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/LICENSE.txt",
+            "sha256": "4860083caa0de2ac3292ca98bd074bd8f45d8b32624e37b1e70a240bff61e488",
+            "bytes": 46794,
+            "notice_marker_flags": [
+              "AGPL",
+              "LGPL",
+              "GPL",
+              "GCC_RUNTIME_EXCEPTION"
+            ]
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+            "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+            "bytes": 1018,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+            "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+            "bytes": 690,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+            "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+            "bytes": 20785,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+            "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+            "bytes": 1414,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+            "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+            "bytes": 1514,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+            "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+            "bytes": 1543,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+            "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+            "bytes": 1498,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+            "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+            "bytes": 2266,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/ma/LICENSE",
+            "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+            "bytes": 1593,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/random/LICENSE.md",
+            "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+            "bytes": 3511,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+            "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+            "bytes": 2745,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+            "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+            "bytes": 2926,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+            "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+            "bytes": 1154,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+            "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+            "bytes": 1509,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+            "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+            "bytes": 1226,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy-2.4.6.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+            "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+            "bytes": 332,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy/_core/include/numpy/random/LICENSE.txt",
+            "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+            "bytes": 1018,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy/ma/LICENSE",
+            "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+            "bytes": 1593,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "numpy/random/LICENSE.md",
+            "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+            "bytes": 3511,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cublas-cu12",
+        "version": "12.8.4.1",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cublas_cu12-12.8.4.1.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cublas_cu12-12.8.4.1.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cuda-cupti-cu12",
+        "version": "12.8.90",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cuda_cupti_cu12-12.8.90.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cuda_cupti_cu12-12.8.90.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cuda-nvrtc-cu12",
+        "version": "12.8.93",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cuda_nvrtc_cu12-12.8.93.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cuda_nvrtc_cu12-12.8.93.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cuda-runtime-cu12",
+        "version": "12.8.90",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cuda_runtime_cu12-12.8.90.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cuda_runtime_cu12-12.8.90.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cudnn-cu12",
+        "version": "9.10.2.21",
+        "license_expression": null,
+        "license_declared": "LicenseRef-NVIDIA-Proprietary",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cudnn_cu12-9.10.2.21.dist-info/licenses/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cudnn_cu12-9.10.2.21.dist-info/licenses/License.txt",
+            "sha256": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2",
+            "bytes": 18174,
+            "notice_marker_flags": [
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cufft-cu12",
+        "version": "11.3.3.83",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cufft_cu12-11.3.3.83.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cufft_cu12-11.3.3.83.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cufile-cu12",
+        "version": "1.13.1.3",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cufile_cu12-1.13.1.3.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cufile_cu12-1.13.1.3.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-curand-cu12",
+        "version": "10.3.9.90",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_curand_cu12-10.3.9.90.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_curand_cu12-10.3.9.90.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cusolver-cu12",
+        "version": "11.7.3.90",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cusolver_cu12-11.7.3.90.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cusolver_cu12-11.7.3.90.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cusparse-cu12",
+        "version": "12.5.8.93",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_cusparse_cu12-12.5.8.93.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_cusparse_cu12-12.5.8.93.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-cusparselt-cu12",
+        "version": "0.7.1",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [],
+        "notice_files": [
+          "nvidia/cusparselt/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia/cusparselt/LICENSE.txt",
+            "sha256": "e8d158885a681b95ec7a6fc06dd8d4a52989f374cb1380c8a4c8fb27fd3d5d5e",
+            "bytes": 17948,
+            "notice_marker_flags": [
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-nccl-cu12",
+        "version": "2.27.5",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_nccl_cu12-2.27.5.dist-info/licenses/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_nccl_cu12-2.27.5.dist-info/licenses/License.txt",
+            "sha256": "0f0174a6b4e0b33ac26375bf729533075b32f4c51a5b6802a3d742d7dcdc9a76",
+            "bytes": 1895,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "nvidia-nvjitlink-cu12",
+        "version": "12.8.93",
+        "license_expression": null,
+        "license_declared": "NVIDIA Proprietary Software",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_nvjitlink_cu12-12.8.93.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_nvjitlink_cu12-12.8.93.dist-info/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-nvshmem-cu12",
+        "version": "3.3.20",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_nvshmem_cu12-3.3.20.dist-info/licenses/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_nvshmem_cu12-3.3.20.dist-info/licenses/License.txt",
+            "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd",
+            "bytes": 59262,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL",
+              "NVIDIA_EULA"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "nvidia-nvtx-cu12",
+        "version": "12.8.90",
+        "license_expression": null,
+        "license_declared": "Apache 2.0",
+        "license_classifiers": [
+          "License :: Other/Proprietary License"
+        ],
+        "notice_files": [
+          "nvidia_nvtx_cu12-12.8.90.dist-info/License.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "nvidia_nvtx_cu12-12.8.90.dist-info/License.txt",
+            "sha256": "9e45e856bedccee9f67254082ca11851d954de2fed7448c4bed19ad9aab99a91",
+            "bytes": 12262,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "olefile",
+        "version": "0.47",
+        "license_expression": null,
+        "license_declared": "BSD",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "olefile-0.47.dist-info/LICENSE.txt",
+          "olefile/LICENSE.txt",
+          "olefile/doc/License.html",
+          "olefile/doc/License.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "olefile-0.47.dist-info/LICENSE.txt",
+            "sha256": "cf1498d5b834b3758a89d06d224a1502c54a28b3a852f46130b761deaa4890d1",
+            "bytes": 2846,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "olefile/LICENSE.txt",
+            "sha256": "0c349bed31cd2af10983a8d95e7455e2d15744b98585b55941ca35bd70f5bcd7",
+            "bytes": 2915,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "olefile/doc/License.html",
+            "sha256": "0dbceed92e36dbdc11d21154b2b4c40b7e0d766c0c12d6e704df3edca8974ff9",
+            "bytes": 3833,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "olefile/doc/License.md",
+            "sha256": "17cc0185ea7dac964e318ad80b7000bd65c09485c3fdec8617c7422ea54a9105",
+            "bytes": 3191,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "omegaconf",
+        "version": "2.4.0",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "omegaconf-2.4.0.dist-info/licenses/ATTRIBUTION/LICENSE-antlr4",
+          "omegaconf-2.4.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "omegaconf-2.4.0.dist-info/licenses/ATTRIBUTION/LICENSE-antlr4",
+            "sha256": "3db1fb3ee79a4b4f9918fc4d0f6133bf18a3cf787f126cd22f8aa9b862281c0c",
+            "bytes": 1480,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "omegaconf-2.4.0.dist-info/licenses/LICENSE",
+            "sha256": "b31375ed5d5cbe7ec2d0c4c14df8afa7a8e5501bbe25f70b6cbc461685f4b91a",
+            "bytes": 1518,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "opencv-python-headless",
+        "version": "5.1.0.95",
+        "license_expression": null,
+        "license_declared": "Apache 2.0",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [
+          "cv2/LICENSE-3RD-PARTY.txt",
+          "cv2/LICENSE.txt",
+          "opencv_python_headless-5.1.0.95.dist-info/LICENSE-3RD-PARTY.txt",
+          "opencv_python_headless-5.1.0.95.dist-info/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "cv2/LICENSE-3RD-PARTY.txt",
+            "sha256": "62e642873f509a614458665c9e75522545bc6120ff45bda27617958725e22ff3",
+            "bytes": 181105,
+            "notice_marker_flags": [
+              "AGPL",
+              "LGPL",
+              "GPL",
+              "MPL"
+            ]
+          },
+          {
+            "filename": "cv2/LICENSE.txt",
+            "sha256": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c",
+            "bytes": 1070,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "opencv_python_headless-5.1.0.95.dist-info/LICENSE-3RD-PARTY.txt",
+            "sha256": "62e642873f509a614458665c9e75522545bc6120ff45bda27617958725e22ff3",
+            "bytes": 181105,
+            "notice_marker_flags": [
+              "AGPL",
+              "LGPL",
+              "GPL",
+              "MPL"
+            ]
+          },
+          {
+            "filename": "opencv_python_headless-5.1.0.95.dist-info/LICENSE.txt",
+            "sha256": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c",
+            "bytes": 1070,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "openpyxl",
+        "version": "3.1.5",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [],
+        "notice_fingerprints": []
+      },
+      {
+        "name": "packaging",
+        "version": "26.4",
+        "license_expression": "Apache-2.0 OR BSD-2-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "packaging-26.4.dist-info/licenses/LICENSE",
+          "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+          "packaging-26.4.dist-info/licenses/LICENSE.BSD",
+          "packaging/licenses/__init__.py",
+          "packaging/licenses/_spdx.py"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "packaging-26.4.dist-info/licenses/LICENSE",
+            "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+            "bytes": 197,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+            "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+            "bytes": 10174,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "packaging-26.4.dist-info/licenses/LICENSE.BSD",
+            "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+            "bytes": 1344,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "packaging/licenses/__init__.py",
+            "sha256": "e0184dcd384af0043325511a6871eabf6d49ce92d74fa90da678e28456373cb0",
+            "bytes": 8414,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "packaging/licenses/_spdx.py",
+            "sha256": "3535b48e8ea739daed1fed42f5a1814f5e6537516f749fb04846c75766a32c68",
+            "bytes": 51121,
+            "notice_marker_flags": [
+              "LGPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "pandas",
+        "version": "3.1.2",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pandas-3.1.2.dist-info/licenses/LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/BOTTLENECK_LICENCE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/DATEUTIL_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/HAVEN_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/HAVEN_MIT",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/KLIB_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/MUSL_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/NUMPY_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/PACKAGING_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/PSF_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/PYPERCLIP_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/PYUPGRADE_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/SAS7BDAT_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/STATSBASE_JL_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/ULTRAJSON_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/LICENSES/XSIMD_LICENSE",
+          "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-APACHE",
+          "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-BOOST",
+          "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-MIT"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSE",
+            "sha256": "9850f6b5bdef7346503065807b878deb8058b976c5c329f4c4d23bf4796ce9ae",
+            "bytes": 1634,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/BOTTLENECK_LICENCE",
+            "sha256": "053a90e30580f5d9d79817add1567f88b4a3eeb11bcded9ecf74619d17768066",
+            "bytes": 1360,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/DATEUTIL_LICENSE",
+            "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+            "bytes": 2889,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/HAVEN_LICENSE",
+            "sha256": "48216b40b3d1b19452923dd6fd74655bf5c0df9d76b51eb0efade7e0b88bfbcc",
+            "bytes": 1099,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/HAVEN_MIT",
+            "sha256": "87217d0a79195441ab615a3abb3ab6777502e57804ea83f973df975a67ebd720",
+            "bytes": 1264,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/KLIB_LICENSE",
+            "sha256": "7463172c3a23321c1838896eba437f70a6de80ac5a840b2960966c8c5444abf1",
+            "bytes": 1104,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/MUSL_LICENSE",
+            "sha256": "50a343c1ce9e27cd6c58023f13b91d2cd679861fe7fb6bbbbfbec3dcafc3583f",
+            "bytes": 6203,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/NUMPY_LICENSE",
+            "sha256": "81d42da02a56b611c35abc83d2241564b46bec3a5b1960b395d55cebca68fb6f",
+            "bytes": 1542,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/PACKAGING_LICENSE",
+            "sha256": "1871330068a18f1f07c3f147a41c008e59f367f217041ca6eb20b0298639a128",
+            "bytes": 11519,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/PSF_LICENSE",
+            "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+            "bytes": 13936,
+            "notice_marker_flags": [
+              "GPL"
+            ]
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/PYPERCLIP_LICENSE",
+            "sha256": "eafcd440e3570c6bc7b77dcec15dec398d13bc9b5e897336b221ff81ff19f345",
+            "bytes": 1486,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/PYUPGRADE_LICENSE",
+            "sha256": "70aedcd6928272bd176e4fdc3384af22ee759d006fb15105d994756e4f2d1b7a",
+            "bytes": 1058,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/SAS7BDAT_LICENSE",
+            "sha256": "458d5fd4175825440ad32d6bf6af45d1a19d4adb316b557d869c6560b6692e00",
+            "bytes": 1059,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/STATSBASE_JL_LICENSE",
+            "sha256": "f371ccf0fb892a4cd9f2e550c4b8cf4362793d17028dc642ad55c1e01a41dfe1",
+            "bytes": 1249,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/ULTRAJSON_LICENSE",
+            "sha256": "2bfbb5bb8ec66d136ec62d836ddc0c0019d44ef4d9389f1f6cab1c1109d774a2",
+            "bytes": 5974,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/LICENSES/XSIMD_LICENSE",
+            "sha256": "501352acba62cc54e8e3d293754d606f919c9b425b962193c211f9fa29cd9940",
+            "bytes": 1606,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-APACHE",
+            "sha256": "097a889aa954d04e088b790b10a4014d6189561d0a6013935a73ce3d4ddaaf06",
+            "bytes": 10767,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-BOOST",
+            "sha256": "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b",
+            "bytes": 1337,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-MIT",
+            "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+            "bytes": 1079,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pdfminer.six",
+        "version": "20260107",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pdfminer_six-20260107.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pdfminer_six-20260107.dist-info/licenses/LICENSE",
+            "sha256": "f01e5d699a33766b5caf4a5099f2856aba4f3f75ea1df05dc0572b34b4bea8f2",
+            "bytes": 1093,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pdfplumber",
+        "version": "0.11.11",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "pdfplumber-0.11.11.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pdfplumber-0.11.11.dist-info/licenses/LICENSE.txt",
+            "sha256": "0d48994da4d1321e395b5e64a724ed4dec63fb96b88ac5b88fc014771e690821",
+            "bytes": 1086,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0",
+        "license_expression": "MIT-CMU",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pillow-13.0.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pillow-13.0.0.dist-info/licenses/LICENSE",
+            "sha256": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce",
+            "bytes": 70307,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "pluggy-1.7.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pluggy-1.7.0.dist-info/licenses/LICENSE",
+            "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606",
+            "bytes": 1110,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "polyfactory",
+        "version": "3.5.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "polyfactory-3.5.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "polyfactory-3.5.0.dist-info/licenses/LICENSE",
+            "sha256": "34443055757c82025d9e6f9ae810849823fd664a8fa5a0ac05cd6252c3e164f6",
+            "bytes": 1092,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "psutil",
+        "version": "7.2.2",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [],
+        "notice_files": [
+          "psutil-7.2.2.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "psutil-7.2.2.dist-info/LICENSE",
+            "sha256": "b89c063b3786e28e0c0a38f1931db61fed35e69dd2a2966fbecffee0f46c8d10",
+            "bytes": 1548,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pyclipper",
+        "version": "1.4.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved",
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "pyclipper-1.4.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pyclipper-1.4.0.dist-info/licenses/LICENSE",
+            "sha256": "32ee7398e3123736fd14e9f08287edc2d97ace102ab54d8dc4edc8d31c651fa8",
+            "bytes": 1110,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pycparser",
+        "version": "3.12",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pycparser-3.12.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pycparser-3.12.dist-info/licenses/LICENSE",
+            "sha256": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90",
+            "bytes": 1543,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pydantic-2.14.4.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pydantic-2.14.4.dist-info/licenses/LICENSE",
+            "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+            "bytes": 1129,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pydantic-settings",
+        "version": "2.16.4",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "pydantic_settings-2.16.4.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pydantic_settings-2.16.4.dist-info/licenses/LICENSE",
+            "sha256": "eb355a753e020346d33d83bf9769135b89fc610568ac531a01c295bcee7fd998",
+            "bytes": 1103,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pydantic_core-2.50.5.dist-info/licenses/LICENSE",
+            "sha256": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a",
+            "bytes": 1080,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "Pygments",
+        "version": "2.21.0",
+        "license_expression": "BSD-2-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pygments-2.21.0.dist-info/licenses/AUTHORS",
+          "pygments-2.21.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pygments-2.21.0.dist-info/licenses/AUTHORS",
+            "sha256": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f",
+            "bytes": 11048,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pygments-2.21.0.dist-info/licenses/LICENSE",
+            "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17",
+            "bytes": 1331,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pylatexenc",
+        "version": "2.11",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "pylatexenc-2.11.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pylatexenc-2.11.dist-info/licenses/LICENSE.txt",
+            "sha256": "90b6f8fc23cb0328a9678562627fb2ebc5f9c871712fad698d781869eb02862c",
+            "bytes": 1086,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pymupdf",
+        "version": "1.28.2",
+        "license_expression": null,
+        "license_declared": "Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License",
+        "license_classifiers": [],
+        "notice_files": [
+          "pymupdf-1.28.2.dist-info/COPYING"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pymupdf-1.28.2.dist-info/COPYING",
+            "sha256": "40e60697600535eabfb5ae05f72829d88cfe8d02dd4792f5a754f6f51dabe55b",
+            "bytes": 64,
+            "notice_marker_flags": [
+              "AGPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "pypdfium2",
+        "version": "5.15.2",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause, Apache-2.0, dependency licenses",
+        "license_classifiers": [],
+        "notice_files": [
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+          "pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+            "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+            "bytes": 11360,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+            "sha256": "3ab0ee0d54e7b043f8713da57dc7f716bb348b298ce17f7094b70cb5172c6f81",
+            "bytes": 33,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+            "sha256": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5",
+            "bytes": 725,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+            "sha256": "e6e818a28a6f1889a0f9510929f832887d027ff8c28e9a6e835c591576859d80",
+            "bytes": 3795,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+            "sha256": "f0df289ba9d03d857ad1c2f5918861376b1510b71588ffc60eff5c7a7bfedb09",
+            "bytes": 1483,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+            "sha256": "7f980508916771e6bd20c2fbae4ac90bc22a5bec844414c4e0972d539c8a5e82",
+            "bytes": 1552,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+            "sha256": "8e0ce4a528f6d0a47e249128df35d432ef862995347f81788d721f813fbf66f4",
+            "bytes": 5361,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+            "sha256": "b3eeac3d6760b1d49f0f9de1f1004015453d3c5e9671b9ca5b307f2d22cf8bc5",
+            "bytes": 35867,
+            "notice_marker_flags": [
+              "AGPL",
+              "GPL",
+              "GCC_RUNTIME_EXCEPTION"
+            ]
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+            "sha256": "dc2acb202527597ebe9f292d695bd484018193a7dffa39e7648950649ff4fbe6",
+            "bytes": 916,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+            "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+            "bytes": 1338,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+            "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+            "bytes": 1079,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+            "sha256": "f4b133e25df1f86ad3ffea453aa0e613f0474f34778dbbb3e437e7b2724937d8",
+            "bytes": 6741,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+            "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+            "bytes": 1971,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+            "sha256": "a4e3fb11044d78e2a9464e6dd9357834fe35a6ded21157f73a8c370207629630",
+            "bytes": 32,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+            "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee",
+            "bytes": 25185,
+            "notice_marker_flags": [
+              "GPL"
+            ]
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+            "sha256": "5132b7530ae5acab7058634da86470d3d38bb01d70c2b67ba10c96bc62ced1af",
+            "bytes": 1354,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+            "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6",
+            "bytes": 12799,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+            "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+            "bytes": 5620,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+            "sha256": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2",
+            "bytes": 1794,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+            "sha256": "bf5e22b9dce8464064ae17a48ea1133c3369ac9e1d80ef9e320e5219aa14ea9b",
+            "bytes": 5345,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+            "sha256": "92b72ba97e6c2749c2a94bc0ef646b47080217f1e772a482b33cf5a5f98a6506",
+            "bytes": 1139,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+            "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+            "bytes": 1084,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+            "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f",
+            "bytes": 1506,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+            "sha256": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b",
+            "bytes": 6196,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+            "sha256": "18f922f766364a25a6327e7b1b8287d7c36cf8bbea80767d014fb453e2fe4a50",
+            "bytes": 1177,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+            "sha256": "6aed20af4e54f0213331890ca677eb4a2dcd199ad1f8c8bd35e878e0c91a0233",
+            "bytes": 1568,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+            "sha256": "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f",
+            "bytes": 1059,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+            "sha256": "32759d1397d8f7b9e15ece146e4038b22b90e93b4935b5a840bcef4d2ba5ea55",
+            "bytes": 3367,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+            "sha256": "e7115e18444dae09d17f361ddc365fb1d342640fe500796209c63f7c80dfae10",
+            "bytes": 250,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+            "sha256": "c91377adafa2f498211a4fe017788e20c38892124673860f068f2919c289193d",
+            "bytes": 1158,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+            "sha256": "450ebb9e9e50c2809d9ca581931fc8946d8d5aa0c8c35aae9ac471342fe4a88e",
+            "bytes": 1537,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+            "sha256": "6a585a9f466654abc8fc0829d56b1bc987e3a073d31faa03bba37d33640a23cd",
+            "bytes": 1482,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+            "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+            "bytes": 1527,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+            "sha256": "02421fcfbfb1d656ef0b6ff4cd3c39f2946f08c3219fa42db482add7ce1f53ea",
+            "bytes": 1328,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "bytes": 11358,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+            "sha256": "a6d11f0694c0137e9b02924b9d33a159f6c72f220fa4655bb2e1ea3654377d39",
+            "bytes": 1459,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+            "sha256": "419896aea50c15d6e40c5b4baf4bd346f78223b9a354c7357ad00262afdc08ec",
+            "bytes": 14527,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "pytest-9.2.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pytest-9.2.0.dist-info/licenses/LICENSE",
+            "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b",
+            "bytes": 1091,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+          "python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+            "sha256": "56004c45a95e9ee5582ea60f9a7ee42179c8594c7b9c245bbfb4a3445b4af640",
+            "bytes": 7031,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "python_dateutil-4.0.0.dist-info/licenses/LICENSE",
+            "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+            "bytes": 2889,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "python-docx",
+        "version": "1.2.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "python_docx-1.2.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "python_docx-1.2.0.dist-info/licenses/LICENSE",
+            "sha256": "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132",
+            "bytes": 1104,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "python-dotenv",
+        "version": "1.2.4",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [],
+        "notice_files": [
+          "python_dotenv-1.2.4.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "python_dotenv-1.2.4.dist-info/licenses/LICENSE",
+            "sha256": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9",
+            "bytes": 1556,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "python-oxmsg",
+        "version": "0.0.2",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "python_oxmsg-0.0.2.dist-info/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "python_oxmsg-0.0.2.dist-info/LICENSE.txt",
+            "sha256": "c2458afc527e978a8f12eb4b5776cab74faede98e09c57684d54735e1439e08c",
+            "bytes": 1104,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "python-pptx",
+        "version": "1.0.2",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "python_pptx-1.0.2.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "python_pptx-1.0.2.dist-info/LICENSE",
+            "sha256": "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132",
+            "bytes": 1104,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.4",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "pyyaml-6.0.4.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "pyyaml-6.0.4.dist-info/licenses/LICENSE",
+            "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+            "bytes": 1101,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "rapidocr",
+        "version": "3.10.0",
+        "license_expression": "Apache-2.0",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "rapidocr-3.10.0.dist-info/licenses/LICENSE",
+          "rapidocr-3.10.0.dist-info/licenses/MODEL_LICENSES.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "rapidocr-3.10.0.dist-info/licenses/LICENSE",
+            "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333",
+            "bytes": 11422,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "rapidocr-3.10.0.dist-info/licenses/MODEL_LICENSES.md",
+            "sha256": "c5fd0e8603d3df743355b546121e6fe0f4ef8ff455c5a85c1681fd3ae520e153",
+            "bytes": 8398,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "referencing",
+        "version": "0.37.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "referencing-0.37.0.dist-info/licenses/COPYING"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "referencing-0.37.0.dist-info/licenses/COPYING",
+            "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c",
+            "bytes": 1057,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "regex",
+        "version": "2026.12.6",
+        "license_expression": "Apache-2.0 AND CNRI-Python",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "regex-2026.12.6.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "regex-2026.12.6.dist-info/licenses/LICENSE.txt",
+            "sha256": "bff55ef4cdcc8c14ce259f8e8ab60e264418440d6335f4dc138273fbd506144d",
+            "bytes": 11584,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2",
+        "license_expression": null,
+        "license_declared": "Apache-2.0",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [
+          "requests-2.34.2.dist-info/licenses/LICENSE",
+          "requests-2.34.2.dist-info/licenses/NOTICE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "requests-2.34.2.dist-info/licenses/LICENSE",
+            "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+            "bytes": 10142,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "requests-2.34.2.dist-info/licenses/NOTICE",
+            "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc",
+            "bytes": 38,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "rich",
+        "version": "15.0.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "rich-15.0.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "rich-15.0.0.dist-info/licenses/LICENSE",
+            "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15",
+            "bytes": 1056,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "rpds-py",
+        "version": "2026.9.1",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "rpds_py-2026.9.1.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+            "sha256": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909",
+            "bytes": 1057,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "rtree",
+        "version": "1.4.1",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "rtree-1.4.1.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "rtree-1.4.1.dist-info/licenses/LICENSE.txt",
+            "sha256": "2e3e6e756da9258484bdd0e81dcd57c9094a58ca23c37c79b14cc23eeb6b7b21",
+            "bytes": 1115,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "ruff",
+        "version": "0.17.6",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "ruff-0.17.6.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "ruff-0.17.6.dist-info/licenses/LICENSE",
+            "sha256": "2597d854122b77ddc71971564ca2350a37608575ce324adc5650a2b2051c8f18",
+            "bytes": 20731,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "safetensors",
+        "version": "0.8.0",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [
+          "safetensors-0.8.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "safetensors-0.8.0.dist-info/licenses/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "bytes": 11357,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "scikit-learn",
+        "version": "1.9.1",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "scikit_learn-1.9.1.dist-info/licenses/COPYING",
+          "sklearn/externals/array_api_compat/LICENSE",
+          "sklearn/externals/array_api_extra/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "scikit_learn-1.9.1.dist-info/licenses/COPYING",
+            "sha256": "8752dfe82d4a768e76ee309b202e7b33906d1ea9004d68cc61564391cc6b1a96",
+            "bytes": 5078,
+            "notice_marker_flags": [
+              "GPL",
+              "GCC_RUNTIME_EXCEPTION"
+            ]
+          },
+          {
+            "filename": "sklearn/externals/array_api_compat/LICENSE",
+            "sha256": "4ffd978e3fa18d058d98c66771cfea7ed634aaf7023cf9612b8b55eee9a8f0fe",
+            "bytes": 1097,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "sklearn/externals/array_api_extra/LICENSE",
+            "sha256": "58494398fe147fdce76a68b2decd4c08ce3a1ea237b6d6785001c15f822c6ed6",
+            "bytes": 1097,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "scipy",
+        "version": "1.17.1",
+        "license_expression": null,
+        "license_declared": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditions\n are met:\n\n 1. Redistributions of source code must retain the above copyright\n    notice, this list of conditions and the following disclaimer.\n\n 2. Redistributions in binary form must reproduce the above\n    copyright notice, this list of conditions and the following\n    disclaimer in the documentation and/or other materials provided\n    with the distribution.\n\n 3. Neither the name of the copyright holder nor the names of its\n    contributors may be used to endorse or promote products derived\n    from this software without specific prior written permission.\n\n THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\n OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n ----\n\n This binary distribution of SciPy can also bundle the following software\n (depending on the build):\n\n\n Name: OpenBLAS\n Files: scipy.libs/libscipy_openblas*.so\n Description: bundled as a dynamically linked library\n Availability: https://github.com/OpenMathLib/OpenBLAS/\n License: BSD-3-Clause\n   Copyright (c) 2011-2014, The OpenBLAS Project\n   All rights reserved.\n\n   Redistribution and use in source and binary forms, with or without\n   modification, are permitted provided that the following conditions are\n   met:\n\n      1. Redistributions of source code must retain the above copyright\n         notice, this list of conditions and the following disclaimer.\n\n      2. Redistributions in binary form must reproduce the above copyright\n         notice, this list of conditions and the following disclaimer in\n         the documentation and/or other materials provided with the\n         distribution.\n      3. Neither the name of the OpenBLAS project nor the names of \n         its contributors may be used to endorse or promote products \n         derived from this software without specific prior written \n         permission.\n\n   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n   AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n   IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\n   ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\n   LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n   DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n   SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n   CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n   OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE\n   USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n\n Name: LAPACK\n Files: scipy.libs/libscipy_openblas*.so\n Description: bundled in OpenBLAS\n Availability: https://github.com/OpenMathLib/OpenBLAS/\n License: BSD-3-Clause-Open-MPI\n   Copyright (c) 1992-2013 The University of Tennessee and The University\n                           of Tennessee Research Foundation.  All rights\n                           reserved.\n   Copyright (c) 2000-2013 The University of California Berkeley. All\n                           rights reserved.\n   Copyright (c) 2006-2013 The University of Colorado Denver.  All rights\n                           reserved.\n\n   $COPYRIGHT$\n\n   Additional copyrights may follow\n\n   $HEADER$\n\n   Redistribution and use in source and binary forms, with or without\n   modification, are permitted provided that the following conditions are\n   met:\n\n   - Redistributions of source code must retain the above copyright\n     notice, this list of conditions and the following disclaimer.\n\n   - Redistributions in binary form must reproduce the above copyright\n     notice, this list of conditions and the following disclaimer listed\n     in this license in the documentation and/or other materials\n     provided with the distribution.\n\n   - Neither the name of the copyright holders nor the names of its\n     contributors may be used to endorse or promote products derived from\n     this software without specific prior written permission.\n\n   The copyright holders provide no reassurances that the source code\n   provided does not infringe any patent, copyright, or any other\n   intellectual property rights of third parties.  The copyright holders\n   disclaim any liability to any recipient for claims brought against\n   recipient by any third party for infringement of that parties\n   intellectual property rights.\n\n   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n   \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n   LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n   A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\n   OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n   SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n   LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n   DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n   OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n\n Name: GCC runtime library\n Files: scipy.libs/libgfortran*.so\n Description: dynamically linked to files compiled with gcc\n Availability: https://gcc.gnu.org/git/?p=gcc.git;a=tree;f=libgfortran\n License: GPL-3.0-or-later WITH GCC-exception-3.1\n   Copyright (C) 2002-2017 Free Software Foundation, Inc.\n\n   Libgfortran is free software; you can redistribute it and/or modify\n   it under the terms of the GNU General Public License as published by\n   the Free Software Foundation; either version 3, or (at your option)\n   any later version.\n\n   Libgfortran is distributed in the hope that it will be useful,\n   but WITHOUT ANY WARRANTY; without even the implied warranty of\n   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n   GNU General Public License for more details.\n\n   Under Section 7 of GPL version 3, you are granted additional\n   permissions described in the GCC Runtime Library Exception, version\n   3.1, as published by the Free Software Foundation.\n\n   You should have received a copy of the GNU General Public License and\n   a copy of the GCC Runtime Library Exception along with this program;\n   see the files COPYING3 and COPYING.RUNTIME respectively.  If not, see\n   <http://www.gnu.org/licenses/>.\n\n ----\n\n Full text of license texts referred to above follows (that they are\n listed below does not necessarily imply the conditions apply to the\n present binary release):\n\n ----\n\n GCC RUNTIME LIBRARY EXCEPTION\n\n Version 3.1, 31 March 2009\n\n Copyright (C) 2009 Free Software Foundation, Inc. <http://fsf.org/>\n\n Everyone is permitted to copy and distribute verbatim copies of this\n license document, but changing it is not allowed.\n\n This GCC Runtime Library Exception (\"Exception\") is an additional\n permission under section 7 of the GNU General Public License, version\n 3 (\"GPLv3\"). It applies to a given file (the \"Runtime Library\") that\n bears a notice placed by the copyright holder of the file stating that\n the file is governed by GPLv3 along with this Exception.\n\n When you use GCC to compile a program, GCC may combine portions of\n certain GCC header files and runtime libraries with the compiled\n program. The purpose of this Exception is to allow compilation of\n non-GPL (including proprietary) programs to use, in this way, the\n header files and runtime libraries covered by this Exception.\n\n 0. Definitions.\n\n A file is an \"Independent Module\" if it either requires the Runtime\n Library for execution after a Compilation Process, or makes use of an\n interface provided by the Runtime Library, but is not otherwise based\n on the Runtime Library.\n\n \"GCC\" means a version of the GNU Compiler Collection, with or without\n modifications, governed by version 3 (or a specified later version) of\n the GNU General Public License (GPL) with the option of using any\n subsequent versions published by the FSF.\n\n \"GPL-compatible Software\" is software whose conditions of propagation,\n modification and use would permit combination with GCC in accord with\n the license of GCC.\n\n \"Target Code\" refers to output from any compiler for a real or virtual\n target processor architecture, in executable form or suitable for\n input to an assembler, loader, linker and/or execution\n phase. Notwithstanding that, Target Code does not include data in any\n format that is used as a compiler intermediate representation, or used\n for producing a compiler intermediate representation.\n\n The \"Compilation Process\" transforms code entirely represented in\n non-intermediate languages designed for human-written code, and/or in\n Java Virtual Machine byte code, into Target Code. Thus, for example,\n use of source code generators and preprocessors need not be considered\n part of the Compilation Process, since the Compilation Process can be\n understood as starting with the output of the generators or\n preprocessors.\n\n A Compilation Process is \"Eligible\" if it is done using GCC, alone or\n with other GPL-compatible software, or if it is done without using any\n work based on GCC. For example, using non-GPL-compatible Software to\n optimize any GCC intermediate representations would not qualify as an\n Eligible Compilation Process.\n\n 1. Grant of Additional Permission.\n\n You have permission to propagate a work of Target Code formed by\n combining the Runtime Library with Independent Modules, even if such\n propagation would otherwise violate the terms of GPLv3, provided that\n all Target Code was generated by Eligible Compilation Processes. You\n may then convey such a combination under terms of your choice,\n consistent with the licensing of the Independent Modules.\n\n 2. No Weakening of GCC Copyleft.\n\n The availability of this Exception does not imply any general\n presumption that third-party software is unaffected by the copyleft\n requirements of the license of GCC.\n\n ----\n\n                     GNU GENERAL PUBLIC LICENSE\n                        Version 3, 29 June 2007\n\n  Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n  Everyone is permitted to copy and distribute verbatim copies\n  of this license document, but changing it is not allowed.\n\n                             Preamble\n\n   The GNU General Public License is a free, copyleft license for\n software and other kinds of works.\n\n   The licenses for most software and other practical works are designed\n to take away your freedom to share and change the works.  By contrast,\n the GNU General Public License is intended to guarantee your freedom to\n share and change all versions of a program--to make sure it remains free\n software for all its users.  We, the Free Software Foundation, use the\n GNU General Public License for most of our software; it applies also to\n any other work released this way by its authors.  You can apply it to\n your programs, too.\n\n   When we speak of free software, we are referring to freedom, not\n price.  Our General Public Licenses are designed to make sure that you\n have the freedom to distribute copies of free software (and charge for\n them if you wish), that you receive source code or can get it if you\n want it, that you can change the software or use pieces of it in new\n free programs, and that you know you can do these things.\n\n   To protect your rights, we need to prevent others from denying you\n these rights or asking you to surrender the rights.  Therefore, you have\n certain responsibilities if you distribute copies of the software, or if\n you modify it: responsibilities to respect the freedom of others.\n\n   For example, if you distribute copies of such a program, whether\n gratis or for a fee, you must pass on to the recipients the same\n freedoms that you received.  You must make sure that they, too, receive\n or can get the source code.  And you must show them these terms so they\n know their rights.\n\n   Developers that use the GNU GPL protect your rights with two steps:\n (1) assert copyright on the software, and (2) offer you this License\n giving you legal permission to copy, distribute and/or modify it.\n\n   For the developers' and authors' protection, the GPL clearly explains\n that there is no warranty for this free software.  For both users' and\n authors' sake, the GPL requires that modified versions be marked as\n changed, so that their problems will not be attributed erroneously to\n authors of previous versions.\n\n   Some devices are designed to deny users access to install or run\n modified versions of the software inside them, although the manufacturer\n can do so.  This is fundamentally incompatible with the aim of\n protecting users' freedom to change the software.  The systematic\n pattern of such abuse occurs in the area of products for individuals to\n use, which is precisely where it is most unacceptable.  Therefore, we\n have designed this version of the GPL to prohibit the practice for those\n products.  If such problems arise substantially in other domains, we\n stand ready to extend this provision to those domains in future versions\n of the GPL, as needed to protect the freedom of users.\n\n   Finally, every program is threatened constantly by software patents.\n States should not allow patents to restrict development and use of\n software on general-purpose computers, but in those that do, we wish to\n avoid the special danger that patents applied to a free program could\n make it effectively proprietary.  To prevent this, the GPL assures that\n patents cannot be used to render the program non-free.\n\n   The precise terms and conditions for copying, distribution and\n modification follow.\n\n                        TERMS AND CONDITIONS\n\n   0. Definitions.\n\n   \"This License\" refers to version 3 of the GNU General Public License.\n\n   \"Copyright\" also means copyright-like laws that apply to other kinds of\n works, such as semiconductor masks.\n\n   \"The Program\" refers to any copyrightable work licensed under this\n License.  Each licensee is addressed as \"you\".  \"Licensees\" and\n \"recipients\" may be individuals or organizations.\n\n   To \"modify\" a work means to copy from or adapt all or part of the work\n in a fashion requiring copyright permission, other than the making of an\n exact copy.  The resulting work is called a \"modified version\" of the\n earlier work or a work \"based on\" the earlier work.\n\n   A \"covered work\" means either the unmodified Program or a work based\n on the Program.\n\n   To \"propagate\" a work means to do anything with it that, without\n permission, would make you directly or secondarily liable for\n infringement under applicable copyright law, except executing it on a\n computer or modifying a private copy.  Propagation includes copying,\n distribution (with or without modification), making available to the\n public, and in some countries other activities as well.\n\n   To \"convey\" a work means any kind of propagation that enables other\n parties to make or receive copies.  Mere interaction with a user through\n a computer network, with no transfer of a copy, is not conveying.\n\n   An interactive user interface displays \"Appropriate Legal Notices\"\n to the extent that it includes a convenient and prominently visible\n feature that (1) displays an appropriate copyright notice, and (2)\n tells the user that there is no warranty for the work (except to the\n extent that warranties are provided), that licensees may convey the\n work under this License, and how to view a copy of this License.  If\n the interface presents a list of user commands or options, such as a\n menu, a prominent item in the list meets this criterion.\n\n   1. Source Code.\n\n   The \"source code\" for a work means the preferred form of the work\n for making modifications to it.  \"Object code\" means any non-source\n form of a work.\n\n   A \"Standard Interface\" means an interface that either is an official\n standard defined by a recognized standards body, or, in the case of\n interfaces specified for a particular programming language, one that\n is widely used among developers working in that language.\n\n   The \"System Libraries\" of an executable work include anything, other\n than the work as a whole, that (a) is included in the normal form of\n packaging a Major Component, but which is not part of that Major\n Component, and (b) serves only to enable use of the work with that\n Major Component, or to implement a Standard Interface for which an\n implementation is available to the public in source code form.  A\n \"Major Component\", in this context, means a major essential component\n (kernel, window system, and so on) of the specific operating system\n (if any) on which the executable work runs, or a compiler used to\n produce the work, or an object code interpreter used to run it.\n\n   The \"Corresponding Source\" for a work in object code form means all\n the source code needed to generate, install, and (for an executable\n work) run the object code and to modify the work, including scripts to\n control those activities.  However, it does not include the work's\n System Libraries, or general-purpose tools or generally available free\n programs which are used unmodified in performing those activities but\n which are not part of the work.  For example, Corresponding Source\n includes interface definition files associated with source files for\n the work, and the source code for shared libraries and dynamically\n linked subprograms that the work is specifically designed to require,\n such as by intimate data communication or control flow between those\n subprograms and other parts of the work.\n\n   The Corresponding Source need not include anything that users\n can regenerate automatically from other parts of the Corresponding\n Source.\n\n   The Corresponding Source for a work in source code form is that\n same work.\n\n   2. Basic Permissions.\n\n   All rights granted under this License are granted for the term of\n copyright on the Program, and are irrevocable provided the stated\n conditions are met.  This License explicitly affirms your unlimited\n permission to run the unmodified Program.  The output from running a\n covered work is covered by this License only if the output, given its\n content, constitutes a covered work.  This License acknowledges your\n rights of fair use or other equivalent, as provided by copyright law.\n\n   You may make, run and propagate covered works that you do not\n convey, without conditions so long as your license otherwise remains\n in force.  You may convey covered works to others for the sole purpose\n of having them make modifications exclusively for you, or provide you\n with facilities for running those works, provided that you comply with\n the terms of this License in conveying all material for which you do\n not control copyright.  Those thus making or running the covered works\n for you must do so exclusively on your behalf, under your direction\n and control, on terms that prohibit them from making any copies of\n your copyrighted material outside their relationship with you.\n\n   Conveying under any other circumstances is permitted solely under\n the conditions stated below.  Sublicensing is not allowed; section 10\n makes it unnecessary.\n\n   3. Protecting Users' Legal Rights From Anti-Circumvention Law.\n\n   No covered work shall be deemed part of an effective technological\n measure under any applicable law fulfilling obligations under article\n 11 of the WIPO copyright treaty adopted on 20 December 1996, or\n similar laws prohibiting or restricting circumvention of such\n measures.\n\n   When you convey a covered work, you waive any legal power to forbid\n circumvention of technological measures to the extent such circumvention\n is effected by exercising rights under this License with respect to\n the covered work, and you disclaim any intention to limit operation or\n modification of the work as a means of enforcing, against the work's\n users, your or third parties' legal rights to forbid circumvention of\n technological measures.\n\n   4. Conveying Verbatim Copies.\n\n   You may convey verbatim copies of the Program's source code as you\n receive it, in any medium, provided that you conspicuously and\n appropriately publish on each copy an appropriate copyright notice;\n keep intact all notices stating that this License and any\n non-permissive terms added in accord with section 7 apply to the code;\n keep intact all notices of the absence of any warranty; and give all\n recipients a copy of this License along with the Program.\n\n   You may charge any price or no price for each copy that you convey,\n and you may offer support or warranty protection for a fee.\n\n   5. Conveying Modified Source Versions.\n\n   You may convey a work based on the Program, or the modifications to\n produce it from the Program, in the form of source code under the\n terms of section 4, provided that you also meet all of these conditions:\n\n     a) The work must carry prominent notices stating that you modified\n     it, and giving a relevant date.\n\n     b) The work must carry prominent notices stating that it is\n     released under this License and any conditions added under section\n     7.  This requirement modifies the requirement in section 4 to\n     \"keep intact all notices\".\n\n     c) You must license the entire work, as a whole, under this\n     License to anyone who comes into possession of a copy.  This\n     License will therefore apply, along with any applicable section 7\n     additional terms, to the whole of the work, and all its parts,\n     regardless of how they are packaged.  This License gives no\n     permission to license the work in any other way, but it does not\n     invalidate such permission if you have separately received it.\n\n     d) If the work has interactive user interfaces, each must display\n     Appropriate Legal Notices; however, if the Program has interactive\n     interfaces that do not display Appropriate Legal Notices, your\n     work need not make them do so.\n\n   A compilation of a covered work with other separate and independent\n works, which are not by their nature extensions of the covered work,\n and which are not combined with it such as to form a larger program,\n in or on a volume of a storage or distribution medium, is called an\n \"aggregate\" if the compilation and its resulting copyright are not\n used to limit the access or legal rights of the compilation's users\n beyond what the individual works permit.  Inclusion of a covered work\n in an aggregate does not cause this License to apply to the other\n parts of the aggregate.\n\n   6. Conveying Non-Source Forms.\n\n   You may convey a covered work in object code form under the terms\n of sections 4 and 5, provided that you also convey the\n machine-readable Corresponding Source under the terms of this License,\n in one of these ways:\n\n     a) Convey the object code in, or embodied in, a physical product\n     (including a physical distribution medium), accompanied by the\n     Corresponding Source fixed on a durable physical medium\n     customarily used for software interchange.\n\n     b) Convey the object code in, or embodied in, a physical product\n     (including a physical distribution medium), accompanied by a\n     written offer, valid for at least three years and valid for as\n     long as you offer spare parts or customer support for that product\n     model, to give anyone who possesses the object code either (1) a\n     copy of the Corresponding Source for all the software in the\n     product that is covered by this License, on a durable physical\n     medium customarily used for software interchange, for a price no\n     more than your reasonable cost of physically performing this\n     conveying of source, or (2) access to copy the\n     Corresponding Source from a network server at no charge.\n\n     c) Convey individual copies of the object code with a copy of the\n     written offer to provide the Corresponding Source.  This\n     alternative is allowed only occasionally and noncommercially, and\n     only if you received the object code with such an offer, in accord\n     with subsection 6b.\n\n     d) Convey the object code by offering access from a designated\n     place (gratis or for a charge), and offer equivalent access to the\n     Corresponding Source in the same way through the same place at no\n     further charge.  You need not require recipients to copy the\n     Corresponding Source along with the object code.  If the place to\n     copy the object code is a network server, the Corresponding Source\n     may be on a different server (operated by you or a third party)\n     that supports equivalent copying facilities, provided you maintain\n     clear directions next to the object code saying where to find the\n     Corresponding Source.  Regardless of what server hosts the\n     Corresponding Source, you remain obligated to ensure that it is\n     available for as long as needed to satisfy these requirements.\n\n     e) Convey the object code using peer-to-peer transmission, provided\n     you inform other peers where the object code and Corresponding\n     Source of the work are being offered to the general public at no\n     charge under subsection 6d.\n\n   A separable portion of the object code, whose source code is excluded\n from the Corresponding Source as a System Library, need not be\n included in conveying the object code work.\n\n   A \"User Product\" is either (1) a \"consumer product\", which means any\n tangible personal property which is normally used for personal, family,\n or household purposes, or (2) anything designed or sold for incorporation\n into a dwelling.  In determining whether a product is a consumer product,\n doubtful cases shall be resolved in favor of coverage.  For a particular\n product received by a particular user, \"normally used\" refers to a\n typical or common use of that class of product, regardless of the status\n of the particular user or of the way in which the particular user\n actually uses, or expects or is expected to use, the product.  A product\n is a consumer product regardless of whether the product has substantial\n commercial, industrial or non-consumer uses, unless such uses represent\n the only significant mode of use of the product.\n\n   \"Installation Information\" for a User Product means any methods,\n procedures, authorization keys, or other information required to install\n and execute modified versions of a covered work in that User Product from\n a modified version of its Corresponding Source.  The information must\n suffice to ensure that the continued functioning of the modified object\n code is in no case prevented or interfered with solely because\n modification has been made.\n\n   If you convey an object code work under this section in, or with, or\n specifically for use in, a User Product, and the conveying occurs as\n part of a transaction in which the right of possession and use of the\n User Product is transferred to the recipient in perpetuity or for a\n fixed term (regardless of how the transaction is characterized), the\n Corresponding Source conveyed under this section must be accompanied\n by the Installation Information.  But this requirement does not apply\n if neither you nor any third party retains the ability to install\n modified object code on the User Product (for example, the work has\n been installed in ROM).\n\n   The requirement to provide Installation Information does not include a\n requirement to continue to provide support service, warranty, or updates\n for a work that has been modified or installed by the recipient, or for\n the User Product in which it has been modified or installed.  Access to a\n network may be denied when the modification itself materially and\n adversely affects the operation of the network or violates the rules and\n protocols for communication across the network.\n\n   Corresponding Source conveyed, and Installation Information provided,\n in accord with this section must be in a format that is publicly\n documented (and with an implementation available to the public in\n source code form), and must require no special password or key for\n unpacking, reading or copying.\n\n   7. Additional Terms.\n\n   \"Additional permissions\" are terms that supplement the terms of this\n License by making exceptions from one or more of its conditions.\n Additional permissions that are applicable to the entire Program shall\n be treated as though they were included in this License, to the extent\n that they are valid under applicable law.  If additional permissions\n apply only to part of the Program, that part may be used separately\n under those permissions, but the entire Program remains governed by\n this License without regard to the additional permissions.\n\n   When you convey a copy of a covered work, you may at your option\n remove any additional permissions from that copy, or from any part of\n it.  (Additional permissions may be written to require their own\n removal in certain cases when you modify the work.)  You may place\n additional permissions on material, added by you to a covered work,\n for which you have or can give appropriate copyright permission.\n\n   Notwithstanding any other provision of this License, for material you\n add to a covered work, you may (if authorized by the copyright holders of\n that material) supplement the terms of this License with terms:\n\n     a) Disclaiming warranty or limiting liability differently from the\n     terms of sections 15 and 16 of this License; or\n\n     b) Requiring preservation of specified reasonable legal notices or\n     author attributions in that material or in the Appropriate Legal\n     Notices displayed by works containing it; or\n\n     c) Prohibiting misrepresentation of the origin of that material, or\n     requiring that modified versions of such material be marked in\n     reasonable ways as different from the original version; or\n\n     d) Limiting the use for publicity purposes of names of licensors or\n     authors of the material; or\n\n     e) Declining to grant rights under trademark law for use of some\n     trade names, trademarks, or service marks; or\n\n     f) Requiring indemnification of licensors and authors of that\n     material by anyone who conveys the material (or modified versions of\n     it) with contractual assumptions of liability to the recipient, for\n     any liability that these contractual assumptions directly impose on\n     those licensors and authors.\n\n   All other non-permissive additional terms are considered \"further\n restrictions\" within the meaning of section 10.  If the Program as you\n received it, or any part of it, contains a notice stating that it is\n governed by this License along with a term that is a further\n restriction, you may remove that term.  If a license document contains\n a further restriction but permits relicensing or conveying under this\n License, you may add to a covered work material governed by the terms\n of that license document, provided that the further restriction does\n not survive such relicensing or conveying.\n\n   If you add terms to a covered work in accord with this section, you\n must place, in the relevant source files, a statement of the\n additional terms that apply to those files, or a notice indicating\n where to find the applicable terms.\n\n   Additional terms, permissive or non-permissive, may be stated in the\n form of a separately written license, or stated as exceptions;\n the above requirements apply either way.\n\n   8. Termination.\n\n   You may not propagate or modify a covered work except as expressly\n provided under this License.  Any attempt otherwise to propagate or\n modify it is void, and will automatically terminate your rights under\n this License (including any patent licenses granted under the third\n paragraph of section 11).\n\n   However, if you cease all violation of this License, then your\n license from a particular copyright holder is reinstated (a)\n provisionally, unless and until the copyright holder explicitly and\n finally terminates your license, and (b) permanently, if the copyright\n holder fails to notify you of the violation by some reasonable means\n prior to 60 days after the cessation.\n\n   Moreover, your license from a particular copyright holder is\n reinstated permanently if the copyright holder notifies you of the\n violation by some reasonable means, this is the first time you have\n received notice of violation of this License (for any work) from that\n copyright holder, and you cure the violation prior to 30 days after\n your receipt of the notice.\n\n   Termination of your rights under this section does not terminate the\n licenses of parties who have received copies or rights from you under\n this License.  If your rights have been terminated and not permanently\n reinstated, you do not qualify to receive new licenses for the same\n material under section 10.\n\n   9. Acceptance Not Required for Having Copies.\n\n   You are not required to accept this License in order to receive or\n run a copy of the Program.  Ancillary propagation of a covered work\n occurring solely as a consequence of using peer-to-peer transmission\n to receive a copy likewise does not require acceptance.  However,\n nothing other than this License grants you permission to propagate or\n modify any covered work.  These actions infringe copyright if you do\n not accept this License.  Therefore, by modifying or propagating a\n covered work, you indicate your acceptance of this License to do so.\n\n   10. Automatic Licensing of Downstream Recipients.\n\n   Each time you convey a covered work, the recipient automatically\n receives a license from the original licensors, to run, modify and\n propagate that work, subject to this License.  You are not responsible\n for enforcing compliance by third parties with this License.\n\n   An \"entity transaction\" is a transaction transferring control of an\n organization, or substantially all assets of one, or subdividing an\n organization, or merging organizations.  If propagation of a covered\n work results from an entity transaction, each party to that\n transaction who receives a copy of the work also receives whatever\n licenses to the work the party's predecessor in interest had or could\n give under the previous paragraph, plus a right to possession of the\n Corresponding Source of the work from the predecessor in interest, if\n the predecessor has it or can get it with reasonable efforts.\n\n   You may not impose any further restrictions on the exercise of the\n rights granted or affirmed under this License.  For example, you may\n not impose a license fee, royalty, or other charge for exercise of\n rights granted under this License, and you may not initiate litigation\n (including a cross-claim or counterclaim in a lawsuit) alleging that\n any patent claim is infringed by making, using, selling, offering for\n sale, or importing the Program or any portion of it.\n\n   11. Patents.\n\n   A \"contributor\" is a copyright holder who authorizes use under this\n License of the Program or a work on which the Program is based.  The\n work thus licensed is called the contributor's \"contributor version\".\n\n   A contributor's \"essential patent claims\" are all patent claims\n owned or controlled by the contributor, whether already acquired or\n hereafter acquired, that would be infringed by some manner, permitted\n by this License, of making, using, or selling its contributor version,\n but do not include claims that would be infringed only as a\n consequence of further modification of the contributor version.  For\n purposes of this definition, \"control\" includes the right to grant\n patent sublicenses in a manner consistent with the requirements of\n this License.\n\n   Each contributor grants you a non-exclusive, worldwide, royalty-free\n patent license under the contributor's essential patent claims, to\n make, use, sell, offer for sale, import and otherwise run, modify and\n propagate the contents of its contributor version.\n\n   In the following three paragraphs, a \"patent license\" is any express\n agreement or commitment, however denominated, not to enforce a patent\n (such as an express permission to practice a patent or covenant not to\n sue for patent infringement).  To \"grant\" such a patent license to a\n party means to make such an agreement or commitment not to enforce a\n patent against the party.\n\n   If you convey a covered work, knowingly relying on a patent license,\n and the Corresponding Source of the work is not available for anyone\n to copy, free of charge and under the terms of this License, through a\n publicly available network server or other readily accessible means,\n then you must either (1) cause the Corresponding Source to be so\n available, or (2) arrange to deprive yourself of the benefit of the\n patent license for this particular work, or (3) arrange, in a manner\n consistent with the requirements of this License, to extend the patent\n license to downstream recipients.  \"Knowingly relying\" means you have\n actual knowledge that, but for the patent license, your conveying the\n covered work in a country, or your recipient's use of the covered work\n in a country, would infringe one or more identifiable patents in that\n country that you have reason to believe are valid.\n\n   If, pursuant to or in connection with a single transaction or\n arrangement, you convey, or propagate by procuring conveyance of, a\n covered work, and grant a patent license to some of the parties\n receiving the covered work authorizing them to use, propagate, modify\n or convey a specific copy of the covered work, then the patent license\n you grant is automatically extended to all recipients of the covered\n work and works based on it.\n\n   A patent license is \"discriminatory\" if it does not include within\n the scope of its coverage, prohibits the exercise of, or is\n conditioned on the non-exercise of one or more of the rights that are\n specifically granted under this License.  You may not convey a covered\n work if you are a party to an arrangement with a third party that is\n in the business of distributing software, under which you make payment\n to the third party based on the extent of your activity of conveying\n the work, and under which the third party grants, to any of the\n parties who would receive the covered work from you, a discriminatory\n patent license (a) in connection with copies of the covered work\n conveyed by you (or copies made from those copies), or (b) primarily\n for and in connection with specific products or compilations that\n contain the covered work, unless you entered into that arrangement,\n or that patent license was granted, prior to 28 March 2007.\n\n   Nothing in this License shall be construed as excluding or limiting\n any implied license or other defenses to infringement that may\n otherwise be available to you under applicable patent law.\n\n   12. No Surrender of Others' Freedom.\n\n   If conditions are imposed on you (whether by court order, agreement or\n otherwise) that contradict the conditions of this License, they do not\n excuse you from the conditions of this License.  If you cannot convey a\n covered work so as to satisfy simultaneously your obligations under this\n License and any other pertinent obligations, then as a consequence you may\n not convey it at all.  For example, if you agree to terms that obligate you\n to collect a royalty for further conveying from those to whom you convey\n the Program, the only way you could satisfy both those terms and this\n License would be to refrain entirely from conveying the Program.\n\n   13. Use with the GNU Affero General Public License.\n\n   Notwithstanding any other provision of this License, you have\n permission to link or combine any covered work with a work licensed\n under version 3 of the GNU Affero General Public License into a single\n combined work, and to convey the resulting work.  The terms of this\n License will continue to apply to the part which is the covered work,\n but the special requirements of the GNU Affero General Public License,\n section 13, concerning interaction through a network will apply to the\n combination as such.\n\n   14. Revised Versions of this License.\n\n   The Free Software Foundation may publish revised and/or new versions of\n the GNU General Public License from time to time.  Such new versions will\n be similar in spirit to the present version, but may differ in detail to\n address new problems or concerns.\n\n   Each version is given a distinguishing version number.  If the\n Program specifies that a certain numbered version of the GNU General\n Public License \"or any later version\" applies to it, you have the\n option of following the terms and conditions either of that numbered\n version or of any later version published by the Free Software\n Foundation.  If the Program does not specify a version number of the\n GNU General Public License, you may choose any version ever published\n by the Free Software Foundation.\n\n   If the Program specifies that a proxy can decide which future\n versions of the GNU General Public License can be used, that proxy's\n public statement of acceptance of a version permanently authorizes you\n to choose that version for the Program.\n\n   Later license versions may give you additional or different\n permissions.  However, no additional obligations are imposed on any\n author or copyright holder as a result of your choosing to follow a\n later version.\n\n   15. Disclaimer of Warranty.\n\n   THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY\n APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT\n HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM \"AS IS\" WITHOUT WARRANTY\n OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,\n THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\n PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM\n IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF\n ALL NECESSARY SERVICING, REPAIR OR CORRECTION.\n\n   16. Limitation of Liability.\n\n   IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING\n WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS\n THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY\n GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE\n USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF\n DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD\n PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),\n EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF\n SUCH DAMAGES.\n\n   17. Interpretation of Sections 15 and 16.\n\n   If the disclaimer of warranty and limitation of liability provided\n above cannot be given local legal effect according to their terms,\n reviewing courts shall apply local law that most closely approximates\n an absolute waiver of all civil liability in connection with the\n Program, unless a warranty or assumption of liability accompanies a\n copy of the Program in return for a fee.\n\n                      END OF TERMS AND CONDITIONS\n\n             How to Apply These Terms to Your New Programs\n\n   If you develop a new program, and you want it to be of the greatest\n possible use to the public, the best way to achieve this is to make it\n free software which everyone can redistribute and change under these terms.\n\n   To do so, attach the following notices to the program.  It is safest\n to attach them to the start of each source file to most effectively\n state the exclusion of warranty; and each file should have at least\n the \"copyright\" line and a pointer to where the full notice is found.\n\n     <one line to give the program's name and a brief idea of what it does.>\n     Copyright (C) <year>  <name of author>\n\n     This program is free software: you can redistribute it and/or modify\n     it under the terms of the GNU General Public License as published by\n     the Free Software Foundation, either version 3 of the License, or\n     (at your option) any later version.\n\n     This program is distributed in the hope that it will be useful,\n     but WITHOUT ANY WARRANTY; without even the implied warranty of\n     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n     GNU General Public License for more details.\n\n     You should have received a copy of the GNU General Public License\n     along with this program.  If not, see <http://www.gnu.org/licenses/>.\n\n Also add information on how to contact you by electronic and paper mail.\n\n   If the program does terminal interaction, make it output a short\n notice like this when it starts in an interactive mode:\n\n     <program>  Copyright (C) <year>  <name of author>\n     This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.\n     This is free software, and you are welcome to redistribute it\n     under certain conditions; type `show c' for details.\n\n The hypothetical commands `show w' and `show c' should show the appropriate\n parts of the General Public License.  Of course, your program's commands\n might be different; for a GUI interface, you would use an \"about box\".\n\n   You should also get your employer (if you work as a programmer) or school,\n if any, to sign a \"copyright disclaimer\" for the program, if necessary.\n For more information on this, and how to apply and follow the GNU GPL, see\n <http://www.gnu.org/licenses/>.\n\n   The GNU General Public License does not permit incorporating your program\n into proprietary programs.  If your program is a subroutine library, you\n may consider it more useful to permit linking proprietary applications with\n the library.  If this is what you want to do, use the GNU Lesser General\n Public License instead of this License.  But first, please read\n <http://www.gnu.org/philosophy/why-not-lgpl.html>.\n\n\n Name: libquadmath\n Files: scipy.libs/libquadmath*.so\n Description: dynamically linked to files compiled with gcc\n Availability: https://gcc.gnu.org/git/?p=gcc.git;a=tree;f=libquadmath\n License: LGPL-2.1-or-later\n\n     GCC Quad-Precision Math Library\n     Copyright (C) 2010-2019 Free Software Foundation, Inc.\n     Written by Francois-Xavier Coudert  <fxcoudert@gcc.gnu.org>\n\n     This file is part of the libquadmath library.\n     Libquadmath is free software; you can redistribute it and/or\n     modify it under the terms of the GNU Library General Public\n     License as published by the Free Software Foundation; either\n     version 2.1 of the License, or (at your option) any later version.\n\n     Libquadmath is distributed in the hope that it will be useful,\n     but WITHOUT ANY WARRANTY; without even the implied warranty of\n     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU\n     Lesser General Public License for more details.\n     https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html\n",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "scipy-1.17.1.dist-info/LICENSE.txt",
+          "scipy/_lib/_uarray/LICENSE",
+          "scipy/fft/_pocketfft/LICENSE.md",
+          "scipy/integrate/LICENSE_DOP",
+          "scipy/spatial/qhull_src/COPYING_QHULL.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "scipy-1.17.1.dist-info/LICENSE.txt",
+            "sha256": "4daf14e37432e7026165979ecb7a39930707a3e89bef4876cfaf9dad36ed364a",
+            "bytes": 46838,
+            "notice_marker_flags": [
+              "AGPL",
+              "LGPL",
+              "GPL",
+              "GCC_RUNTIME_EXCEPTION"
+            ]
+          },
+          {
+            "filename": "scipy/_lib/_uarray/LICENSE",
+            "sha256": "c80c39b5fce06ba4897e14e0b0a88b54458334d951eb1361402ffad2cfb863b4",
+            "bytes": 1514,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "scipy/fft/_pocketfft/LICENSE.md",
+            "sha256": "c254b2b5fd30ae3c89d36ba061730563b9760fca04f1b746a1b2c3157da2c789",
+            "bytes": 1498,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "scipy/integrate/LICENSE_DOP",
+            "sha256": "ed9bf58c6d74d3fad9d92d1d67d9bff8141d8ab60de784516b0711364fd43357",
+            "bytes": 3572,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "scipy/spatial/qhull_src/COPYING_QHULL.txt",
+            "sha256": "106d55c931fd6a84822e5345d900273d059f1c27310d02567ccb313c5d18c55d",
+            "bytes": 1720,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "semchunk",
+        "version": "3.2.5",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "semchunk-3.2.5.dist-info/licenses/LICENCE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "semchunk-3.2.5.dist-info/licenses/LICENCE",
+            "sha256": "cd3e4ebfa715a1e79e7f9514fce1891db178cc7e9370959f916146649f1869e4",
+            "bytes": 1079,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "sentence-transformers",
+        "version": "5.7.0",
+        "license_expression": "Apache-2.0",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "sentence_transformers-5.7.0.dist-info/licenses/LICENSE",
+          "sentence_transformers-5.7.0.dist-info/licenses/NOTICE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "sentence_transformers-5.7.0.dist-info/licenses/LICENSE",
+            "sha256": "624b030fd62b8b989dd502d5bb6322cbc0dbb524ab9c9708f32efe33d7275735",
+            "bytes": 11338,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "sentence_transformers-5.7.0.dist-info/licenses/NOTICE.txt",
+            "sha256": "95f2f1af3516527c6d19d2ba6e0bec05140a6a360fcebb56dc48debae3253867",
+            "bytes": 330,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "shapely",
+        "version": "2.2.0",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "shapely-2.2.0.dist-info/licenses/LICENSE.txt",
+          "shapely-2.2.0.dist-info/licenses/LICENSE_GEOS"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "shapely-2.2.0.dist-info/licenses/LICENSE.txt",
+            "sha256": "4a207eac9bf257ed286e1c6f0fce253d1abfdb134fc61ec855e37f5692a3f754",
+            "bytes": 1583,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "shapely-2.2.0.dist-info/licenses/LICENSE_GEOS",
+            "sha256": "81d9aaf9ab7e3e6184568a70f27ee3e138d8d1e543b46dad5af88cff61cf1b36",
+            "bytes": 26787,
+            "notice_marker_flags": [
+              "LGPL",
+              "GPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "shellingham",
+        "version": "1.5.4",
+        "license_expression": null,
+        "license_declared": "ISC License",
+        "license_classifiers": [
+          "License :: OSI Approved :: ISC License (ISCL)"
+        ],
+        "notice_files": [
+          "shellingham-1.5.4.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "shellingham-1.5.4.dist-info/LICENSE",
+            "sha256": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d",
+            "bytes": 751,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "six",
+        "version": "1.17.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "six-1.17.0.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "six-1.17.0.dist-info/LICENSE",
+            "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
+            "bytes": 1066,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "soupsieve",
+        "version": "4.1.4",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "soupsieve-4.1.4.dist-info/licenses/LICENSE.md"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "soupsieve-4.1.4.dist-info/licenses/LICENSE.md",
+            "sha256": "76a0acdb98c3a63681e20b6f096699ef8cad5fb35d56eef8387e0fa71d797a9a",
+            "bytes": 1096,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "sympy",
+        "version": "1.14.0",
+        "license_expression": null,
+        "license_declared": "BSD",
+        "license_classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ],
+        "notice_files": [
+          "sympy-1.14.0.dist-info/licenses/AUTHORS",
+          "sympy-1.14.0.dist-info/licenses/LICENSE",
+          "sympy/parsing/latex/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "sympy-1.14.0.dist-info/licenses/AUTHORS",
+            "sha256": "82b1038521b0696c63c90b31ed4a0a2c9c4c16871c648b157b07ca44b6f18f8d",
+            "bytes": 55779,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "sympy-1.14.0.dist-info/licenses/LICENSE",
+            "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286",
+            "bytes": 7885,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "sympy/parsing/latex/LICENSE.txt",
+            "sha256": "007bc30a58fa40a996e772047120de4eaf31f5110e4f9c3b5f93fcdfbe2eaca1",
+            "bytes": 1075,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tabulate",
+        "version": "0.10.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "tabulate-0.10.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tabulate-0.10.0.dist-info/licenses/LICENSE",
+            "sha256": "cdfab50d37d8ead06468fb76a3abafcd05c16749ec8a18eebfa50fd48c7cb2d2",
+            "bytes": 1080,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "threadpoolctl",
+        "version": "3.8.0",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "threadpoolctl-3.8.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "threadpoolctl-3.8.0.dist-info/licenses/LICENSE",
+            "sha256": "ecd5f3320c3064582c4ebd53e413d8cd3ee5bb85f039e4137a3e9d3497a43cd4",
+            "bytes": 1508,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tokenizers",
+        "version": "0.22.2",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [],
+        "notice_fingerprints": []
+      },
+      {
+        "name": "torch",
+        "version": "2.9.1+cu128",
+        "license_expression": null,
+        "license_declared": "BSD-3-Clause",
+        "license_classifiers": [],
+        "notice_files": [
+          "torch-2.9.1+cu128.dist-info/licenses/LICENSE",
+          "torch-2.9.1+cu128.dist-info/licenses/NOTICE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "torch-2.9.1+cu128.dist-info/licenses/LICENSE",
+            "sha256": "776e43288ab54330aa1d942737754b0edef0e7a07b62b736b595136ca5ccae88",
+            "bytes": 499846,
+            "notice_marker_flags": [
+              "AGPL",
+              "LGPL",
+              "GPL"
+            ]
+          },
+          {
+            "filename": "torch-2.9.1+cu128.dist-info/licenses/NOTICE",
+            "sha256": "c2cc7bf0caec7652c2b460a8a470bea1677f241e4ab8e431df34cf17f5a9fec0",
+            "bytes": 23632,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "torchvision",
+        "version": "0.24.1",
+        "license_expression": null,
+        "license_declared": "BSD",
+        "license_classifiers": [],
+        "notice_files": [
+          "torchvision-0.24.1.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "torchvision-0.24.1.dist-info/LICENSE",
+            "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d",
+            "bytes": 1517,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tqdm",
+        "version": "4.70.1",
+        "license_expression": null,
+        "license_declared": "MPL-2.0 AND MIT",
+        "license_classifiers": [],
+        "notice_files": [
+          "tqdm-4.70.1.dist-info/licenses/LICENCE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tqdm-4.70.1.dist-info/licenses/LICENCE",
+            "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de",
+            "bytes": 1985,
+            "notice_marker_flags": [
+              "MPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "transformers",
+        "version": "4.57.6",
+        "license_expression": null,
+        "license_declared": "Apache 2.0 License",
+        "license_classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ],
+        "notice_files": [
+          "transformers-4.57.6.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "transformers-4.57.6.dist-info/licenses/LICENSE",
+            "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+            "bytes": 11418,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tree-sitter",
+        "version": "0.26.1",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "tree_sitter-0.26.1.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tree_sitter-0.26.1.dist-info/licenses/LICENSE",
+            "sha256": "1af0790543fffac99dd3bd290bf83ca963f4f8029065eb6f35638f4df863ae8e",
+            "bytes": 1088,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tree-sitter-c",
+        "version": "0.24.2",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "tree_sitter_c-0.24.2.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tree_sitter_c-0.24.2.dist-info/licenses/LICENSE",
+            "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1",
+            "bytes": 1080,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tree-sitter-javascript",
+        "version": "0.25.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [],
+        "notice_files": [
+          "tree_sitter_javascript-0.25.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tree_sitter_javascript-0.25.0.dist-info/licenses/LICENSE",
+            "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1",
+            "bytes": 1080,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tree-sitter-python",
+        "version": "0.25.0",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [],
+        "notice_files": [
+          "tree_sitter_python-0.25.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tree_sitter_python-0.25.0.dist-info/licenses/LICENSE",
+            "sha256": "d724405ce238a22c0d35769c5a36b386ad5958192efe8bbb304fb2896254575f",
+            "bytes": 1080,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "tree-sitter-typescript",
+        "version": "0.23.2",
+        "license_expression": null,
+        "license_declared": "MIT",
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "tree_sitter_typescript-0.23.2.dist-info/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tree_sitter_typescript-0.23.2.dist-info/LICENSE",
+            "sha256": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559",
+            "bytes": 1080,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "triton",
+        "version": "3.5.1",
+        "license_expression": null,
+        "license_declared": null,
+        "license_classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ],
+        "notice_files": [
+          "triton-3.5.1.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "triton-3.5.1.dist-info/licenses/LICENSE",
+            "sha256": "92640fb97222fd0a698ff28ce0c3782c172623f8d6c609b557636a80f28fb946",
+            "bytes": 1132,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "typer",
+        "version": "0.27.3",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "typer-0.27.3.dist-info/licenses/LICENSE",
+          "typer/_click/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "typer-0.27.3.dist-info/licenses/LICENSE",
+            "sha256": "58992cebcf8dfb6e40c4e2112ed12126c243666dca3912a3d78b7ecac4859d49",
+            "bytes": 1086,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "typer/_click/LICENSE.txt",
+            "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+            "bytes": 1475,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "typing_inspection-0.4.5.dist-info/licenses/LICENSE",
+            "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3",
+            "bytes": 1090,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "license_expression": "PSF-2.0",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+            "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+            "bytes": 13936,
+            "notice_marker_flags": [
+              "GPL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6",
+        "license_expression": null,
+        "license_declared": "Apache-2.0",
+        "license_classifiers": [],
+        "notice_files": [
+          "tzdata-2026.6.dist-info/licenses/LICENSE",
+          "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "tzdata-2026.6.dist-info/licenses/LICENSE",
+            "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+            "bytes": 625,
+            "notice_marker_flags": []
+          },
+          {
+            "filename": "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "bytes": 11357,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.0",
+        "license_expression": "MIT",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+            "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686",
+            "bytes": 1093,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "websockets",
+        "version": "17.4",
+        "license_expression": "BSD-3-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "websockets-17.4.dist-info/licenses/LICENSE"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "websockets-17.4.dist-info/licenses/LICENSE",
+            "sha256": "3d6a0c050d8bec52fabad502e45fb25bd02bcadbd70dea34d447b6a0ff4e6da8",
+            "bytes": 1514,
+            "notice_marker_flags": []
+          }
+        ]
+      },
+      {
+        "name": "xlsxwriter",
+        "version": "3.3.5",
+        "license_expression": "BSD-2-Clause",
+        "license_declared": null,
+        "license_classifiers": [],
+        "notice_files": [
+          "xlsxwriter-3.3.5.dist-info/licenses/LICENSE.txt"
+        ],
+        "notice_fingerprints": [
+          {
+            "filename": "xlsxwriter-3.3.5.dist-info/licenses/LICENSE.txt",
+            "sha256": "79cd3a88b65ecd9996f4bbfb7f3adf0a75df366aa1d3bbb7fe150b9e43d5b4c7",
+            "bytes": 1349,
+            "notice_marker_flags": []
+          }
+        ]
+      }
+    ],
+    "count": 133,
+    "scope": "project site-packages metadata only; no system package inventory",
+    "status": "installed_metadata_observed",
+    "legal_clearance": false
+  },
+  "dependency_compatibility_triage": {
+    "groups": {
+      "nvidia_separate_terms": [
+        {
+          "name": "nvidia-cublas-cu12",
+          "version": "12.8.4.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cuda-cupti-cu12",
+          "version": "12.8.90",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cuda-nvrtc-cu12",
+          "version": "12.8.93",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cuda-runtime-cu12",
+          "version": "12.8.90",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cudnn-cu12",
+          "version": "9.10.2.21",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cufft-cu12",
+          "version": "11.3.3.83",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cufile-cu12",
+          "version": "1.13.1.3",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-curand-cu12",
+          "version": "10.3.9.90",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cusolver-cu12",
+          "version": "11.7.3.90",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cusparse-cu12",
+          "version": "12.5.8.93",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-cusparselt-cu12",
+          "version": "0.7.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-nccl-cu12",
+          "version": "2.27.5",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-nvjitlink-cu12",
+          "version": "12.8.93",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-nvshmem-cu12",
+          "version": "3.3.20",
+          "notice_file_count": 1
+        },
+        {
+          "name": "nvidia-nvtx-cu12",
+          "version": "12.8.90",
+          "notice_file_count": 1
+        }
+      ],
+      "copyleft_or_mixed_notice_review": [
+        {
+          "name": "certifi",
+          "version": "2026.11.20",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pymupdf",
+          "version": "1.28.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "scipy",
+          "version": "1.17.1",
+          "notice_file_count": 5
+        },
+        {
+          "name": "tqdm",
+          "version": "4.70.1",
+          "notice_file_count": 1
+        }
+      ],
+      "missing_declaration_review": [],
+      "declared_permissive_notice_required": [
+        {
+          "name": "accelerate",
+          "version": "1.16.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "annotated-doc",
+          "version": "0.0.7",
+          "notice_file_count": 1
+        },
+        {
+          "name": "annotated-types",
+          "version": "0.8.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "anyio",
+          "version": "4.16.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "attrs",
+          "version": "26.1.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "beautifulsoup4",
+          "version": "4.15.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "cffi",
+          "version": "2.1.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "charset-normalizer",
+          "version": "3.5.3",
+          "notice_file_count": 1
+        },
+        {
+          "name": "click",
+          "version": "8.5.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "cloudpickle",
+          "version": "3.1.3",
+          "notice_file_count": 1
+        },
+        {
+          "name": "colorlog",
+          "version": "6.12.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "cryptography",
+          "version": "51.0.1",
+          "notice_file_count": 3
+        },
+        {
+          "name": "defusedxml",
+          "version": "0.7.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "dill",
+          "version": "0.4.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "doclang",
+          "version": "0.10.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "docling",
+          "version": "2.156.0",
+          "notice_file_count": 0
+        },
+        {
+          "name": "docling-core",
+          "version": "2.109.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "docling-ibm-models",
+          "version": "4.0.5",
+          "notice_file_count": 1
+        },
+        {
+          "name": "docling-parse",
+          "version": "7.28.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "docling-slim",
+          "version": "2.156.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "et_xmlfile",
+          "version": "2.0.0",
+          "notice_file_count": 0
+        },
+        {
+          "name": "Faker",
+          "version": "40.69.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "filelock",
+          "version": "4.3.3",
+          "notice_file_count": 1
+        },
+        {
+          "name": "filetype",
+          "version": "1.2.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "fsspec",
+          "version": "2026.9.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "h11",
+          "version": "0.16.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "hf-xet",
+          "version": "1.8.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "httpcore",
+          "version": "1.0.9",
+          "notice_file_count": 1
+        },
+        {
+          "name": "httpx",
+          "version": "0.29.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "huggingface_hub",
+          "version": "0.36.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "idna",
+          "version": "3.21",
+          "notice_file_count": 1
+        },
+        {
+          "name": "iniconfig",
+          "version": "2.3.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "Jinja2",
+          "version": "3.1.6",
+          "notice_file_count": 1
+        },
+        {
+          "name": "joblib",
+          "version": "1.6.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "jsonref",
+          "version": "1.1.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "jsonschema",
+          "version": "4.26.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "jsonschema-specifications",
+          "version": "2025.9.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "langcodes",
+          "version": "3.5.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "latex2mathml",
+          "version": "3.81.1",
+          "notice_file_count": 0
+        },
+        {
+          "name": "lxml",
+          "version": "6.2.1",
+          "notice_file_count": 2
+        },
+        {
+          "name": "mail-parser",
+          "version": "4.14.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "markdown-it-py",
+          "version": "4.3.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "marko",
+          "version": "2.2.5",
+          "notice_file_count": 1
+        },
+        {
+          "name": "MarkupSafe",
+          "version": "3.0.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "mdurl",
+          "version": "0.1.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "mpire",
+          "version": "2.10.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "mpmath",
+          "version": "1.3.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "multiprocess",
+          "version": "0.70.19",
+          "notice_file_count": 2
+        },
+        {
+          "name": "narwhals",
+          "version": "2.30.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "networkx",
+          "version": "3.6.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "numpy",
+          "version": "2.4.6",
+          "notice_file_count": 20
+        },
+        {
+          "name": "olefile",
+          "version": "0.47",
+          "notice_file_count": 4
+        },
+        {
+          "name": "omegaconf",
+          "version": "2.4.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "opencv-python-headless",
+          "version": "5.1.0.95",
+          "notice_file_count": 4
+        },
+        {
+          "name": "openpyxl",
+          "version": "3.1.5",
+          "notice_file_count": 0
+        },
+        {
+          "name": "packaging",
+          "version": "26.4",
+          "notice_file_count": 5
+        },
+        {
+          "name": "pandas",
+          "version": "3.1.2",
+          "notice_file_count": 19
+        },
+        {
+          "name": "pdfminer.six",
+          "version": "20260107",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pdfplumber",
+          "version": "0.11.11",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pillow",
+          "version": "13.0.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pluggy",
+          "version": "1.7.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "polyfactory",
+          "version": "3.5.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "psutil",
+          "version": "7.2.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pyclipper",
+          "version": "1.4.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pycparser",
+          "version": "3.12",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pydantic",
+          "version": "2.14.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pydantic-settings",
+          "version": "2.16.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pydantic_core",
+          "version": "2.50.5",
+          "notice_file_count": 1
+        },
+        {
+          "name": "Pygments",
+          "version": "2.21.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "pylatexenc",
+          "version": "2.11",
+          "notice_file_count": 1
+        },
+        {
+          "name": "pypdfium2",
+          "version": "5.15.2",
+          "notice_file_count": 37
+        },
+        {
+          "name": "pytest",
+          "version": "9.2.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "python-dateutil",
+          "version": "4.0.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "python-docx",
+          "version": "1.2.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "python-dotenv",
+          "version": "1.2.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "python-oxmsg",
+          "version": "0.0.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "python-pptx",
+          "version": "1.0.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "PyYAML",
+          "version": "6.0.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "rapidocr",
+          "version": "3.10.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "referencing",
+          "version": "0.37.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "regex",
+          "version": "2026.12.6",
+          "notice_file_count": 1
+        },
+        {
+          "name": "requests",
+          "version": "2.34.2",
+          "notice_file_count": 2
+        },
+        {
+          "name": "rich",
+          "version": "15.0.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "rpds-py",
+          "version": "2026.9.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "rtree",
+          "version": "1.4.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "ruff",
+          "version": "0.17.6",
+          "notice_file_count": 1
+        },
+        {
+          "name": "safetensors",
+          "version": "0.8.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "scikit-learn",
+          "version": "1.9.1",
+          "notice_file_count": 3
+        },
+        {
+          "name": "semchunk",
+          "version": "3.2.5",
+          "notice_file_count": 1
+        },
+        {
+          "name": "sentence-transformers",
+          "version": "5.7.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "shapely",
+          "version": "2.2.0",
+          "notice_file_count": 2
+        },
+        {
+          "name": "shellingham",
+          "version": "1.5.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "six",
+          "version": "1.17.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "soupsieve",
+          "version": "4.1.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "sympy",
+          "version": "1.14.0",
+          "notice_file_count": 3
+        },
+        {
+          "name": "tabulate",
+          "version": "0.10.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "threadpoolctl",
+          "version": "3.8.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "tokenizers",
+          "version": "0.22.2",
+          "notice_file_count": 0
+        },
+        {
+          "name": "torch",
+          "version": "2.9.1+cu128",
+          "notice_file_count": 2
+        },
+        {
+          "name": "torchvision",
+          "version": "0.24.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "transformers",
+          "version": "4.57.6",
+          "notice_file_count": 1
+        },
+        {
+          "name": "tree-sitter",
+          "version": "0.26.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "tree-sitter-c",
+          "version": "0.24.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "tree-sitter-javascript",
+          "version": "0.25.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "tree-sitter-python",
+          "version": "0.25.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "tree-sitter-typescript",
+          "version": "0.23.2",
+          "notice_file_count": 1
+        },
+        {
+          "name": "triton",
+          "version": "3.5.1",
+          "notice_file_count": 1
+        },
+        {
+          "name": "typer",
+          "version": "0.27.3",
+          "notice_file_count": 2
+        },
+        {
+          "name": "typing-inspection",
+          "version": "0.4.5",
+          "notice_file_count": 1
+        },
+        {
+          "name": "typing_extensions",
+          "version": "4.16.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "tzdata",
+          "version": "2026.6",
+          "notice_file_count": 2
+        },
+        {
+          "name": "urllib3",
+          "version": "2.8.0",
+          "notice_file_count": 1
+        },
+        {
+          "name": "websockets",
+          "version": "17.4",
+          "notice_file_count": 1
+        },
+        {
+          "name": "xlsxwriter",
+          "version": "3.3.5",
+          "notice_file_count": 1
+        }
+      ]
+    },
+    "counts": {
+      "nvidia_separate_terms": 15,
+      "copyleft_or_mixed_notice_review": 4,
+      "missing_declaration_review": 0,
+      "declared_permissive_notice_required": 114
+    },
+    "scope": "metadata triage only; mixed embedded notices need manual component review",
+    "binary_redistribution_cleared": false
+  },
+  "timestamp": "2026-12-07T09:14:12.493650+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-12-07T03:43:52.071599+00:00",
+  "kind": "pinned-top-level-subset-metadata",
+  "python": "3.11.17",
+  "executable": "<TEMP_PATH>",
+  "qualification": "Same runner arguments as pytest/inventory/P0P1. Top-level pins match uv.lock; transitive resolution is captured here, not asserted lock-synchronized.",
+  "distributions": {
+    "pydantic_core": "2.50.5",
+    "pluggy": "1.7.0",
+    "pdfplumber": "0.11.11",
+    "pydantic": "2.14.4",
+    "pycparser": "3.12",
+    "pdfminer.six": "20260107",
+    "ruff": "0.17.6",
+    "iniconfig": "2.3.1",
+    "pypdfium2": "5.15.2",
+    "charset-normalizer": "3.5.3",
+    "typing_extensions": "4.16.0",
+    "pymupdf": "1.28.2",
+    "pillow": "13.0.0",
+    "cffi": "2.1.1",
+    "cryptography": "51.0.1",
+    "typing-inspection": "0.4.5",
+    "Pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "annotated-types": "0.8.0",
+    "packaging": "26.4"
+  }
+}

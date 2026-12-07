@@ -1,0 +1,37 @@
+{
+  "observed_at": "2026-12-07T08:44:58.821400+00:00",
+  "scope": "private candidate preparation counts and identity, no report content",
+  "candidate_counts": {
+    "questions": 35,
+    "numeric_questions": 19,
+    "candidate_numeric_items": 51,
+    "candidate_calculations": 10,
+    "qualitative_candidates": 13
+  },
+  "parsing_groups": 21,
+  "parsing_pages": 26,
+  "human_reviews": 0,
+  "gold_questions": 0,
+  "gold_parsing_groups": 0,
+  "local_material_directory": "artifacts/annotation/m0-review-ready-v3",
+  "file_sha256": {
+    "parsing-groups.jsonl": "bc04a1f12746c703f60b8dbed483eb8f34852399e749b48f26bafcaf4335ad54",
+    "review-materials.jsonl": "a3addf75c0657c74d9a9e4c81e4d92751aafa6a711f5b6cd589acaf955153a52",
+    "source-registry.jsonl": "9bfcf65c4b90cba53462c70ce14e3e10f29135f007083c7227a20dbcea34d15e",
+    "questions.jsonl": "f896ed9cf9ff6ca1823592b6af8e646b12fb97d4ea440ff434855c1643d6130a"
+  },
+  "private_curated_seed_sha256": "c122be142e9c6e83cd625ebaffc34b812f2bb9968c15d1c2d98f7d1b647b2c24",
+  "question_cli_validation": {
+    "exit_code": 0,
+    "records": 35,
+    "source_bounds_checked": true,
+    "environment": "isolated Python3.11 pydantic2.14.4; not full project lock"
+  },
+  "limitations": [
+    "Numeric candidates require period/scope/restatement verification.",
+    "Thirteen qualitative questions contain partial evidence, not complete gold answers.",
+    "dev030 contains an explicitly recorded missing-company evidence candidate.",
+    "P0-derived parsing text must be independently corrected by a human.",
+    "Private seed is needed for exact local reproduction; not redistributed."
+  ]
+}

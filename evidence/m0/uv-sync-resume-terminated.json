@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-12-07T08:58:38.303256+00:00",
+  "command": "UV_CONCURRENT_DOWNLOADS=4 UV_HTTP_TIMEOUT=300 UV_HTTP_RETRIES=1 uv sync --frozen --group models --group parsing",
+  "exit_code": 143,
+  "installer_pid_no_longer_present": true,
+  "torch_import": "ModuleNotFoundError",
+  "log": "artifacts/m0/resume/uv-sync.log",
+  "termination_origin": "unknown; no diagnostic in installer log",
+  "last_observation_file": "evidence/m0/installation-transport-observation.json",
+  "recovery_constraint": "same pinned package version and locked wheel SHA; no concurrent installer"
+}
